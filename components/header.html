@@ -1,0 +1,35 @@
+<div class="scroll-bar" aria-hidden="true"></div>
+<header class="site-header" id="siteHeader">
+  <nav class="nav-shell glass" aria-label="Main navigation">
+    <a href="{{root}}index.html" class="flex items-center gap-2.5" aria-label="Kunash CRM – home">
+      <img src="{{root}}assets/logo/kunash-media-logo-256.png" alt="Kunash Media logo" class="h-9 w-auto" width="100" height="36">
+      <span class="chip !py-1">CRM</span>
+    </a>
+    <div class="nav-links hidden lg:flex" id="nav-links">
+      <span class="nav-ind" aria-hidden="true"></span>
+      <a class="nav-link" data-nav="home" href="{{root}}index.html"><i class="fa-solid fa-house text-[.75rem]"></i>Home</a>
+      <a class="nav-link" data-nav="features" href="{{root}}pages/features/"><i class="fa-solid fa-table-cells-large text-[.75rem]"></i>Features<i class="fa-solid fa-chevron-down dd-chev"></i></a>
+      <a class="nav-link" data-nav="solutions" href="{{root}}pages/solutions/"><i class="fa-solid fa-chart-column text-[.75rem]"></i>Solutions<i class="fa-solid fa-chevron-down dd-chev"></i></a>
+      <a class="nav-link" data-nav="about" href="{{root}}pages/about/"><i class="fa-solid fa-circle-info"></i>About Us</a>
+      <a class="nav-link" data-nav="pricing" href="{{root}}pages/pricing/"><i class="fa-solid fa-tag text-[.75rem]"></i>Pricing</a>
+      <a class="nav-link" data-nav="contact" href="{{root}}pages/contact/"><i class="fa-solid fa-envelope text-[.75rem]"></i>Contact</a>
+    </div>
+    <div class="flex items-center gap-2">
+      <div class="hd-auth"><button type="button" class="hd-link" data-open-auth="in">Sign in</button><button type="button" class="btn btn-outline btn-sm" data-open-auth="up">Sign up</button></div>
+      <div class="hidden xl:block"><a href="{{root}}pages/contact/#book-demo" class="btn btn-primary btn-sm"><i class="fa-solid fa-calendar-check"></i>Book a Demo</a></div>
+      <button id="menu-btn" class="lg:hidden w-11 h-11 rounded-full bg-white/90 grid place-items-center shadow" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="mobile-menu glass-strong">
+    <a class="nav-link" data-nav="home" href="{{root}}index.html"><i class="fa-solid fa-house"></i>Home</a>
+    <a class="nav-link" data-nav="features" href="{{root}}pages/features/"><i class="fa-solid fa-table-cells-large"></i>Features</a>
+    <div class="m-sub" data-sub="features"></div>
+    <a class="nav-link" data-nav="solutions" href="{{root}}pages/solutions/"><i class="fa-solid fa-chart-column"></i>Solutions</a>
+    <div class="m-sub" data-sub="solutions"></div>
+    <a class="nav-link" data-nav="about" href="{{root}}pages/about/"><i class="fa-solid fa-circle-info"></i>About Us</a>
+    <a class="nav-link" data-nav="pricing" href="{{root}}pages/pricing/"><i class="fa-solid fa-tag"></i>Pricing</a>
+    <a class="nav-link" data-nav="contact" href="{{root}}pages/contact/"><i class="fa-solid fa-envelope"></i>Contact</a>
+    <div class="grid grid-cols-2 gap-2 mt-1"><button type="button" class="btn btn-ghost btn-sm" data-open-auth="in">Sign in</button><button type="button" class="btn btn-outline btn-sm" data-open-auth="up">Sign up</button></div>
+    <a class="btn btn-primary mt-1" href="{{root}}pages/contact/#book-demo"><i class="fa-solid fa-calendar-check"></i>Book a Demo</a>
+  </div>
+</header>

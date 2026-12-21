@@ -1,0 +1,52 @@
+/* Predefined FAQ chatbot – no live AI, answers are static. Edit FAQ below. */
+(function () {
+  const ROOT = document.documentElement.dataset.root || "./";
+  const CFG = window.KUNASH_CONFIG;
+  const demoUrl = ROOT + "pages/contact/#book-demo", contactUrl = ROOT + "pages/contact/#contact", pricingUrl = ROOT + "pages/pricing/", featuresUrl = ROOT + "pages/features/";
+  const L = (t, u) => `<a class="underline font-semibold text-orange-600" href="${u}">${t}</a>`;
+  const CTA = (t, u) => `<br><a class="kb-cta" href="${u}">${t} <i class="fa-solid fa-arrow-right"></i></a>`;
+
+  const FAQ = [
+    { q: "What is Kunash CRM?", k: ["what is kunash", "kunash crm", "about"], a: `Kunash CRM is a customer relationship management tool from ${CFG.brand.company} that helps teams capture leads, follow up, manage deals and keep a log of activities in one place.` },
+    { q: "What is CRM used for?", k: ["crm used", "what is crm", "purpose", "why crm"], a: "A CRM keeps your leads, conversations and deals organised in one system so your team always knows who to contact next and where each opportunity stands." },
+    { q: "How does lead management work?", k: ["lead", "registration", "register"], a: `New leads are added through Lead Registration. Once a lead is contacted it moves to Contacted Leads, and promising ones progress to Deals. See ${L("Features", featuresUrl)}.` + CTA("Explore modules", featuresUrl) },
+    { q: "What are the CRM modules?", k: ["module", "available", "features", "feature"], a: `Core modules: Lead Registration, Contacted Leads, Deals, Closed Won and Activities Log. Supporting modules: Settings, Create Invoice and Staff Management. ${L("View all features", featuresUrl)}.` },
+    { q: "How do follow-ups work?", k: ["follow", "contacted"], a: "Leads you have reached out to are tracked under Contacted Leads, so your team can keep engaging them until they are ready to become deals." },
+    { q: "How are deals managed?", k: ["deal", "closed won", "won", "pipeline"], a: "Qualified opportunities are tracked in Deals. When a deal is successful it is recorded under Closed Won." },
+    { q: "What is Activities Log?", k: ["activit", "log", "history"], a: "Activities Log is the module where the actions taken on your leads and deals are recorded, giving the team a clear history of what happened." },
+    { q: "Is invoice creation available?", k: ["invoice", "billing"], a: "Yes — Create Invoice is one of the supporting modules in Kunash CRM." },
+    { q: "How does staff management work?", k: ["staff", "team member", "employee", "user"], a: "Staff Management is a supporting module for managing the people on your team who use the CRM. Ask our team for details of how it fits your setup." },
+    { q: "What are the pricing plans?", k: ["price", "pricing", "plan", "cost", "starter", "enterprise", "professional"], a: `There are three plans: Starter, Professional and Enterprise. Pricing is shared on enquiry — ${L("see the plans", pricingUrl)} or ${L("contact sales", contactUrl)}.` },
+    { q: "Can I book a product demo?", k: ["demo", "book", "trial"], a: `Absolutely — share your preferred date and time and we will set it up.` + CTA("Book a demo", demoUrl) },
+    { q: "How can I contact sales?", k: ["contact", "sales", "phone", "email", "whatsapp", "call"], a: `You can reach the team by email, WhatsApp or callback request from the ${L("Contact section", contactUrl)}.` },
+    { q: "Which businesses can use it?", k: ["business", "industry", "who can", "agency", "consult", "company"], a: "Sales teams, agencies, consultancy firms and growing companies that want a structured way to manage leads and deals." }
+  ];
+  const fallback = `I don't have an answer for that yet. Please ${L("contact our team", contactUrl)} or ${L("book a demo", demoUrl)}.`;
+
+  const $ = id => document.getElementById(id);
+  const log = $("kb-log"), panel = $("kb-panel"), chips = $("kb-chips");
+  if (!log) return;
+  let greeted = false;
+
+  const add = (html, who) => { const d = document.createElement("div"); d.className = "kb-msg " + (who === "u" ? "kb-user" : "kb-bot"); d.innerHTML = html; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; };
+  const esc = s => s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const match = t => { t = t.toLowerCase(); let best = null, score = 0; FAQ.forEach(f => { const s = f.k.filter(k => t.includes(k)).length + (t === f.q.toLowerCase() ? 5 : 0); if (s > score) { score = s; best = f; } }); return best; };
+
+  function ask(text) {
+    add(esc(text), "u");
+    const t = add('<span class="typing"><span></span><span></span><span></span></span>');
+    const f = match(text);
+    setTimeout(() => { t.innerHTML = f ? f.a : fallback; log.scrollTop = log.scrollHeight; }, 700 + Math.random() * 400);
+  }
+  chips.innerHTML = FAQ.map(f => `<button type="button" class="kb-chip whitespace-nowrap">${f.q}</button>`).join("");
+  chips.addEventListener("click", e => { const b = e.target.closest(".kb-chip"); if (b) ask(b.textContent); });
+
+  function toggle(open) {
+    panel.classList.toggle("open", open);
+    if (open && !greeted) { greeted = true; add(`Hi! I'm the Kunash CRM FAQ assistant. Pick a question below or type your own. I give predefined answers — I'm not connected to a live AI.`); }
+  }
+  $("kb-launcher").addEventListener("click", () => toggle(!panel.classList.contains("open")));
+  $("kb-close").addEventListener("click", () => toggle(false));
+  $("kb-form").addEventListener("submit", e => { e.preventDefault(); const v = $("kb-input").value.trim(); if (!v) return; $("kb-input").value = ""; ask(v); });
+  document.querySelectorAll("[data-open-chat]").forEach(b => b.addEventListener("click", () => toggle(true)));
+})();

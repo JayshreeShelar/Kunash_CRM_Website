@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" font-family="Plus Jakarta Sans, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Kunash CRM Contacted Leads preview mockup">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1f2430" flood-opacity=".07"/></filter><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#ea580c"/></linearGradient><linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff3e6"/></linearGradient><clipPath id="win"><rect width="1280" height="800" rx="0"/></clipPath></defs>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f6f7fa" />
+<rect x="0" y="0" width="236" height="800" rx="0" fill="url(#sb)" />
+<line x1="236" y1="0" x2="236" y2="800" stroke="#f0e3d3" stroke-width="1" />
+<rect x="24" y="24" width="40" height="40" rx="12" fill="url(#og)" />
+<text x="44" y="52" font-size="24" font-weight="800" fill="#fff" text-anchor="middle" >K</text>
+<text x="76" y="43" font-size="17" font-weight="800" fill="#1f2430" text-anchor="start" >KUNASH</text>
+<text x="76" y="60" font-size="11" font-weight="700" fill="#f97316" text-anchor="start" letter-spacing="3">CRM</text>
+<rect x="34" y="102" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="43" y="102" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="34" y="111" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="43" y="111" width="7" height="7" rx="2" fill="#9aa1b0"/>
+<text x="64" y="117" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Dashboard</text>
+<circle cx="40" cy="157" r="3.6" fill="#9aa1b0"/><path d="M34 168 q6 -9 12 0z" fill="#9aa1b0"/><path d="M47 156v6M44 159h6" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="167" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Lead Registration</text>
+<rect x="14" y="190" width="208" height="44" rx="13" fill="url(#og)" />
+<path d="M36 205 q-2 10 9 13 l3 -3 -3 -3 -2 1.5 q-3 -1.5 -4 -4.5 l1.5 -2z" fill="#fff"/>
+<text x="64" y="217" font-size="14.5" font-weight="700" fill="#fff" text-anchor="start" >Contacted Leads</text>
+<circle cx="39" cy="260" r="5" fill="none" stroke="#9aa1b0" stroke-width="2"/><circle cx="45" cy="260" r="5" fill="none" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="267" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Deals</text>
+<path d="M37 304h10v5a5 5 0 0 1 -10 0z" fill="#9aa1b0"/><rect x="40" y="313" width="4" height="3" fill="#9aa1b0"/><rect x="37" y="316" width="10" height="2.5" rx="1" fill="#9aa1b0"/>
+<text x="64" y="317" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Closed Won</text>
+<circle cx="42" cy="360" r="7" fill="none" stroke="#9aa1b0" stroke-width="2"/><path d="M42 356v4.5l3 2" stroke="#9aa1b0" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="64" y="367" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Activities Log</text>
+<path d="M36 402h9l3 3v13h-12z" fill="none" stroke="#9aa1b0" stroke-width="2" stroke-linejoin="round"/><path d="M39 410h6M39 414h6" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="417" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Create Invoice</text>
+<circle cx="39" cy="457" r="3.2" fill="#9aa1b0"/><circle cx="46" cy="458" r="2.6" fill="#9aa1b0" opacity=".7"/><path d="M34 468 q5 -9 10 0z" fill="#9aa1b0"/><path d="M43 468 q3 -6 7 0z" fill="#9aa1b0" opacity=".7"/>
+<text x="64" y="467" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Staff Management</text>
+<circle cx="42" cy="528" r="3" fill="none" stroke="#9aa1b0" stroke-width="2"/><circle cx="42" cy="528" r="7" fill="none" stroke="#9aa1b0" stroke-width="2.2" stroke-dasharray="3 2.6"/>
+<text x="64" y="535" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Settings</text>
+<rect x="236" y="0" width="1044" height="72" rx="0" fill="#fff" />
+<line x1="236" y1="72" x2="1280" y2="72" stroke="#eceef3" stroke-width="1" />
+<text x="272" y="44" font-size="23" font-weight="800" fill="#1f2430" text-anchor="start" >Contacted Leads</text>
+<rect x="850" y="18" width="230" height="38" rx="19" fill="#f3f4f8" />
+<circle cx="874" cy="37" r="6" fill="none" stroke="#9aa1b0" stroke-width="2"/>
+<text x="892" y="42" font-size="13" font-weight="500" fill="#9aa1b0" text-anchor="start" >Search…</text>
+<circle cx="1118" cy="37" r="19" fill="#f3f4f8"/><path d="M1111 43h14l-2-3v-5a5 5 0 0 0 -10 0v5z" fill="#9aa1b0"/>
+<circle cx="1180" cy="37" r="19" fill="url(#og)"/>
+<text x="1180" y="43" font-size="13" font-weight="800" fill="#fff" text-anchor="middle" >KC</text>
+<text x="1208" y="34" font-size="13" font-weight="700" fill="#1f2430" text-anchor="start" >Admin</text>
+<text x="1208" y="50" font-size="11" font-weight="500" fill="#6b7280" text-anchor="start" >Sales team</text>
+<text x="1256" y="784" font-size="11" font-weight="500" fill="#a3a9b6" text-anchor="end" >Preview mockup · sample data · replace with your real screenshot</text>
+<rect x="264" y="96" width="974" height="664" rx="18" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<rect x="292" y="120" width="54" height="34" rx="17" fill="url(#og)" />
+<text x="319.0" y="142" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle" >All</text>
+<rect x="356" y="120" width="70" height="34" rx="17" fill="#f3f4f8" />
+<text x="391.0" y="142" font-size="12.5" font-weight="700" fill="#4b5563" text-anchor="middle" >Today</text>
+<rect x="436" y="120" width="102" height="34" rx="17" fill="#f3f4f8" />
+<text x="487.0" y="142" font-size="12.5" font-weight="700" fill="#4b5563" text-anchor="middle" >This week</text>
+<rect x="548" y="120" width="150" height="34" rx="17" fill="#f3f4f8" />
+<text x="623.0" y="142" font-size="12.5" font-weight="700" fill="#4b5563" text-anchor="middle" >Needs follow-up</text>
+<rect x="980" y="118" width="230" height="38" rx="19" fill="#f3f4f8" />
+<text x="1000" y="142" font-size="13" font-weight="500" fill="#9aa1b0" text-anchor="start" >Filter leads…</text>
+<rect x="278" y="178" width="946" height="40" rx="10" fill="#f8f9fb" />
+<text x="292" y="203" font-size="12" font-weight="700" fill="#6b7280" text-anchor="start" >Lead</text>
+<text x="520" y="203" font-size="12" font-weight="700" fill="#6b7280" text-anchor="start" >Company</text>
+<text x="730" y="203" font-size="12" font-weight="700" fill="#6b7280" text-anchor="start" >Contacted on</text>
+<text x="880" y="203" font-size="12" font-weight="700" fill="#6b7280" text-anchor="start" >Status</text>
+<text x="1040" y="203" font-size="12" font-weight="700" fill="#6b7280" text-anchor="start" >Next follow-up</text>
+<circle cx="310" cy="256" r="18" fill="#f97316"/>
+<text x="310" y="260.5" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >AM</text>
+<text x="340" y="254" font-size="14" font-weight="700" fill="#1f2430" text-anchor="start" >Aarav Mehta</text>
+<text x="340" y="272" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >aarav@northwind.example</text>
+<text x="520" y="262" font-size="13.5" font-weight="500" fill="#1f2430" text-anchor="start" >Northwind Traders</text>
+<text x="730" y="262" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >12 Dec 2026</text>
+<rect x="880" y="244" width="91.6" height="24" rx="12" fill="#ecfdf5" />
+<text x="925.8" y="260" font-size="12" font-weight="700" fill="#059669" text-anchor="middle" >Interested</text>
+<text x="1040" y="262" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >19 Dec · 11:00</text>
+<line x1="292" y1="292" x2="1210" y2="292" stroke="#eceef3" stroke-width="1" />
+<circle cx="310" cy="330" r="18" fill="#6366f1"/>
+<text x="310" y="334.5" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >IK</text>
+<text x="340" y="328" font-size="14" font-weight="700" fill="#1f2430" text-anchor="start" >Isha Kapoor</text>
+<text x="340" y="346" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >isha@bluepeak.example</text>
+<text x="520" y="336" font-size="13.5" font-weight="500" fill="#1f2430" text-anchor="start" >Bluepeak Consulting</text>
+<text x="730" y="336" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >13 Dec 2026</text>
+<rect x="880" y="318" width="84.63999999999999" height="24" rx="12" fill="#ffedd5" />
+<text x="922.3199999999999" y="334" font-size="12" font-weight="700" fill="#c2410c" text-anchor="middle" >Follow-up</text>
+<text x="1040" y="336" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >20 Dec · 11:00</text>
+<line x1="292" y1="366" x2="1210" y2="366" stroke="#eceef3" stroke-width="1" />
+<circle cx="310" cy="404" r="18" fill="#10b981"/>
+<text x="310" y="408.5" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >RD</text>
+<text x="340" y="402" font-size="14" font-weight="700" fill="#1f2430" text-anchor="start" >Rohan Desai</text>
+<text x="340" y="420" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >rohan@lumen.example</text>
+<text x="520" y="410" font-size="13.5" font-weight="500" fill="#1f2430" text-anchor="start" >Lumen Agency</text>
+<text x="730" y="410" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >14 Dec 2026</text>
+<rect x="880" y="392" width="84.63999999999999" height="24" rx="12" fill="#eef2ff" />
+<text x="922.3199999999999" y="408" font-size="12" font-weight="700" fill="#4f46e5" text-anchor="middle" >Call back</text>
+<text x="1040" y="410" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >21 Dec · 11:00</text>
+<line x1="292" y1="440" x2="1210" y2="440" stroke="#eceef3" stroke-width="1" />
+<circle cx="310" cy="478" r="18" fill="#ec4899"/>
+<text x="310" y="482.5" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >MN</text>
+<text x="340" y="476" font-size="14" font-weight="700" fill="#1f2430" text-anchor="start" >Meera Nair</text>
+<text x="340" y="494" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >meera@orbit.example</text>
+<text x="520" y="484" font-size="13.5" font-weight="500" fill="#1f2430" text-anchor="start" >Orbit Retail</text>
+<text x="730" y="484" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >15 Dec 2026</text>
+<rect x="880" y="466" width="91.6" height="24" rx="12" fill="#ecfdf5" />
+<text x="925.8" y="482" font-size="12" font-weight="700" fill="#059669" text-anchor="middle" >Interested</text>
+<text x="1040" y="484" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >22 Dec · 11:00</text>
+<line x1="292" y1="514" x2="1210" y2="514" stroke="#eceef3" stroke-width="1" />
+<circle cx="310" cy="552" r="18" fill="#0ea5e9"/>
+<text x="310" y="556.5" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >KS</text>
+<text x="340" y="550" font-size="14" font-weight="700" fill="#1f2430" text-anchor="start" >Kabir Shah</text>
+<text x="340" y="568" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >kabir@sunrise.example</text>
+<text x="520" y="558" font-size="13.5" font-weight="500" fill="#1f2430" text-anchor="start" >Sunrise Logistics</text>
+<text x="730" y="558" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >16 Dec 2026</text>
+<rect x="880" y="540" width="84.63999999999999" height="24" rx="12" fill="#ffedd5" />
+<text x="922.3199999999999" y="556" font-size="12" font-weight="700" fill="#c2410c" text-anchor="middle" >Follow-up</text>
+<text x="1040" y="558" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >23 Dec · 11:00</text>
+<line x1="292" y1="588" x2="1210" y2="588" stroke="#eceef3" stroke-width="1" />
+<circle cx="310" cy="626" r="18" fill="#f59e0b"/>
+<text x="310" y="630.5" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >AR</text>
+<text x="340" y="624" font-size="14" font-weight="700" fill="#1f2430" text-anchor="start" >Anaya Rao</text>
+<text x="340" y="642" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >anaya@pixel.example</text>
+<text x="520" y="632" font-size="13.5" font-weight="500" fill="#1f2430" text-anchor="start" >Pixel &amp; Co</text>
+<text x="730" y="632" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >17 Dec 2026</text>
+<rect x="880" y="614" width="84.63999999999999" height="24" rx="12" fill="#eef2ff" />
+<text x="922.3199999999999" y="630" font-size="12" font-weight="700" fill="#4f46e5" text-anchor="middle" >Call back</text>
+<text x="1040" y="632" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >24 Dec · 11:00</text>
+<line x1="292" y1="662" x2="1210" y2="662" stroke="#eceef3" stroke-width="1" />
+<circle cx="310" cy="700" r="18" fill="#f97316"/>
+<text x="310" y="704.5" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" >AM</text>
+<text x="340" y="698" font-size="14" font-weight="700" fill="#1f2430" text-anchor="start" >Aarav Mehta</text>
+<text x="340" y="716" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >aarav@northwind.example</text>
+<text x="520" y="706" font-size="13.5" font-weight="500" fill="#1f2430" text-anchor="start" >Northwind Traders</text>
+<text x="730" y="706" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >18 Dec 2026</text>
+<rect x="880" y="688" width="91.6" height="24" rx="12" fill="#ecfdf5" />
+<text x="925.8" y="704" font-size="12" font-weight="700" fill="#059669" text-anchor="middle" >Interested</text>
+<text x="1040" y="706" font-size="13" font-weight="500" fill="#374151" text-anchor="start" >25 Dec · 11:00</text>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" font-family="Plus Jakarta Sans, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Kunash CRM Deals preview mockup">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1f2430" flood-opacity=".07"/></filter><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#ea580c"/></linearGradient><linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff3e6"/></linearGradient><clipPath id="win"><rect width="1280" height="800" rx="0"/></clipPath></defs>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f6f7fa" />
+<rect x="0" y="0" width="236" height="800" rx="0" fill="url(#sb)" />
+<line x1="236" y1="0" x2="236" y2="800" stroke="#f0e3d3" stroke-width="1" />
+<rect x="24" y="24" width="40" height="40" rx="12" fill="url(#og)" />
+<text x="44" y="52" font-size="24" font-weight="800" fill="#fff" text-anchor="middle" >K</text>
+<text x="76" y="43" font-size="17" font-weight="800" fill="#1f2430" text-anchor="start" >KUNASH</text>
+<text x="76" y="60" font-size="11" font-weight="700" fill="#f97316" text-anchor="start" letter-spacing="3">CRM</text>
+<rect x="34" y="102" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="43" y="102" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="34" y="111" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="43" y="111" width="7" height="7" rx="2" fill="#9aa1b0"/>
+<text x="64" y="117" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Dashboard</text>
+<circle cx="40" cy="157" r="3.6" fill="#9aa1b0"/><path d="M34 168 q6 -9 12 0z" fill="#9aa1b0"/><path d="M47 156v6M44 159h6" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="167" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Lead Registration</text>
+<path d="M36 205 q-2 10 9 13 l3 -3 -3 -3 -2 1.5 q-3 -1.5 -4 -4.5 l1.5 -2z" fill="#9aa1b0"/>
+<text x="64" y="217" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Contacted Leads</text>
+<rect x="14" y="240" width="208" height="44" rx="13" fill="url(#og)" />
+<circle cx="39" cy="260" r="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="45" cy="260" r="5" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="64" y="267" font-size="14.5" font-weight="700" fill="#fff" text-anchor="start" >Deals</text>
+<path d="M37 304h10v5a5 5 0 0 1 -10 0z" fill="#9aa1b0"/><rect x="40" y="313" width="4" height="3" fill="#9aa1b0"/><rect x="37" y="316" width="10" height="2.5" rx="1" fill="#9aa1b0"/>
+<text x="64" y="317" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Closed Won</text>
+<circle cx="42" cy="360" r="7" fill="none" stroke="#9aa1b0" stroke-width="2"/><path d="M42 356v4.5l3 2" stroke="#9aa1b0" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="64" y="367" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Activities Log</text>
+<path d="M36 402h9l3 3v13h-12z" fill="none" stroke="#9aa1b0" stroke-width="2" stroke-linejoin="round"/><path d="M39 410h6M39 414h6" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="417" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Create Invoice</text>
+<circle cx="39" cy="457" r="3.2" fill="#9aa1b0"/><circle cx="46" cy="458" r="2.6" fill="#9aa1b0" opacity=".7"/><path d="M34 468 q5 -9 10 0z" fill="#9aa1b0"/><path d="M43 468 q3 -6 7 0z" fill="#9aa1b0" opacity=".7"/>
+<text x="64" y="467" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Staff Management</text>
+<circle cx="42" cy="528" r="3" fill="none" stroke="#9aa1b0" stroke-width="2"/><circle cx="42" cy="528" r="7" fill="none" stroke="#9aa1b0" stroke-width="2.2" stroke-dasharray="3 2.6"/>
+<text x="64" y="535" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Settings</text>
+<rect x="236" y="0" width="1044" height="72" rx="0" fill="#fff" />
+<line x1="236" y1="72" x2="1280" y2="72" stroke="#eceef3" stroke-width="1" />
+<text x="272" y="44" font-size="23" font-weight="800" fill="#1f2430" text-anchor="start" >Deals</text>
+<rect x="850" y="18" width="230" height="38" rx="19" fill="#f3f4f8" />
+<circle cx="874" cy="37" r="6" fill="none" stroke="#9aa1b0" stroke-width="2"/>
+<text x="892" y="42" font-size="13" font-weight="500" fill="#9aa1b0" text-anchor="start" >Search…</text>
+<circle cx="1118" cy="37" r="19" fill="#f3f4f8"/><path d="M1111 43h14l-2-3v-5a5 5 0 0 0 -10 0v5z" fill="#9aa1b0"/>
+<circle cx="1180" cy="37" r="19" fill="url(#og)"/>
+<text x="1180" y="43" font-size="13" font-weight="800" fill="#fff" text-anchor="middle" >KC</text>
+<text x="1208" y="34" font-size="13" font-weight="700" fill="#1f2430" text-anchor="start" >Admin</text>
+<text x="1208" y="50" font-size="11" font-weight="500" fill="#6b7280" text-anchor="start" >Sales team</text>
+<text x="1256" y="784" font-size="11" font-weight="500" fill="#a3a9b6" text-anchor="end" >Preview mockup · sample data · replace with your real screenshot</text>
+<rect x="264" y="96" width="230" height="664" rx="20" fill="#eef0f5" />
+<circle cx="288" cy="128" r="6" fill="#f97316"/>
+<text x="304" y="133" font-size="14.5" font-weight="800" fill="#1f2430" text-anchor="start" >New</text>
+<rect x="440" y="116" width="28.38" height="24" rx="12" fill="#fff" />
+<text x="454.19" y="132" font-size="11" font-weight="700" fill="#374151" text-anchor="middle" >3</text>
+<rect x="276" y="156" width="206" height="134" rx="16" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="292" y="190" font-size="14" font-weight="800" fill="#1f2430" text-anchor="start" >Northwind Traders</text>
+<text x="292" y="210" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >Deal value: sample</text>
+<rect x="292" y="224" width="174" height="7" rx="3.5" fill="#f1f2f6" />
+<rect x="292" y="224" width="60" height="7" rx="3.5" fill="#f97316" />
+<circle cx="304" cy="260" r="13" fill="#f97316"/>
+<text x="304" y="264.5" font-size="9.75" font-weight="700" fill="#fff" text-anchor="middle" >AM</text>
+<text x="324" y="264" font-size="12" font-weight="600" fill="#4b5563" text-anchor="start" >Aarav Mehta</text>
+<rect x="276" y="306" width="206" height="134" rx="16" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="292" y="340" font-size="14" font-weight="800" fill="#1f2430" text-anchor="start" >Bluepeak Consulting</text>
+<text x="292" y="360" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >Deal value: sample</text>
+<rect x="292" y="374" width="174" height="7" rx="3.5" fill="#f1f2f6" />
+<rect x="292" y="374" width="66" height="7" rx="3.5" fill="#f97316" />
+<circle cx="304" cy="410" r="13" fill="#6366f1"/>
+<text x="304" y="414.5" font-size="9.75" font-weight="700" fill="#fff" text-anchor="middle" >IK</text>
+<text x="324" y="414" font-size="12" font-weight="600" fill="#4b5563" text-anchor="start" >Isha Kapoor</text>
+<rect x="276" y="456" width="206" height="134" rx="16" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="292" y="490" font-size="14" font-weight="800" fill="#1f2430" text-anchor="start" >Orbit Retail</text>
+<text x="292" y="510" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >Deal value: sample</text>
+<rect x="292" y="524" width="174" height="7" rx="3.5" fill="#f1f2f6" />
+<rect x="292" y="524" width="72" height="7" rx="3.5" fill="#f97316" />
+<circle cx="304" cy="560" r="13" fill="#ec4899"/>
+<text x="304" y="564.5" font-size="9.75" font-weight="700" fill="#fff" text-anchor="middle" >MN</text>
+<text x="324" y="564" font-size="12" font-weight="600" fill="#4b5563" text-anchor="start" >Meera Nair</text>
+<rect x="508" y="96" width="230" height="664" rx="20" fill="#eef0f5" />
+<circle cx="532" cy="128" r="6" fill="#6366f1"/>
+<text x="548" y="133" font-size="14.5" font-weight="800" fill="#1f2430" text-anchor="start" >Contacted</text>
+<rect x="684" y="116" width="28.38" height="24" rx="12" fill="#fff" />
+<text x="698.19" y="132" font-size="11" font-weight="700" fill="#374151" text-anchor="middle" >2</text>
+<rect x="520" y="156" width="206" height="134" rx="16" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="536" y="190" font-size="14" font-weight="800" fill="#1f2430" text-anchor="start" >Lumen Agency</text>
+<text x="536" y="210" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >Deal value: sample</text>
+<rect x="536" y="224" width="174" height="7" rx="3.5" fill="#f1f2f6" />
+<rect x="536" y="224" width="90" height="7" rx="3.5" fill="#6366f1" />
+<circle cx="548" cy="260" r="13" fill="#10b981"/>
+<text x="548" y="264.5" font-size="9.75" font-weight="700" fill="#fff" text-anchor="middle" >RD</text>
+<text x="568" y="264" font-size="12" font-weight="600" fill="#4b5563" text-anchor="start" >Rohan Desai</text>
+<rect x="520" y="306" width="206" height="134" rx="16" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="536" y="340" font-size="14" font-weight="800" fill="#1f2430" text-anchor="start" >Pixel &amp; Co</text>
+<text x="536" y="360" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >Deal value: sample</text>
+<rect x="536" y="374" width="174" height="7" rx="3.5" fill="#f1f2f6" />
+<rect x="536" y="374" width="96" height="7" rx="3.5" fill="#6366f1" />
+<circle cx="548" cy="410" r="13" fill="#f59e0b"/>
+<text x="548" y="414.5" font-size="9.75" font-weight="700" fill="#fff" text-anchor="middle" >AR</text>
+<text x="568" y="414" font-size="12" font-weight="600" fill="#4b5563" text-anchor="start" >Anaya Rao</text>
+<rect x="752" y="96" width="230" height="664" rx="20" fill="#eef0f5" />
+<circle cx="776" cy="128" r="6" fill="#0ea5e9"/>
+<text x="792" y="133" font-size="14.5" font-weight="800" fill="#1f2430" text-anchor="start" >In Deals</text>
+<rect x="928" y="116" width="28.38" height="24" rx="12" fill="#fff" />
+<text x="942.19" y="132" font-size="11" font-weight="700" fill="#374151" text-anchor="middle" >2</text>
+<rect x="764" y="156" width="206" height="134" rx="16" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="780" y="190" font-size="14" font-weight="800" fill="#1f2430" text-anchor="start" >Sunrise Logistics</text>
+<text x="780" y="210" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >Deal value: sample</text>
+<rect x="780" y="224" width="174" height="7" rx="3.5" fill="#f1f2f6" />
+<rect x="780" y="224" width="120" height="7" rx="3.5" fill="#0ea5e9" />
+<circle cx="792" cy="260" r="13" fill="#0ea5e9"/>
+<text x="792" y="264.5" font-size="9.75" font-weight="700" fill="#fff" text-anchor="middle" >KS</text>
+<text x="812" y="264" font-size="12" font-weight="600" fill="#4b5563" text-anchor="start" >Kabir Shah</text>
+<rect x="764" y="306" width="206" height="134" rx="16" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="780" y="340" font-size="14" font-weight="800" fill="#1f2430" text-anchor="start" >Orbit Retail</text>
+<text x="780" y="360" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >Deal value: sample</text>
+<rect x="780" y="374" width="174" height="7" rx="3.5" fill="#f1f2f6" />
+<rect x="780" y="374" width="126" height="7" rx="3.5" fill="#0ea5e9" />
+<circle cx="792" cy="410" r="13" fill="#ec4899"/>
+<text x="792" y="414.5" font-size="9.75" font-weight="700" fill="#fff" text-anchor="middle" >MN</text>
+<text x="812" y="414" font-size="12" font-weight="600" fill="#4b5563" text-anchor="start" >Meera Nair</text>
+<rect x="996" y="96" width="230" height="664" rx="20" fill="#eef0f5" />
+<circle cx="1020" cy="128" r="6" fill="#10b981"/>
+<text x="1036" y="133" font-size="14.5" font-weight="800" fill="#1f2430" text-anchor="start" >Closed</text>
+<rect x="1172" y="116" width="28.38" height="24" rx="12" fill="#fff" />
+<text x="1186.19" y="132" font-size="11" font-weight="700" fill="#374151" text-anchor="middle" >1</text>
+<rect x="1008" y="156" width="206" height="134" rx="16" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="1024" y="190" font-size="14" font-weight="800" fill="#1f2430" text-anchor="start" >Bluepeak Consulting</text>
+<text x="1024" y="210" font-size="11.5" font-weight="500" fill="#6b7280" text-anchor="start" >Deal value: sample</text>
+<rect x="1024" y="224" width="174" height="7" rx="3.5" fill="#f1f2f6" />
+<rect x="1024" y="224" width="150" height="7" rx="3.5" fill="#10b981" />
+<circle cx="1036" cy="260" r="13" fill="#6366f1"/>
+<text x="1036" y="264.5" font-size="9.75" font-weight="700" fill="#fff" text-anchor="middle" >IK</text>
+<text x="1056" y="264" font-size="12" font-weight="600" fill="#4b5563" text-anchor="start" >Isha Kapoor</text>
+</svg>

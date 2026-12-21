@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" font-family="Plus Jakarta Sans, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Kunash CRM Settings preview mockup">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1f2430" flood-opacity=".07"/></filter><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#ea580c"/></linearGradient><linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff3e6"/></linearGradient><clipPath id="win"><rect width="1280" height="800" rx="0"/></clipPath></defs>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f6f7fa" />
+<rect x="0" y="0" width="236" height="800" rx="0" fill="url(#sb)" />
+<line x1="236" y1="0" x2="236" y2="800" stroke="#f0e3d3" stroke-width="1" />
+<rect x="24" y="24" width="40" height="40" rx="12" fill="url(#og)" />
+<text x="44" y="52" font-size="24" font-weight="800" fill="#fff" text-anchor="middle" >K</text>
+<text x="76" y="43" font-size="17" font-weight="800" fill="#1f2430" text-anchor="start" >KUNASH</text>
+<text x="76" y="60" font-size="11" font-weight="700" fill="#f97316" text-anchor="start" letter-spacing="3">CRM</text>
+<rect x="34" y="102" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="43" y="102" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="34" y="111" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="43" y="111" width="7" height="7" rx="2" fill="#9aa1b0"/>
+<text x="64" y="117" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Dashboard</text>
+<circle cx="40" cy="157" r="3.6" fill="#9aa1b0"/><path d="M34 168 q6 -9 12 0z" fill="#9aa1b0"/><path d="M47 156v6M44 159h6" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="167" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Lead Registration</text>
+<path d="M36 205 q-2 10 9 13 l3 -3 -3 -3 -2 1.5 q-3 -1.5 -4 -4.5 l1.5 -2z" fill="#9aa1b0"/>
+<text x="64" y="217" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Contacted Leads</text>
+<circle cx="39" cy="260" r="5" fill="none" stroke="#9aa1b0" stroke-width="2"/><circle cx="45" cy="260" r="5" fill="none" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="267" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Deals</text>
+<path d="M37 304h10v5a5 5 0 0 1 -10 0z" fill="#9aa1b0"/><rect x="40" y="313" width="4" height="3" fill="#9aa1b0"/><rect x="37" y="316" width="10" height="2.5" rx="1" fill="#9aa1b0"/>
+<text x="64" y="317" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Closed Won</text>
+<circle cx="42" cy="360" r="7" fill="none" stroke="#9aa1b0" stroke-width="2"/><path d="M42 356v4.5l3 2" stroke="#9aa1b0" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="64" y="367" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Activities Log</text>
+<path d="M36 402h9l3 3v13h-12z" fill="none" stroke="#9aa1b0" stroke-width="2" stroke-linejoin="round"/><path d="M39 410h6M39 414h6" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="417" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Create Invoice</text>
+<circle cx="39" cy="457" r="3.2" fill="#9aa1b0"/><circle cx="46" cy="458" r="2.6" fill="#9aa1b0" opacity=".7"/><path d="M34 468 q5 -9 10 0z" fill="#9aa1b0"/><path d="M43 468 q3 -6 7 0z" fill="#9aa1b0" opacity=".7"/>
+<text x="64" y="467" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Staff Management</text>
+<rect x="14" y="508" width="208" height="44" rx="13" fill="url(#og)" />
+<circle cx="42" cy="528" r="3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="42" cy="528" r="7" fill="none" stroke="#fff" stroke-width="2.2" stroke-dasharray="3 2.6"/>
+<text x="64" y="535" font-size="14.5" font-weight="700" fill="#fff" text-anchor="start" >Settings</text>
+<rect x="236" y="0" width="1044" height="72" rx="0" fill="#fff" />
+<line x1="236" y1="72" x2="1280" y2="72" stroke="#eceef3" stroke-width="1" />
+<text x="272" y="44" font-size="23" font-weight="800" fill="#1f2430" text-anchor="start" >Settings</text>
+<rect x="850" y="18" width="230" height="38" rx="19" fill="#f3f4f8" />
+<circle cx="874" cy="37" r="6" fill="none" stroke="#9aa1b0" stroke-width="2"/>
+<text x="892" y="42" font-size="13" font-weight="500" fill="#9aa1b0" text-anchor="start" >Search…</text>
+<circle cx="1118" cy="37" r="19" fill="#f3f4f8"/><path d="M1111 43h14l-2-3v-5a5 5 0 0 0 -10 0v5z" fill="#9aa1b0"/>
+<circle cx="1180" cy="37" r="19" fill="url(#og)"/>
+<text x="1180" y="43" font-size="13" font-weight="800" fill="#fff" text-anchor="middle" >KC</text>
+<text x="1208" y="34" font-size="13" font-weight="700" fill="#1f2430" text-anchor="start" >Admin</text>
+<text x="1208" y="50" font-size="11" font-weight="500" fill="#6b7280" text-anchor="start" >Sales team</text>
+<text x="1256" y="784" font-size="11" font-weight="500" fill="#a3a9b6" text-anchor="end" >Preview mockup · sample data · replace with your real screenshot</text>
+<rect x="264" y="96" width="260" height="664" rx="18" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<rect x="280" y="124" width="228" height="44" rx="12" fill="#fff7ed" />
+<rect x="280" y="134" width="4" height="24" rx="2" fill="#f97316" />
+<text x="304" y="151" font-size="14" font-weight="700" fill="#ea580c" text-anchor="start" >Company profile</text>
+<text x="304" y="207" font-size="14" font-weight="500" fill="#4b5563" text-anchor="start" >Lead sources</text>
+<text x="304" y="263" font-size="14" font-weight="500" fill="#4b5563" text-anchor="start" >Lead stages</text>
+<text x="304" y="319" font-size="14" font-weight="500" fill="#4b5563" text-anchor="start" >Notifications</text>
+<text x="304" y="375" font-size="14" font-weight="500" fill="#4b5563" text-anchor="start" >Invoice details</text>
+<text x="304" y="431" font-size="14" font-weight="500" fill="#4b5563" text-anchor="start" >Preferences</text>
+<rect x="544" y="96" width="694" height="664" rx="18" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="574" y="138" font-size="19" font-weight="800" fill="#1f2430" text-anchor="start" >Company profile</text>
+<text x="574" y="160" font-size="13" font-weight="500" fill="#6b7280" text-anchor="start" >Configure how the CRM works for your business.</text>
+<rect x="574" y="186" width="76" height="76" rx="20" fill="url(#og)" />
+<text x="612" y="238" font-size="38" font-weight="800" fill="#fff" text-anchor="middle" >K</text>
+<rect x="670" y="208" width="150" height="40" rx="20.0" fill="#fff" stroke="#e3e6ec" stroke-width="1" />
+<text x="745.0" y="233.0" font-size="13" font-weight="700" fill="#1f2430" text-anchor="middle" >Upload logo</text>
+<text x="574" y="304" font-size="12.5" font-weight="700" fill="#374151" text-anchor="start" >Business name</text>
+<rect x="574" y="314" width="292" height="46" rx="12" fill="#f8f9fb" stroke="#e6e9ef" stroke-width="1" />
+<text x="590" y="343" font-size="14" font-weight="500" fill="#1f2430" text-anchor="start" >Kunash Media</text>
+<text x="886" y="304" font-size="12.5" font-weight="700" fill="#374151" text-anchor="start" >Business email</text>
+<rect x="886" y="314" width="292" height="46" rx="12" fill="#f8f9fb" stroke="#e6e9ef" stroke-width="1" />
+<text x="902" y="343" font-size="14" font-weight="500" fill="#1f2430" text-anchor="start" >hello@company.example</text>
+<text x="574" y="402" font-size="12.5" font-weight="700" fill="#374151" text-anchor="start" >Time zone</text>
+<rect x="574" y="412" width="292" height="46" rx="12" fill="#f8f9fb" stroke="#e6e9ef" stroke-width="1" />
+<text x="590" y="441" font-size="14" font-weight="500" fill="#1f2430" text-anchor="start" >Asia/Kolkata</text>
+<text x="886" y="402" font-size="12.5" font-weight="700" fill="#374151" text-anchor="start" >Currency</text>
+<rect x="886" y="412" width="292" height="46" rx="12" fill="#f8f9fb" stroke="#e6e9ef" stroke-width="1" />
+<text x="902" y="441" font-size="14" font-weight="500" fill="#1f2430" text-anchor="start" >INR (₹)</text>
+<text x="574" y="552" font-size="14" font-weight="600" fill="#1f2430" text-anchor="start" >Email notifications</text>
+<rect x="1120" y="534" width="52" height="28" rx="14" fill="url(#og)" />
+<circle cx="1158" cy="548" r="11" fill="#fff"/>
+<text x="574" y="612" font-size="14" font-weight="600" fill="#1f2430" text-anchor="start" >Daily follow-up summary</text>
+<rect x="1120" y="594" width="52" height="28" rx="14" fill="#d9dde5" />
+<circle cx="1134" cy="608" r="11" fill="#fff"/>
+<text x="574" y="672" font-size="14" font-weight="600" fill="#1f2430" text-anchor="start" >Show activity on dashboard</text>
+<rect x="1120" y="654" width="52" height="28" rx="14" fill="url(#og)" />
+<circle cx="1158" cy="668" r="11" fill="#fff"/>
+<rect x="574" y="706" width="150" height="42" rx="21.0" fill="url(#og)" />
+<text x="649.0" y="732.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" >Save changes</text>
+</svg>

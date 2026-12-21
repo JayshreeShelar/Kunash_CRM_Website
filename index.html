@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunash CRM – Manage Leads, Track Deals, Grow Your Business</title>
+<meta name="description" content="Kunash CRM by Kunash Media: register leads, manage follow-ups, track deals, log activities and create invoices in one CRM. Book a demo.">
+<meta name="theme-color" content="#fff7ed">
+<meta property="og:title" content="Kunash CRM – Manage Leads, Track Deals, Grow Your Business"><meta property="og:description" content="Kunash CRM by Kunash Media: register leads, manage follow-ups, track deals, log activities and create invoices in one CRM. Book a demo."><meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="./assets/logo/kunash-mark.png">
+<script>(function(d){var r=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(!r)d.classList.add('motion');try{if(sessionStorage.getItem('kwipe')){sessionStorage.removeItem('kwipe');if(!r)d.classList.add('wipe-in')}}catch(e){}setTimeout(function(){d.classList.add('fx-fail')},5000)})(document.documentElement)</script>
+<link rel="preload" href="./assets/fonts/bricolage-grotesque-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./css/fonts.css">
+<link rel="stylesheet" href="./assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="./css/tailwind.css">
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="./css/dashboard.css">
+<link rel="stylesheet" href="./css/sections.css">
+<link rel="stylesheet" href="./css/animations.css">
+<script src="./js/config.js"></script>
+<script src="./js/vendor/gsap.min.js" defer></script>
+<script src="./js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="./js/dashboard.js" defer></script>
+<script src="./js/animations.js" defer></script>
+<script src="./js/main.js" defer></script>
+<script src="./js/modals.js" defer></script>
+<script src="pages/home/home.js" defer></script>
+<link rel="stylesheet" href="./css/glass.css">
+<script src="./js/glass.js" defer></script>
+</head>
+<body>
+<div class="bg-stage" aria-hidden="true">
+<svg class="bgart" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+ <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fdba74" stop-opacity="0"/><stop offset=".5" stop-color="#f97316" stop-opacity=".55"/><stop offset="1" stop-color="#ea580c" stop-opacity=".15"/></linearGradient>
+ <linearGradient id="gb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fdba74" stop-opacity=".05"/><stop offset="1" stop-color="#f97316" stop-opacity=".22"/></linearGradient></defs>
+ <g class="b-rings" stroke="#f97316" stroke-opacity=".16"><circle cx="1240" cy="170" r="60"/><circle cx="1240" cy="170" r="110" stroke-dasharray="3 7"/><circle cx="1240" cy="170" r="165"/><circle cx="1240" cy="170" r="6" fill="#f97316" fill-opacity=".35" stroke="none"/></g>
+ <g class="b-net" stroke="#f97316" stroke-opacity=".2"><path d="M90 150L210 90L330 170L260 290L120 260Z"/><path d="M210 90L260 290M330 170L120 260"/>
+  <g fill="#fff" stroke-opacity=".4"><circle cx="90" cy="150" r="7"/><circle cx="210" cy="90" r="9"/><circle cx="330" cy="170" r="7"/><circle cx="260" cy="290" r="8"/><circle cx="120" cy="260" r="6"/></g></g>
+ <g class="b-bars" fill="url(#gb)"><rect x="1050" y="740" width="34" height="90" rx="6"/><rect x="1100" y="700" width="34" height="130" rx="6"/><rect x="1150" y="650" width="34" height="180" rx="6"/><rect x="1200" y="600" width="34" height="230" rx="6"/><rect x="1250" y="540" width="34" height="290" rx="6"/><rect x="1300" y="470" width="34" height="360" rx="6"/></g>
+ <path class="b-line l1" d="M-20 820C180 800 260 700 420 720S640 640 780 560 1040 470 1220 330 1380 200 1470 150" stroke="url(#gl)" stroke-width="2.5"/>
+ <path class="b-line l2" d="M-20 880C200 860 320 790 480 800S720 740 860 660 1100 590 1280 470 1400 380 1470 330" stroke="url(#gl)" stroke-width="1.5" stroke-opacity=".6"/>
+ <circle class="b-dot" cx="1220" cy="330" r="7" fill="#f97316" fill-opacity=".5"/>
+</svg></div>
+<div class="wipe" aria-hidden="true"></div>
+<div id="site-header"></div>
+<main class="pt-28">
+
+<section class="section hero !pt-6 md:!pt-10" id="hero">
+ <div class="hero-arc" aria-hidden="true"></div>
+ <div class="grid lg:grid-cols-[1.14fr_1fr] gap-10 items-center">
+  <div class="hero-copy relative z-10">
+   <span class="kicker hfx"><i class="fa-solid fa-sun"></i>Welcome to Kunash CRM</span>
+   <h1 class="display font-semibold text-[2.5rem] sm:text-[2.9rem] xl:text-[3.3rem] leading-[1.05] mt-6" data-split data-hero>Manage Leads<span class="dot">.</span><br><span class="h-grad">Track Deals.</span><br>Grow Your Business<span class="dot">.</span></h1>
+   <p class="text-lg md:text-xl text-gray-600 mt-6 max-w-xl leading-relaxed hfx">A powerful and easy-to-use CRM to streamline your sales process and build lasting customer relationships.</p>
+   <div class="flex flex-wrap gap-3 mt-8 hfx">
+    <a class="btn btn-primary" href="./pages/contact/#book-demo">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+    <button type="button" class="btn btn-ghost" data-open-demo><i class="fa-solid fa-circle-play text-orange-500 text-lg"></i>View Demo</button>
+    <a class="btn btn-outline" href="./pages/contact/#book-demo"><i class="fa-solid fa-calendar-check"></i>Book a Demo</a>
+   </div>
+   <div class="grid grid-cols-3 gap-3 mt-10 max-w-lg hfx">
+    <div class="hero-stat"><p class="display font-semibold text-3xl h-grad"><span data-count="8">8</span></p><p class="text-xs text-gray-600 font-semibold mt-1">CRM modules</p></div>
+    <div class="hero-stat"><p class="display font-semibold text-3xl h-grad"><span data-count="4">4</span></p><p class="text-xs text-gray-600 font-semibold mt-1">step workflow</p></div>
+    <div class="hero-stat"><p class="display font-semibold text-3xl h-grad"><span data-count="3">3</span></p><p class="text-xs text-gray-600 font-semibold mt-1">plans to choose</p></div>
+   </div>
+  </div>
+  <div class="relative device-wrap" data-device>
+   <div class="hero-ring r1 hfx" aria-hidden="true"></div><div class="hero-ring r2 hfx" aria-hidden="true"></div>
+   <div class="orb w-24 h-24 -right-6 -top-8 float-2 hfx" aria-hidden="true"></div>
+   <div class="orb white w-12 h-12 -left-4 bottom-24 float-3 hfx" aria-hidden="true"></div>
+   <div class="orb w-40 h-40 -right-16 -bottom-14 float hfx" aria-hidden="true"></div>
+   <div class="dev-s"><div class="dev-g hfx relative">
+    <div class="device"><div class="device-bezel"><div class="device-screen"><div data-dashboard data-manual></div></div></div></div>
+    <div class="float-chip hfx" style="left:-2.5rem;top:-1.2rem"><div class="fc glass-strong float-2"><span class="icon-grad !w-10 !h-10 !rounded-xl"><i class="fa-solid fa-user-plus"></i></span><span><b>Lead registered</b><small>Lead Registration</small></span></div></div>
+    <div class="float-chip hfx" style="right:-1.5rem;top:34%"><div class="fc glass-strong float-3"><span class="icon-grad !w-10 !h-10 !rounded-xl"><i class="fa-solid fa-trophy"></i></span><span><b>Deal won</b><small>Closed Won</small></span></div></div>
+    <div class="float-chip hfx" style="left:-2.5rem;bottom:-1.6rem"><div class="fc glass-strong float"><span class="icon-grad !w-10 !h-10 !rounded-xl"><i class="fa-solid fa-chart-line"></i></span><span><b>Track every deal</b><small>from lead to close</small></span></div></div>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="py-4" aria-label="CRM modules"><div class="marquee"><div class="marquee-track">
+ <span class="pill glass"><i class="fa-solid fa-user-plus"></i>Lead Registration</span><span class="pill glass"><i class="fa-solid fa-phone-volume"></i>Contacted Leads</span><span class="pill glass"><i class="fa-solid fa-handshake"></i>Deals</span><span class="pill glass"><i class="fa-solid fa-trophy"></i>Closed Won</span><span class="pill glass"><i class="fa-solid fa-clock-rotate-left"></i>Activities Log</span><span class="pill glass"><i class="fa-solid fa-gear"></i>Settings</span><span class="pill glass"><i class="fa-solid fa-file-invoice"></i>Create Invoice</span><span class="pill glass"><i class="fa-solid fa-users-gear"></i>Staff Management</span><span class="pill glass"><i class="fa-solid fa-user-plus"></i>Lead Registration</span><span class="pill glass"><i class="fa-solid fa-phone-volume"></i>Contacted Leads</span><span class="pill glass"><i class="fa-solid fa-handshake"></i>Deals</span><span class="pill glass"><i class="fa-solid fa-trophy"></i>Closed Won</span><span class="pill glass"><i class="fa-solid fa-clock-rotate-left"></i>Activities Log</span><span class="pill glass"><i class="fa-solid fa-gear"></i>Settings</span><span class="pill glass"><i class="fa-solid fa-file-invoice"></i>Create Invoice</span><span class="pill glass"><i class="fa-solid fa-users-gear"></i>Staff Management</span>
+</div></div></section>
+
+<section class="section" id="workflow-section">
+ <div class="max-w-3xl mx-auto text-center"><span class="kicker"><i class="fa-solid fa-wand-magic-sparkles"></i>Simple 4-step process</span>
+<h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Your complete <span class="h-grad">CRM workflow</span></h2><p class="text-gray-600 mt-4 text-lg" data-rise data-self>Four simple steps that take every opportunity from the first enquiry to a closed deal.</p></div>
+ <div class="notes mt-12" data-notes><article class="note n1"><span class="note-n">01</span><span class="icon-soft !w-10 !h-10 note-ic"><i class="fa-solid fa-user-plus"></i></span>
+<h3 class="font-semibold text-xl mt-3">Capture Leads</h3><p class="text-[.92rem] text-gray-700 mt-2 leading-relaxed">Register new leads in Lead Registration so every opportunity starts with a clear, organised record.</p>
+<a class="text-sm font-semibold text-orange-700 mt-3 inline-flex items-center gap-1.5 group" href="./pages/features/#lead-registration">Explore Lead Registration <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a></article><article class="note n2"><span class="note-n">02</span><span class="icon-soft !w-10 !h-10 note-ic"><i class="fa-solid fa-comments"></i></span>
+<h3 class="font-semibold text-xl mt-3">Track & Engage</h3><p class="text-[.92rem] text-gray-700 mt-2 leading-relaxed">Follow the leads you have reached out to in Contacted Leads and keep every conversation moving.</p>
+<a class="text-sm font-semibold text-orange-700 mt-3 inline-flex items-center gap-1.5 group" href="./pages/features/#contacted-leads">Explore Contacted Leads <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a></article><article class="note n3"><span class="note-n">03</span><span class="icon-soft !w-10 !h-10 note-ic"><i class="fa-solid fa-handshake"></i></span>
+<h3 class="font-semibold text-xl mt-3">Close Deals</h3><p class="text-[.92rem] text-gray-700 mt-2 leading-relaxed">Manage promising opportunities in Deals and record your successes in Closed Won.</p>
+<a class="text-sm font-semibold text-orange-700 mt-3 inline-flex items-center gap-1.5 group" href="./pages/features/#deals">Explore Deals <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a></article><article class="note n4"><span class="note-n">04</span><span class="icon-soft !w-10 !h-10 note-ic"><i class="fa-solid fa-chart-line"></i></span>
+<h3 class="font-semibold text-xl mt-3">Grow Business</h3><p class="text-[.92rem] text-gray-700 mt-2 leading-relaxed">Use the Activities Log, invoicing and staff tools to keep your whole team working together.</p>
+<a class="text-sm font-semibold text-orange-700 mt-3 inline-flex items-center gap-1.5 group" href="./pages/features/#activities-log">Explore Activities Log <i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i></a></article></div>
+</section>
+
+<section class="section band">
+ <div class="max-w-3xl mx-auto text-center"><span class="kicker"><i class="fa-solid fa-wand-magic-sparkles"></i>Key benefits</span>
+<h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Everything your sales team needs, <span class="h-grad">in one place</span></h2><p class="text-gray-600 mt-4 text-lg" data-rise data-self>Eight modules working together, from capturing a lead to creating the invoice.</p></div>
+ <div class="hub-wrap mt-10"><ul class="hub-col" data-rise="left" data-stagger=".14"><li class="hub-it hub-l"><span class="icon-soft"><i class="fa-solid fa-user-plus"></i></span><div><b>Lead Registration</b><small>Capture every enquiry as a lead</small></div></li><li class="hub-it hub-l"><span class="icon-soft"><i class="fa-solid fa-phone-volume"></i></span><div><b>Contacted Leads</b><small>Keep follow-ups moving</small></div></li><li class="hub-it hub-l"><span class="icon-soft"><i class="fa-solid fa-handshake"></i></span><div><b>Deals</b><small>See where each deal stands</small></div></li><li class="hub-it hub-l"><span class="icon-soft"><i class="fa-solid fa-trophy"></i></span><div><b>Closed Won</b><small>Record the deals you win</small></div></li></ul>
+<div class="hub-mid" data-rise="zoom" data-self><div class="hub-glow" aria-hidden="true"></div><div class="hub-shot"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Dashboard</span></div>
+<img data-shot="dashboard" src="./assets/screenshots/dashboard.svg" alt="Kunash CRM dashboard preview" width="1280" height="800" loading="lazy" decoding="async"></div></div></div>
+<ul class="hub-col" data-rise="right" data-stagger=".14"><li class="hub-it hub-r"><span class="icon-soft"><i class="fa-solid fa-clock-rotate-left"></i></span><div><b>Activities Log</b><small>A record of every activity</small></div></li><li class="hub-it hub-r"><span class="icon-soft"><i class="fa-solid fa-file-invoice"></i></span><div><b>Create Invoice</b><small>Invoice from inside the CRM</small></div></li><li class="hub-it hub-r"><span class="icon-soft"><i class="fa-solid fa-users-gear"></i></span><div><b>Staff Management</b><small>Manage your team</small></div></li><li class="hub-it hub-r"><span class="icon-soft"><i class="fa-solid fa-gear"></i></span><div><b>Settings</b><small>Configure it your way</small></div></li></ul></div>
+ <p class="text-center mt-8" data-rise data-self><a class="btn btn-ghost" href="./pages/features/">Explore all 8 modules <i class="fa-solid fa-arrow-right"></i></a></p>
+</section>
+
+<section id="walkthrough" class="section">
+ <div class="max-w-3xl mx-auto text-center"><span class="kicker"><i class="fa-solid fa-wand-magic-sparkles"></i>Interactive product walkthrough</span>
+<h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Take a quick tour of <span class="h-grad">Kunash CRM</span></h2><p class="text-gray-600 mt-4 text-lg" data-rise data-self>Swipe, click the side screens or use the arrows — the tour also plays on its own.</p></div>
+ <div class="cf" id="cf" data-rise data-self><div class="cf-stage" id="cf-stage"><div class="cf-slide" data-i="0" role="group" aria-label="Dashboard"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Dashboard</span></div>
+<img data-shot="dashboard" src="./assets/screenshots/dashboard.svg" alt="Dashboard screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div><div class="cf-slide" data-i="1" role="group" aria-label="Lead Registration"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Lead Registration</span></div>
+<img data-shot="lead-registration" src="./assets/screenshots/lead-registration.svg" alt="Lead Registration screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div><div class="cf-slide" data-i="2" role="group" aria-label="Contacted Leads"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Contacted Leads</span></div>
+<img data-shot="contacted-leads" src="./assets/screenshots/contacted-leads.svg" alt="Contacted Leads screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div><div class="cf-slide" data-i="3" role="group" aria-label="Deals"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Deals</span></div>
+<img data-shot="deals" src="./assets/screenshots/deals.svg" alt="Deals screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div><div class="cf-slide" data-i="4" role="group" aria-label="Closed Won"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Closed Won</span></div>
+<img data-shot="closed-won" src="./assets/screenshots/closed-won.svg" alt="Closed Won screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div><div class="cf-slide" data-i="5" role="group" aria-label="Activities Log"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Activities Log</span></div>
+<img data-shot="activities-log" src="./assets/screenshots/activities-log.svg" alt="Activities Log screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div><div class="cf-slide" data-i="6" role="group" aria-label="Create Invoice"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Create Invoice</span></div>
+<img data-shot="create-invoice" src="./assets/screenshots/create-invoice.svg" alt="Create Invoice screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div><div class="cf-slide" data-i="7" role="group" aria-label="Staff Management"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Staff Management</span></div>
+<img data-shot="staff-management" src="./assets/screenshots/staff-management.svg" alt="Staff Management screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div><div class="cf-slide" data-i="8" role="group" aria-label="Settings"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Settings</span></div>
+<img data-shot="settings" src="./assets/screenshots/settings.svg" alt="Settings screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div></div>
+<div class="cf-info"><span class="icon-grad"><i id="cf-icon" class="fa-solid fa-gauge"></i></span><div><h3 class="font-semibold text-xl" id="cf-title">Dashboard</h3><p class="text-gray-600 text-sm mt-0.5" id="cf-desc"></p></div></div>
+<div class="cf-ctrl"><button type="button" id="cf-prev" aria-label="Previous screen"><i class="fa-solid fa-arrow-left"></i></button><div class="cf-dots" id="cf-dots"></div><button type="button" id="cf-next" aria-label="Next screen"><i class="fa-solid fa-arrow-right"></i></button></div></div>
+</section>
+
+<section class="section overflow-x-clip">
+ <div class="grid lg:grid-cols-[1fr_1fr] gap-10 items-center">
+  <div><span class="kicker"><i class="fa-solid fa-briefcase"></i>Business benefits</span>
+   <h2 class="sec-title text-3xl mt-4" data-split>Built for teams that <span class="h-grad">sell</span></h2>
+   <div class="ledger" data-ledger><div class="led-row"><span class="led-n">01</span><div><h3 class="font-semibold text-lg"><i class="fa-solid fa-eye text-orange-500 mr-2 text-base"></i>See the pipeline</h3><p class="text-sm text-gray-600 mt-1">From new leads to Closed Won, know where each opportunity stands.</p></div></div><div class="led-row"><span class="led-n">02</span><div><h3 class="font-semibold text-lg"><i class="fa-solid fa-list-check text-orange-500 mr-2 text-base"></i>Follow up with focus</h3><p class="text-sm text-gray-600 mt-1">See which leads your team has already contacted.</p></div></div><div class="led-row"><span class="led-n">03</span><div><h3 class="font-semibold text-lg"><i class="fa-solid fa-people-group text-orange-500 mr-2 text-base"></i>Work together</h3><p class="text-sm text-gray-600 mt-1">Share one record of customer activity across the team.</p></div></div><div class="led-row"><span class="led-n">04</span><div><h3 class="font-semibold text-lg"><i class="fa-solid fa-sliders text-orange-500 mr-2 text-base"></i>Fit your process</h3><p class="text-sm text-gray-600 mt-1">Use Settings to configure the CRM for your business.</p></div></div></div></div>
+  <div class="relative" data-rise="right" data-self><div data-chartcard></div></div>
+ </div>
+</section>
+
+<section class="section" id="connect"><div class="grid lg:grid-cols-[1fr_1.1fr] gap-10 items-center">
+ <div><span class="kicker"><i class="fa-solid fa-comments"></i>Stay connected</span>
+ <h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Reach us on <span class="h-grad">every channel</span></h2>
+ <p class="text-gray-600 mt-4 max-w-lg" data-rise data-self>WhatsApp, Instagram, Facebook, LinkedIn, YouTube or email &mdash; pick the channel you like and talk to the Kunash team. Your enquiries all reach one place.</p>
+ <a class="btn btn-primary mt-7" href="./pages/contact/#contact" data-rise data-self>Talk to us <i class="fa-solid fa-arrow-right"></i></a></div>
+ <div id="connect-map" class="cmap" data-rise="zoom" data-self></div></div></section>
+<section class="section overflow-x-clip">
+ <div class="grid lg:grid-cols-[.85fr_1.4fr] gap-8 items-start">
+  <div class="lg:sticky lg:top-28"><span class="kicker"><i class="fa-solid fa-circle-question"></i>FAQ</span>
+   <h2 class="sec-title text-3xl md:text-4xl mt-4" data-split>Got questions? <span class="h-grad">We have answers</span></h2>
+   <p class="text-gray-600 mt-3" data-rise data-self>Quick answers before you book a demo.</p>
+   <div class="faq-help mt-5" data-rise data-self><i class="fa-solid fa-headset"></i><div><b>Still curious?</b><p class="text-sm text-gray-600">Ask Kunash in the chat, or talk to our team.</p><a class="text-sm font-semibold text-orange-600 mt-1 inline-block" href="./pages/contact/#book-demo">Book a demo <i class="fa-solid fa-arrow-right text-xs"></i></a></div></div></div>
+  <div class="faq-list" data-rise="right"><details class="faq2"><summary><span class="faq-n">01</span><span class="faq-q">What is Kunash CRM?</span><i class="fa-solid fa-chevron-down"></i></summary><p class="faq-a">A CRM from Kunash Media to register leads, track follow-ups, manage deals, log activities, create invoices and manage staff.</p></details><details class="faq2"><summary><span class="faq-n">02</span><span class="faq-q">Can I see it in action?</span><i class="fa-solid fa-chevron-down"></i></summary><p class="faq-a">Yes. Use the interactive walkthrough above or <a class="underline text-orange-600 font-semibold" href="./pages/contact/#book-demo">book a live demo</a>. The screens on this website are illustrative previews.</p></details><details class="faq2"><summary><span class="faq-n">03</span><span class="faq-q">How much does it cost?</span><i class="fa-solid fa-chevron-down"></i></summary><p class="faq-a">We offer Starter, Professional and Enterprise plans. See the <a class="underline text-orange-600 font-semibold" href="./pages/pricing/">Pricing page</a> or send an enquiry.</p></details><details class="faq2"><summary><span class="faq-n">04</span><span class="faq-q">Which businesses can use it?</span><i class="fa-solid fa-chevron-down"></i></summary><p class="faq-a">Sales teams, agencies, consultancy firms and growing companies. <a class="underline text-orange-600 font-semibold" href="./pages/solutions/">See solutions</a>.</p></details></div>
+ </div>
+</section>
+<section class="section !pt-6"><div class="panel-warm p-7 md:p-10 text-center">
+<div class="orb w-44 h-44 -right-12 -top-14 opacity-80 float-2" aria-hidden="true"></div><div class="orb white w-14 h-14 left-10 bottom-10 float-3" aria-hidden="true"></div>
+<div class="hero-ring" style="inset:-45% 12% -80% 12%;opacity:.55" aria-hidden="true"></div>
+<span class="kicker relative"><i class="fa-solid fa-wand-magic-sparkles"></i>Ready when you are</span>
+<h2 class="sec-title text-3xl md:text-4xl mt-5 relative" data-split>See Kunash CRM <span class="h-grad">in action</span></h2>
+<p class="text-gray-600 mt-4 max-w-xl mx-auto relative">Book a demo and we will walk you through the modules that matter to your business.</p>
+<div class="mt-8 flex flex-wrap justify-center gap-3 relative" data-rise>
+<a class="btn btn-primary" href="./pages/contact/#book-demo"><i class="fa-solid fa-calendar-check"></i>Book a Demo</a>
+<button type="button" class="btn btn-ghost" data-open-demo><i class="fa-solid fa-circle-play text-orange-500 text-lg"></i>View Demo</button>
+<a class="btn btn-ghost" href="./pages/contact/#contact"><i class="fa-solid fa-paper-plane"></i>Send an Enquiry</a>
+</div><i class="glow-base" data-glow aria-hidden="true"></i></div></section>
+
+</main>
+<div id="site-footer"></div>
+<div id="site-social"></div>
+<div id="site-chatbot"></div>
+</body>
+</html>

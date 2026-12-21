@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing – Kunash CRM Plans</title>
+<meta name="description" content="Kunash CRM Starter, Professional and Enterprise plans. Compare plans and send an enquiry.">
+<meta name="theme-color" content="#fff7ed">
+<meta property="og:title" content="Pricing – Kunash CRM Plans"><meta property="og:description" content="Kunash CRM Starter, Professional and Enterprise plans. Compare plans and send an enquiry."><meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="../../assets/logo/kunash-mark.png">
+<script>(function(d){var r=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(!r)d.classList.add('motion');try{if(sessionStorage.getItem('kwipe')){sessionStorage.removeItem('kwipe');if(!r)d.classList.add('wipe-in')}}catch(e){}setTimeout(function(){d.classList.add('fx-fail')},5000)})(document.documentElement)</script>
+<link rel="preload" href="../../assets/fonts/bricolage-grotesque-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../../css/tailwind.css">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/dashboard.css">
+<link rel="stylesheet" href="../../css/sections.css">
+<link rel="stylesheet" href="../../css/animations.css">
+<script src="../../js/config.js"></script>
+<script src="../../js/vendor/gsap.min.js" defer></script>
+<script src="../../js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../js/dashboard.js" defer></script>
+<script src="../../js/animations.js" defer></script>
+<script src="../../js/main.js" defer></script>
+<script src="../../js/modals.js" defer></script>
+<script src="pricing.js" defer></script>
+<link rel="stylesheet" href="../../css/glass.css">
+<script src="../../js/glass.js" defer></script>
+</head>
+<body>
+<div class="bg-stage" aria-hidden="true">
+<svg class="bgart" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+ <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fdba74" stop-opacity="0"/><stop offset=".5" stop-color="#f97316" stop-opacity=".55"/><stop offset="1" stop-color="#ea580c" stop-opacity=".15"/></linearGradient>
+ <linearGradient id="gb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fdba74" stop-opacity=".05"/><stop offset="1" stop-color="#f97316" stop-opacity=".22"/></linearGradient></defs>
+ <g class="b-rings" stroke="#f97316" stroke-opacity=".16"><circle cx="1240" cy="170" r="60"/><circle cx="1240" cy="170" r="110" stroke-dasharray="3 7"/><circle cx="1240" cy="170" r="165"/><circle cx="1240" cy="170" r="6" fill="#f97316" fill-opacity=".35" stroke="none"/></g>
+ <g class="b-net" stroke="#f97316" stroke-opacity=".2"><path d="M90 150L210 90L330 170L260 290L120 260Z"/><path d="M210 90L260 290M330 170L120 260"/>
+  <g fill="#fff" stroke-opacity=".4"><circle cx="90" cy="150" r="7"/><circle cx="210" cy="90" r="9"/><circle cx="330" cy="170" r="7"/><circle cx="260" cy="290" r="8"/><circle cx="120" cy="260" r="6"/></g></g>
+ <g class="b-bars" fill="url(#gb)"><rect x="1050" y="740" width="34" height="90" rx="6"/><rect x="1100" y="700" width="34" height="130" rx="6"/><rect x="1150" y="650" width="34" height="180" rx="6"/><rect x="1200" y="600" width="34" height="230" rx="6"/><rect x="1250" y="540" width="34" height="290" rx="6"/><rect x="1300" y="470" width="34" height="360" rx="6"/></g>
+ <path class="b-line l1" d="M-20 820C180 800 260 700 420 720S640 640 780 560 1040 470 1220 330 1380 200 1470 150" stroke="url(#gl)" stroke-width="2.5"/>
+ <path class="b-line l2" d="M-20 880C200 860 320 790 480 800S720 740 860 660 1100 590 1280 470 1400 380 1470 330" stroke="url(#gl)" stroke-width="1.5" stroke-opacity=".6"/>
+ <circle class="b-dot" cx="1220" cy="330" r="7" fill="#f97316" fill-opacity=".5"/>
+</svg></div>
+<div class="wipe" aria-hidden="true"></div>
+<div id="site-header"></div>
+<main class="pt-28">
+
+<section class="section !pt-6 text-center relative">
+ <div class="orb w-16 h-16 left-[8%] top-10 float-2 hidden md:block" aria-hidden="true"></div><div class="orb white w-10 h-10 right-[10%] top-24 float-3 hidden md:block" aria-hidden="true"></div>
+ <span class="kicker"><i class="fa-solid fa-tag"></i>Pricing</span>
+ <h1 class="display font-semibold text-3xl md:text-5xl mt-6 leading-[1.05]" data-split>Plans that <span class="h-grad">grow with you</span></h1>
+ <p class="text-lg text-gray-600 mt-5 max-w-2xl mx-auto" data-rise data-self>Choose the plan that fits your team. Share your requirements and we will send you the details.</p>
+</section>
+<section class="section !pt-10"><div id="plan-cards" class="plans grid md:grid-cols-3 gap-6 lg:gap-8 items-stretch"></div></section>
+<section class="section band">
+ <div class="max-w-3xl mx-auto text-center"><span class="kicker"><i class="fa-solid fa-wand-magic-sparkles"></i>Compare plans</span>
+<h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Plan <span class="h-grad">comparison</span></h2><p class="text-gray-600 mt-4 text-lg" data-rise data-self>See exactly what each plan includes.</p></div>
+ <div class="glass-strong rounded-[2rem] mt-10 overflow-x-auto" data-rise data-self><table id="cmp" class="cmp w-full min-w-[620px]"></table></div>
+</section>
+<section class="section !pt-4"><div class="panel-warm p-8 md:p-12 grid md:grid-cols-[1.2fr_1fr] gap-8 items-center">
+ <div class="relative"><span class="chip">Need help choosing?</span><h2 class="sec-title text-2xl md:text-3xl mt-4" data-split>Not sure which plan <span class="h-grad">fits</span>?</h2><p class="text-gray-600 mt-3">Tell us about your team and how you sell. We will recommend a sensible starting point and show you the product.</p></div>
+ <div class="flex flex-col sm:flex-row md:flex-col gap-3 relative" data-rise><a class="btn btn-primary" href="../../pages/contact/#book-demo"><i class="fa-solid fa-calendar-check"></i>Book a Demo</a><a class="btn btn-ghost" id="price-wa" href="../../pages/contact/#contact"><i class="fa-brands fa-whatsapp text-green-500"></i>Ask on WhatsApp</a></div>
+ <i class="glow-base" data-glow aria-hidden="true"></i>
+</div></section>
+<section class="section max-w-4xl !pt-2"><div class="max-w-3xl mx-auto text-center"><span class="kicker"><i class="fa-solid fa-wand-magic-sparkles"></i>Pricing FAQ</span>
+<h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Pricing <span class="h-grad">questions</span></h2></div>
+<div class="mt-8"><div class="fchat" id="fchat" data-rise data-self><div class="fc-list"><button type="button" class="fc-q on" data-i="0"><i class="fa-regular fa-comment-dots"></i><span>What does each plan cost?</span></button><button type="button" class="fc-q" data-i="1"><i class="fa-regular fa-comment-dots"></i><span>Can I see the product before choosing?</span></button><button type="button" class="fc-q" data-i="2"><i class="fa-regular fa-comment-dots"></i><span>Can plans be customised?</span></button></div>
+<div class="fc-win"><div class="fc-head"><span class="fc-av"><i class="fa-solid fa-headset"></i></span><div><b>Kunash assistant</b><small>Answers to common questions</small></div></div>
+<div class="fc-body" aria-live="polite"><div class="fc-me" id="fc-me"></div><div class="fc-bot"><span class="fc-av sm"><i class="fa-solid fa-headset"></i></span><div class="fc-bub" id="fc-bub"></div></div></div></div>
+<div hidden id="fc-data"><div class="fc-ans" hidden data-i="0">The price of each plan is on the cards above. Enterprise is quoted for your requirements — use Contact Sales and our team will get back to you.</div><div class="fc-ans" hidden data-i="1">Yes — <a class="underline text-orange-600 font-semibold" href="../../pages/contact/#book-demo">book a demo</a>.</div><div class="fc-ans" hidden data-i="2">Enterprise requirements are discussed individually. Contact us with what you need.</div></div></div></div></section>
+<section class="section !pt-6"><div class="panel-warm p-7 md:p-10 text-center">
+<div class="orb w-44 h-44 -right-12 -top-14 opacity-80 float-2" aria-hidden="true"></div><div class="orb white w-14 h-14 left-10 bottom-10 float-3" aria-hidden="true"></div>
+<div class="hero-ring" style="inset:-45% 12% -80% 12%;opacity:.55" aria-hidden="true"></div>
+<span class="kicker relative"><i class="fa-solid fa-wand-magic-sparkles"></i>Ready when you are</span>
+<h2 class="sec-title text-3xl md:text-4xl mt-5 relative" data-split>Start the <span class="h-grad">conversation</span></h2>
+<p class="text-gray-600 mt-4 max-w-xl mx-auto relative">Send an enquiry and we will help you pick the right plan.</p>
+<div class="mt-8 flex flex-wrap justify-center gap-3 relative" data-rise>
+<a class="btn btn-primary" href="../../pages/contact/#book-demo"><i class="fa-solid fa-calendar-check"></i>Book a Demo</a>
+<button type="button" class="btn btn-ghost" data-open-demo><i class="fa-solid fa-circle-play text-orange-500 text-lg"></i>View Demo</button>
+<a class="btn btn-ghost" href="../../pages/contact/#contact"><i class="fa-solid fa-paper-plane"></i>Send an Enquiry</a>
+</div><i class="glow-base" data-glow aria-hidden="true"></i></div></section>
+
+</main>
+<div id="site-footer"></div>
+<div id="site-social"></div>
+<div id="site-chatbot"></div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" font-family="Plus Jakarta Sans, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Kunash CRM Activities Log preview mockup">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1f2430" flood-opacity=".07"/></filter><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#ea580c"/></linearGradient><linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff3e6"/></linearGradient><clipPath id="win"><rect width="1280" height="800" rx="0"/></clipPath></defs>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f6f7fa" />
+<rect x="0" y="0" width="236" height="800" rx="0" fill="url(#sb)" />
+<line x1="236" y1="0" x2="236" y2="800" stroke="#f0e3d3" stroke-width="1" />
+<rect x="24" y="24" width="40" height="40" rx="12" fill="url(#og)" />
+<text x="44" y="52" font-size="24" font-weight="800" fill="#fff" text-anchor="middle" >K</text>
+<text x="76" y="43" font-size="17" font-weight="800" fill="#1f2430" text-anchor="start" >KUNASH</text>
+<text x="76" y="60" font-size="11" font-weight="700" fill="#f97316" text-anchor="start" letter-spacing="3">CRM</text>
+<rect x="34" y="102" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="43" y="102" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="34" y="111" width="7" height="7" rx="2" fill="#9aa1b0"/><rect x="43" y="111" width="7" height="7" rx="2" fill="#9aa1b0"/>
+<text x="64" y="117" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Dashboard</text>
+<circle cx="40" cy="157" r="3.6" fill="#9aa1b0"/><path d="M34 168 q6 -9 12 0z" fill="#9aa1b0"/><path d="M47 156v6M44 159h6" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="167" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Lead Registration</text>
+<path d="M36 205 q-2 10 9 13 l3 -3 -3 -3 -2 1.5 q-3 -1.5 -4 -4.5 l1.5 -2z" fill="#9aa1b0"/>
+<text x="64" y="217" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Contacted Leads</text>
+<circle cx="39" cy="260" r="5" fill="none" stroke="#9aa1b0" stroke-width="2"/><circle cx="45" cy="260" r="5" fill="none" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="267" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Deals</text>
+<path d="M37 304h10v5a5 5 0 0 1 -10 0z" fill="#9aa1b0"/><rect x="40" y="313" width="4" height="3" fill="#9aa1b0"/><rect x="37" y="316" width="10" height="2.5" rx="1" fill="#9aa1b0"/>
+<text x="64" y="317" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Closed Won</text>
+<rect x="14" y="340" width="208" height="44" rx="13" fill="url(#og)" />
+<circle cx="42" cy="360" r="7" fill="none" stroke="#fff" stroke-width="2"/><path d="M42 356v4.5l3 2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="64" y="367" font-size="14.5" font-weight="700" fill="#fff" text-anchor="start" >Activities Log</text>
+<path d="M36 402h9l3 3v13h-12z" fill="none" stroke="#9aa1b0" stroke-width="2" stroke-linejoin="round"/><path d="M39 410h6M39 414h6" stroke="#9aa1b0" stroke-width="2"/>
+<text x="64" y="417" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Create Invoice</text>
+<circle cx="39" cy="457" r="3.2" fill="#9aa1b0"/><circle cx="46" cy="458" r="2.6" fill="#9aa1b0" opacity=".7"/><path d="M34 468 q5 -9 10 0z" fill="#9aa1b0"/><path d="M43 468 q3 -6 7 0z" fill="#9aa1b0" opacity=".7"/>
+<text x="64" y="467" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Staff Management</text>
+<circle cx="42" cy="528" r="3" fill="none" stroke="#9aa1b0" stroke-width="2"/><circle cx="42" cy="528" r="7" fill="none" stroke="#9aa1b0" stroke-width="2.2" stroke-dasharray="3 2.6"/>
+<text x="64" y="535" font-size="14.5" font-weight="600" fill="#6b7280" text-anchor="start" >Settings</text>
+<rect x="236" y="0" width="1044" height="72" rx="0" fill="#fff" />
+<line x1="236" y1="72" x2="1280" y2="72" stroke="#eceef3" stroke-width="1" />
+<text x="272" y="44" font-size="23" font-weight="800" fill="#1f2430" text-anchor="start" >Activities Log</text>
+<rect x="850" y="18" width="230" height="38" rx="19" fill="#f3f4f8" />
+<circle cx="874" cy="37" r="6" fill="none" stroke="#9aa1b0" stroke-width="2"/>
+<text x="892" y="42" font-size="13" font-weight="500" fill="#9aa1b0" text-anchor="start" >Search…</text>
+<circle cx="1118" cy="37" r="19" fill="#f3f4f8"/><path d="M1111 43h14l-2-3v-5a5 5 0 0 0 -10 0v5z" fill="#9aa1b0"/>
+<circle cx="1180" cy="37" r="19" fill="url(#og)"/>
+<text x="1180" y="43" font-size="13" font-weight="800" fill="#fff" text-anchor="middle" >KC</text>
+<text x="1208" y="34" font-size="13" font-weight="700" fill="#1f2430" text-anchor="start" >Admin</text>
+<text x="1208" y="50" font-size="11" font-weight="500" fill="#6b7280" text-anchor="start" >Sales team</text>
+<text x="1256" y="784" font-size="11" font-weight="500" fill="#a3a9b6" text-anchor="end" >Preview mockup · sample data · replace with your real screenshot</text>
+<rect x="264" y="96" width="640" height="664" rx="18" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="292" y="136" font-size="19" font-weight="800" fill="#1f2430" text-anchor="start" >Timeline</text>
+<rect x="790" y="116" width="56.8" height="24" rx="12" fill="#f3f4f8" />
+<text x="818.4" y="132" font-size="12" font-weight="700" fill="#374151" text-anchor="middle" >Today</text>
+<line x1="326" y1="176" x2="326" y2="700" stroke="#e3e6ec" stroke-width="3" />
+<circle cx="326" cy="198" r="18" fill="#f9731622"/><circle cx="326" cy="198" r="8" fill="#f97316"/>
+<text x="364" y="194" font-size="15" font-weight="800" fill="#1f2430" text-anchor="start" >Lead registered</text>
+<text x="364" y="216" font-size="13" font-weight="500" fill="#6b7280" text-anchor="start" >Aarav Mehta · Northwind Traders</text>
+<text x="870" y="200" font-size="12.5" font-weight="600" fill="#9aa1b0" text-anchor="end" >09:12</text>
+<rect x="364" y="230" width="500" height="1" rx="0" fill="#eceef3" />
+<circle cx="326" cy="306" r="18" fill="#6366f122"/><circle cx="326" cy="306" r="8" fill="#6366f1"/>
+<text x="364" y="302" font-size="15" font-weight="800" fill="#1f2430" text-anchor="start" >Call logged</text>
+<text x="364" y="324" font-size="13" font-weight="500" fill="#6b7280" text-anchor="start" >Isha Kapoor · follow-up scheduled</text>
+<text x="870" y="308" font-size="12.5" font-weight="600" fill="#9aa1b0" text-anchor="end" >10:05</text>
+<rect x="364" y="338" width="500" height="1" rx="0" fill="#eceef3" />
+<circle cx="326" cy="414" r="18" fill="#0ea5e922"/><circle cx="326" cy="414" r="8" fill="#0ea5e9"/>
+<text x="364" y="410" font-size="15" font-weight="800" fill="#1f2430" text-anchor="start" >Deal created</text>
+<text x="364" y="432" font-size="13" font-weight="500" fill="#6b7280" text-anchor="start" >Lumen Agency moved to Deals</text>
+<text x="870" y="416" font-size="12.5" font-weight="600" fill="#9aa1b0" text-anchor="end" >11:40</text>
+<rect x="364" y="446" width="500" height="1" rx="0" fill="#eceef3" />
+<circle cx="326" cy="522" r="18" fill="#f59e0b22"/><circle cx="326" cy="522" r="8" fill="#f59e0b"/>
+<text x="364" y="518" font-size="15" font-weight="800" fill="#1f2430" text-anchor="start" >Invoice created</text>
+<text x="364" y="540" font-size="13" font-weight="500" fill="#6b7280" text-anchor="start" >Orbit Retail · draft prepared</text>
+<text x="870" y="524" font-size="12.5" font-weight="600" fill="#9aa1b0" text-anchor="end" >13:15</text>
+<rect x="364" y="554" width="500" height="1" rx="0" fill="#eceef3" />
+<circle cx="326" cy="630" r="18" fill="#10b98122"/><circle cx="326" cy="630" r="8" fill="#10b981"/>
+<text x="364" y="626" font-size="15" font-weight="800" fill="#1f2430" text-anchor="start" >Deal closed</text>
+<text x="364" y="648" font-size="13" font-weight="500" fill="#6b7280" text-anchor="start" >Bluepeak Consulting · Closed Won</text>
+<text x="870" y="632" font-size="12.5" font-weight="600" fill="#9aa1b0" text-anchor="end" >15:30</text>
+<rect x="364" y="662" width="500" height="1" rx="0" fill="#eceef3" />
+<rect x="924" y="96" width="314" height="664" rx="18" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
+<text x="950" y="136" font-size="17" font-weight="800" fill="#1f2430" text-anchor="start" >Filter by type</text>
+<rect x="950" y="170" width="262" height="44" rx="12" fill="#f8f9fb" />
+<circle cx="974" cy="192" r="7" fill="#f97316"/>
+<text x="994" y="197" font-size="13.5" font-weight="600" fill="#1f2430" text-anchor="start" >Leads</text>
+<rect x="1170" y="183" width="28" height="18" rx="9" fill="url(#og)" />
+<circle cx="1189" cy="192" r="6.5" fill="#fff"/>
+<rect x="950" y="228" width="262" height="44" rx="12" fill="#f8f9fb" />
+<circle cx="974" cy="250" r="7" fill="#6366f1"/>
+<text x="994" y="255" font-size="13.5" font-weight="600" fill="#1f2430" text-anchor="start" >Calls</text>
+<rect x="1170" y="241" width="28" height="18" rx="9" fill="url(#og)" />
+<circle cx="1189" cy="250" r="6.5" fill="#fff"/>
+<rect x="950" y="286" width="262" height="44" rx="12" fill="#f8f9fb" />
+<circle cx="974" cy="308" r="7" fill="#0ea5e9"/>
+<text x="994" y="313" font-size="13.5" font-weight="600" fill="#1f2430" text-anchor="start" >Deals</text>
+<rect x="1170" y="299" width="28" height="18" rx="9" fill="url(#og)" />
+<circle cx="1189" cy="308" r="6.5" fill="#fff"/>
+<rect x="950" y="344" width="262" height="44" rx="12" fill="#f8f9fb" />
+<circle cx="974" cy="366" r="7" fill="#f59e0b"/>
+<text x="994" y="371" font-size="13.5" font-weight="600" fill="#1f2430" text-anchor="start" >Invoices</text>
+<rect x="1170" y="357" width="28" height="18" rx="9" fill="url(#og)" />
+<circle cx="1189" cy="366" r="6.5" fill="#fff"/>
+<rect x="950" y="402" width="262" height="44" rx="12" fill="#f8f9fb" />
+<circle cx="974" cy="424" r="7" fill="#10b981"/>
+<text x="994" y="429" font-size="13.5" font-weight="600" fill="#1f2430" text-anchor="start" >Won</text>
+<rect x="1170" y="415" width="28" height="18" rx="9" fill="url(#og)" />
+<circle cx="1189" cy="424" r="6.5" fill="#fff"/>
+</svg>

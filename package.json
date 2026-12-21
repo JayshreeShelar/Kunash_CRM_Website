@@ -1,0 +1,9 @@
+{
+  "name": "kunash-crm-website",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i css/tailwind.src.css -o css/tailwind.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i css/tailwind.src.css -o css/tailwind.css --watch"
+  },
+  "devDependencies": { "tailwindcss": "^3.4.0" }
+}

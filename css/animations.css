@@ -1,0 +1,27 @@
+/* Scroll reveal, staggered entrances, page transitions, keyframes */
+.reveal{opacity:0;transform:translateY(32px) scale(.985);filter:blur(4px);transition:opacity .9s cubic-bezier(.22,.8,.24,1),transform .9s cubic-bezier(.22,.8,.24,1),filter .9s;transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none;filter:none}
+.reveal-left{transform:translateX(-44px)}.reveal-right{transform:translateX(44px)}.reveal-zoom{transform:scale(.92)}
+.card.reveal.in,.glass.reveal.in{transition:opacity .9s,transform .45s cubic-bezier(.22,.8,.24,1),box-shadow .45s,filter .9s;transition-delay:0ms}
+body{animation:pagein .7s cubic-bezier(.22,.8,.24,1) backwards}
+body.leaving{opacity:0;transform:translateY(-10px);filter:blur(4px);transition:.28s}
+.float{animation:floaty 6s ease-in-out infinite}.float-2{animation:floaty 7.5s ease-in-out -2s infinite}.float-3{animation:floaty 9s ease-in-out -4s infinite}
+.grad-anim{background-size:200% 200%;animation:gradmove 12s ease infinite}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes devfloat{0%,100%{transform:rotateY(-14deg) rotateX(6deg) rotate(1deg) translateY(0)}50%{transform:rotateY(-12deg) rotateX(5deg) rotate(1deg) translateY(-14px)}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,30px) scale(1.1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes angspin{to{--ang:360deg}}
+@keyframes gradmove{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg) scale(1.15)}75%{transform:rotate(14deg) scale(1.15)}}
+@keyframes ripple{to{transform:scale(4);opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}to{opacity:1;transform:none}}
+@keyframes bounce{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-5px)}}
+@keyframes pulse-ring{0%{box-shadow:0 18px 34px -10px rgba(234,88,12,.85),0 0 0 0 rgba(249,115,22,.5)}70%{box-shadow:0 18px 34px -10px rgba(234,88,12,.85),0 0 0 16px rgba(249,115,22,0)}100%{box-shadow:0 18px 34px -10px rgba(234,88,12,.85),0 0 0 0 rgba(249,115,22,0)}}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes socin{from{opacity:0;transform:translateX(30px) scale(.7)}to{opacity:1;transform:none}}
+@keyframes fadeswap{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fill{to{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none;filter:none}}
