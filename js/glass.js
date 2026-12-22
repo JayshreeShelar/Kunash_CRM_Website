@@ -21,7 +21,7 @@
     document.querySelectorAll(".faq-list").forEach(l => l.classList.add(style));
   }
   document.querySelectorAll("main img, section img").forEach(i => {
-    if (!i.closest(".frame, a, button, .ct-art, .ab-shot") && !i.src.includes("/logo/")) i.classList.add("g-img");
+    if (!i.closest(".frame, a, button, .ct-art, .ab-shot, .ab-art") && !i.src.includes("/logo/")) i.classList.add("g-img");
   });
 
   let pop, last;
