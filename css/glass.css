@@ -140,3 +140,16 @@ div:has(>.ct-art)>.hero-ring{display:none}
 .ab-c p{font-size:.88rem;color:#6b7280;line-height:1.65}
 .ab-cta{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;padding:1.8rem 2rem;border-radius:1.1rem;background:#fff3e8;border:1px solid #f6dfcc}
 .ab-cta h2{font-size:1.25rem;font-weight:600}.ab-cta p{color:#6b7280;font-size:.9rem}
+.ab-g.three{grid-template-columns:1fr}@media(min-width:700px){.ab-g.three{grid-template-columns:repeat(3,1fr)}}
+/* tour: arrows only */
+.cf-dots{display:none!important}
+/* blinking buttons */
+@media(prefers-reduced-motion:no-preference){
+.btn,#kb-launcher{animation:g-blink 2.2s ease-in-out infinite}
+.btn::after{animation:g-shine 3.6s ease-in-out infinite}
+.btn:hover,#kb-launcher:hover{animation-play-state:paused}
+@keyframes g-blink{0%,100%{scale:1;filter:brightness(1)}50%{scale:1.045;filter:brightness(1.14) saturate(1.1)}}
+@keyframes g-shine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}}
+/* compact spacing */
+main>section.section,main>section{padding-top:1.6rem!important;padding-bottom:1.6rem!important}
+main>section.hero,.hero{padding-top:7rem!important}

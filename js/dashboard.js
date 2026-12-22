@@ -33,7 +33,7 @@
     const nav = [["fa-table-cells-large", "Dashboard"], ["fa-user-plus", "Lead Registration"], ["fa-phone-volume", "Contacted Leads"], ["fa-handshake", "Deals"], ["fa-trophy", "Closed Won"], ["fa-clock-rotate-left", "Activities Log"], ["fa-file-invoice", "Create Invoice"], ["fa-users-gear", "Staff Management"], ["fa-gear", "Settings"]];
     const kp = [["Total Leads", "1,250", "+12%", "#fff7ed", "#f97316"], ["Deals", "248", "+18%", "#eef2ff", "#6366f1"], ["Closed Won", "142", "+20%", "#ecfdf5", "#10b981"]];
     const acts = [["AM", "#f97316", "Aarav Mehta", "New lead registered", "2 min ago"], ["IK", "#6366f1", "Isha Kapoor", "Follow-up call logged", "18 min ago"], ["RD", "#10b981", "Rohan Desai", "Deal moved to Closed Won", "1 hr ago"]];
-    el.innerHTML = `<div class="ld" role="img" aria-label="Kunash CRM dashboard preview with sample data"><div class="ld-in">
+    el.innerHTML = `<div class="ld" role="img" aria-label="Kunash CRM dashboard preview"><div class="ld-in">
       <aside class="ld-side"><div class="ld-brand"><img src="${ROOT}assets/logo/kunash-mark.png" alt=""><div><b>KUNASH</b><small>CRM</small></div></div>
         ${nav.map((n, i) => `<div class="ld-nav${i === 0 ? " on" : ""}${n[1] === "Settings" ? " gap" : ""}"><i class="fa-solid ${n[0]}"></i>${n[1]}</div>`).join("")}</aside>
       <section class="ld-main">
@@ -51,8 +51,8 @@
     const L = linePath([22, 30, 28, 44, 40, 58, 54, 76, 70, 92], W - bw, H, max);
     const line = `<g transform="translate(${bw / 2} 0)"><path class="c-line" pathLength="1" stroke-dasharray="1" d="${L.d}" fill="none" stroke="#6366f1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>`;
     const lab = MONTHS.map((m, i) => `<text x="${i * (bw + gap) + bw / 2}" y="${H + 18}" font-size="10" fill="#6b7280" text-anchor="middle">${m}</text>`).join("");
-    el.innerHTML = `<div class="lc" role="img" aria-label="Sales analytics preview chart with sample data"><div class="lc-in">
-      <h5>Sales Overview <em>Sample data</em></h5><p>Monthly closed won and lead trend</p>
+    el.innerHTML = `<div class="lc" role="img" aria-label="Sales analytics preview chart"><div class="lc-in">
+      <h5>Sales Overview</h5><p>Monthly closed won and lead trend</p>
       <div class="lc-grid"><svg viewBox="0 0 ${W} ${H + 26}" aria-hidden="true"><defs><linearGradient id="gb${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs>${bs}${line}${lab}</svg>
       <div class="lc-mini"><div class="ld-card" style="padding:.8em 1em"><small>Pipeline</small>${donutSVG().replace("<svg ", '<svg style="width:5.2em;height:5.2em;transform:rotate(-90deg);margin-top:.3em" ')}</div></div></div></div></div>`;
   }

@@ -28,13 +28,13 @@
   const close = () => { if (pop) { pop.remove(); pop = null; last.focus(); } };
   window.addEventListener("click", e => {
     const a = e.target.closest("a.soc, #connect-map a.nd");
-    if (!a) return;
+    if (!a || /^(https?:|mailto:|tel:)/.test(a.getAttribute("href"))) return; // real links open normally
     e.preventDefault(); e.stopImmediatePropagation();
     close(); last = a;
     const name = a.getAttribute("aria-label"), icon = a.querySelector("i");
-    const set = !(a.querySelector(".tip")?.textContent || "").includes("not set");
+    const set = /^(https?:|mailto:|tel:)/.test(a.getAttribute("href"));
     pop = document.createElement("div"); pop.className = "g-pop";
-    pop.innerHTML = `<div role="dialog" aria-modal="true" aria-label="${name}"><button type="button" aria-label="Close">&times;</button><i class="big ${icon.className}" style="${icon.getAttribute("style")}"></i><h3>${name}</h3><p>${set ? "Connect with Kunash CRM on " + name + "." : "This link is not added yet. You can reach us from the Contact page."}</p><a class="btn btn-primary" href="${a.href}" ${set ? 'target="_blank" rel="noopener noreferrer"' : ""}>${set ? "Open " + name : "Contact us"}</a></div>`;
+    pop.innerHTML = `<div role="dialog" aria-modal="true" aria-label="${name}"><button type="button" aria-label="Close">&times;</button><i class="big ${icon.className}" style="${icon.getAttribute("style")}"></i><h3>${name}</h3><p>${set ? "Connect with Kunash CRM on " + name + "." : "Get in touch with us from the Contact page."}</p><a class="btn btn-primary" href="${a.href}" ${set ? 'target="_blank" rel="noopener noreferrer"' : ""}>${set ? "Open " + name : "Contact us"}</a></div>`;
     document.body.append(pop);
     pop.querySelector("button").focus();
     pop.addEventListener("click", ev => { if (ev.target === pop || ev.target.closest("button")) close(); });
@@ -64,4 +64,17 @@
     });
   }, true);
   addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+})();
+
+/* Contact page: "Book a demo" links land with the form at the top of the screen */
+(() => {
+  const form = document.getElementById("book-demo");
+  if (!form || location.hash !== "#book-demo") return;
+  const go = () => {
+    const y = form.getBoundingClientRect().top + scrollY - 110;
+    if (Math.abs(y - scrollY) < 8) return;
+    const l = window.lenis || window.__lenis;
+    l && l.scrollTo ? l.scrollTo(y, { immediate: true }) : window.scrollTo(0, y);
+  };
+  [400, 1000, 1800, 2800].forEach(t => setTimeout(go, t));
 })();

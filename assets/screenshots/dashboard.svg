@@ -37,7 +37,7 @@
 <text x="1180" y="43" font-size="13" font-weight="800" fill="#fff" text-anchor="middle" >KC</text>
 <text x="1208" y="34" font-size="13" font-weight="700" fill="#1f2430" text-anchor="start" >Admin</text>
 <text x="1208" y="50" font-size="11" font-weight="500" fill="#6b7280" text-anchor="start" >Sales team</text>
-<text x="1256" y="784" font-size="11" font-weight="500" fill="#a3a9b6" text-anchor="end" >Preview mockup · sample data · replace with your real screenshot</text>
+
 <rect x="264" y="96" width="300" height="128" rx="18" fill="#fff" stroke="#eceef3" filter="url(#sh)"/>
 <rect x="286" y="118" width="46" height="46" rx="14" fill="#fff7ed" />
 <circle cx="309" cy="141" r="9" fill="#f97316"/>

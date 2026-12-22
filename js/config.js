@@ -8,20 +8,20 @@ window.KUNASH_CONFIG = {
   brand: { name: "Kunash CRM", company: "Kunash Media", tagline: "Manage Leads. Track Deals. Grow Your Business." },
 
   contact: {
-    email: "",            // e.g. "sales@yourdomain.com"
-    phone: "",            // digits with country code, e.g. "+91XXXXXXXXXX"
-    whatsapp: "",         // digits only with country code, e.g. "91XXXXXXXXXX"
+    email: "shelarjayshree635@gmail.com",
+    phone: "+918830532500",
+    whatsapp: "918830532500",
     address: "",          // optional office address
     hours: ""             // optional, e.g. "Mon–Sat, 10:00–18:00 IST"
   },
 
-  // Do not invent URLs. Empty = icon opens the Contact page instead.
+  // Paste your real profile links here. Empty = the icon opens a search for "Kunash Media" on that site.
   social: {
-    whatsapp: "",   // auto-built from contact.whatsapp if empty
+    whatsapp: "",
     instagram: "",
     facebook: "",
     linkedin: "",
-    youtube: "",
+    phone: "",
     email: ""       // auto-built from contact.email if empty
   },
 

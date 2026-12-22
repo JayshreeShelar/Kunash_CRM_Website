@@ -40,7 +40,7 @@
       <div class="k-panel k-video"><button class="k-close" aria-label="Close video"><i class="fa-solid fa-xmark"></i></button>
       <div class="flex items-center gap-2.5 mb-3"><span class="icon-grad !w-9 !h-9"><i class="fa-solid fa-play"></i></span><div><h2 id="demo-title" class="display font-semibold text-lg leading-tight">Kunash CRM walkthrough</h2><p class="text-xs text-gray-500">From the first lead to the closed deal</p></div></div>
       <div class="k-media">${media}</div>
-      <div class="flex flex-wrap items-center justify-between gap-3 mt-3"><p class="text-xs text-gray-500">Illustrative screens with sample data.</p>
+      <div class="flex flex-wrap items-center justify-between gap-3 mt-3"><span></span>
       <a class="btn btn-primary btn-sm" href="${R}pages/contact/#book-demo"><i class="fa-solid fa-calendar-check"></i>Book a live demo</a></div></div></div>`);
     document.body.appendChild(demo); wire(demo);
   }

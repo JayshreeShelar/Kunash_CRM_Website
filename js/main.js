@@ -48,16 +48,16 @@
   function socialRail(el) {
     const s = CFG.social, c = CFG.contact, here = ROOT + "pages/contact/";
     const items = [
-      ["WhatsApp", "fa-brands fa-whatsapp", "color:#25D366", s.whatsapp || (c.whatsapp ? "https://wa.me/" + c.whatsapp : "")],
-      ["Instagram", "fa-brands fa-instagram", "background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);-webkit-background-clip:text;background-clip:text;color:transparent", s.instagram],
-      ["Facebook", "fa-brands fa-facebook-f", "color:#1877F2", s.facebook],
-      ["LinkedIn", "fa-brands fa-linkedin-in", "color:#0A66C2", s.linkedin],
-      ["YouTube", "fa-brands fa-youtube", "color:#FF0000", s.youtube],
+      ["WhatsApp", "fa-brands fa-whatsapp", "color:#25D366", (/^https?:/.test(s.whatsapp || "") ? s.whatsapp : (c.whatsapp || s.whatsapp) ? "https://wa.me/" + String(c.whatsapp || s.whatsapp).replace(/\D/g, "") : "")],
+      ["Instagram", "fa-brands fa-instagram", "background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);-webkit-background-clip:text;background-clip:text;color:transparent", s.instagram || "https://www.google.com/search?q=Kunash%20Media+Instagram"],
+      ["Facebook", "fa-brands fa-facebook-f", "color:#1877F2", s.facebook || "https://www.facebook.com/search/pages?q=Kunash%20Media"],
+      ["LinkedIn", "fa-brands fa-linkedin-in", "color:#0A66C2", s.linkedin || "https://www.linkedin.com/search/results/companies/?keywords=Kunash%20Media"],
+      ["Call", "fa-solid fa-phone", "color:#16a34a", s.phone || (c.phone ? "tel:" + c.phone : "")],
       ["Email", "fa-solid fa-envelope", "color:#ea580c", s.email || (c.email ? "mailto:" + c.email : "")]
     ];
     el.innerHTML = items.map(([n, ic, st, url], i) => {
       const ext = url && url.startsWith("http");
-      return `<a class="soc" style="--i:${i}" href="${url || here + "#contact"}" ${ext ? 'target="_blank" rel="noopener noreferrer"' : ""} aria-label="${n}"><i class="${ic}" style="${st}"></i><span class="tip">${n}${url ? "" : " · link not set"}</span></a>`;
+      return `<a class="soc" style="--i:${i}" href="${url || here + "#contact"}" ${ext ? 'target="_blank" rel="noopener noreferrer"' : ""} aria-label="${n}"><i class="${ic}" style="${st}"></i><span class="tip">${n}</span></a>`;
     }).join("") + '<button class="soc-toggle" aria-label="Show social links" aria-expanded="false"><i class="fa-solid fa-share-nodes"></i></button>';
     const t = el.querySelector(".soc-toggle");
     t.addEventListener("click", () => { const o = el.classList.toggle("open"); t.setAttribute("aria-expanded", String(o)); t.innerHTML = `<i class="fa-solid ${o ? "fa-xmark" : "fa-share-nodes"}"></i>`; });
@@ -67,18 +67,18 @@
     const el = document.getElementById("connect-map"); if (!el) return;
     const s = CFG.social, c = CFG.contact, here = ROOT + "pages/contact/#contact";
     const items = [
-      ["Facebook", "fa-brands fa-facebook-f", "color:#1877F2", s.facebook, 46, 8],
-      ["Instagram", "fa-brands fa-instagram", "background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);-webkit-background-clip:text;background-clip:text;color:transparent", s.instagram, 20, 18],
-      ["WhatsApp", "fa-brands fa-whatsapp", "color:#25D366", s.whatsapp || (c.whatsapp ? "https://wa.me/" + c.whatsapp : ""), 8, 42],
-      ["LinkedIn", "fa-brands fa-linkedin-in", "color:#0A66C2", s.linkedin, 42, 36],
-      ["YouTube", "fa-brands fa-youtube", "color:#FF0000", s.youtube, 20, 66],
+      ["Facebook", "fa-brands fa-facebook-f", "color:#1877F2", s.facebook || "https://www.facebook.com/search/pages?q=Kunash%20Media", 46, 8],
+      ["Instagram", "fa-brands fa-instagram", "background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);-webkit-background-clip:text;background-clip:text;color:transparent", s.instagram || "https://www.google.com/search?q=Kunash%20Media+Instagram", 20, 18],
+      ["WhatsApp", "fa-brands fa-whatsapp", "color:#25D366", (/^https?:/.test(s.whatsapp || "") ? s.whatsapp : (c.whatsapp || s.whatsapp) ? "https://wa.me/" + String(c.whatsapp || s.whatsapp).replace(/\D/g, "") : ""), 8, 42],
+      ["LinkedIn", "fa-brands fa-linkedin-in", "color:#0A66C2", s.linkedin || "https://www.linkedin.com/search/results/companies/?keywords=Kunash%20Media", 42, 36],
+      ["Call", "fa-solid fa-phone", "color:#16a34a", s.phone || (c.phone ? "tel:" + c.phone : ""), 20, 66],
       ["Email", "fa-solid fa-envelope", "color:#ea580c", s.email || (c.email ? "mailto:" + c.email : ""), 48, 72]
     ];
     const cx = 74, cy = 40;
     const paths = items.map(([, , , , x, y]) => `<path class="ln" d="M${x} ${y} Q${(x + cx) / 2} ${y + (cy - y) * 0.15 + (y < cy ? -8 : 8)} ${cx} ${cy}"/>`).join("");
     const nodes = items.map(([n, ic, st, url, x, y], i) => {
       const ext = url && url.startsWith("http");
-      return `<a class="nd" style="left:${x}%;top:${y / 0.8}%;--i:${i}" href="${url || here}" ${ext ? 'target="_blank" rel="noopener noreferrer"' : ""} aria-label="${n}"><i class="${ic}" style="${st}"></i><span class="tip">${n}${url ? "" : " · link not set"}</span></a>`;
+      return `<a class="nd" style="left:${x}%;top:${y / 0.8}%;--i:${i}" href="${url || here}" ${ext ? 'target="_blank" rel="noopener noreferrer"' : ""} aria-label="${n}"><i class="${ic}" style="${st}"></i><span class="tip">${n}</span></a>`;
     }).join("");
     el.innerHTML = `<div class="browser" aria-hidden="true"><i style="top:12%;width:80%"></i><i style="top:24%;width:55%"></i><i style="top:36%;width:70%"></i><i style="top:48%;width:45%"></i></div><svg viewBox="0 0 100 80" preserveAspectRatio="none" aria-hidden="true">${paths}</svg>${nodes}<div class="hub"><img src="${ROOT}assets/logo/kunash-mark.png" alt="Kunash"></div>`;
     el.addEventListener("click", e => {
