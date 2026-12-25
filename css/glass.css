@@ -104,7 +104,7 @@ body{background:#fffaf3!important}
 .g-pop>div{max-height:calc(100dvh - 2rem);overflow-y:auto}
 .g-pop form{background:none!important;box-shadow:none!important;border-radius:0!important;padding:0}
 /* sharp hero: no tilt, glow or orbs */
-.device-wrap,.dev-s,.dev-g,.device,.device-bezel,.device-screen{transform:none!important;perspective:none!important;filter:none!important;will-change:auto!important}
+.device,.device-bezel,.device-screen{transform:none!important;perspective:none!important;filter:none!important;will-change:auto!important}
 /* popups: blur the page behind */
 .kmodal,.g-pop{backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;background:rgba(70,40,20,.42)!important}
 /* deep logo orange instead of pale peach */

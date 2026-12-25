@@ -1,0 +1,197 @@
+/* ==========================================================
+   Kunash CRM – 3D & interaction layer (load after glass.css)
+   Everything is namespaced .fx-* and most of it is created by js/fx3d.js,
+   which only adds html.fx3 when motion is allowed.
+   ========================================================== */
+
+/* ---------- Section backdrops ---------- */
+.fx-layer{position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;pointer-events:none;overflow:hidden;
+  -webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+.fx-par{position:absolute;inset:0}
+/* sections that already clip sideways: stay inside them and fade all four edges */
+.fx-layer.fx-boxed{left:0;width:100%;transform:none;
+  -webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent),linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent),linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}
+.fx-o{position:absolute;width:var(--s);height:var(--s);left:var(--x);top:var(--y);
+  translate:calc(var(--fx-mx,0) * var(--d) * 1px) calc(var(--fx-my,0) * var(--d) * 1px);transition:translate .9s cubic-bezier(.22,.8,.24,1)}
+.fx-o>i,.fx-o>i>b{position:absolute;inset:0;display:block}
+.fx-o>i{animation:fx-bob var(--t,9s) ease-in-out var(--dl,0s) infinite}
+
+.fx-sphere>i{border-radius:50%;
+  background:radial-gradient(circle at 30% 26%,#fff 0 5%,rgba(255,255,255,.7) 11%,transparent 28%),radial-gradient(circle at 70% 78%,rgba(255,255,255,.75),transparent 30%),radial-gradient(circle at 50% 50%,rgba(255,237,213,.12) 45%,rgba(251,146,60,.38) 74%,rgba(234,88,12,.55));
+  box-shadow:inset -6px -10px 22px rgba(194,65,12,.22),inset 4px 6px 14px rgba(255,255,255,.8),0 26px 40px -20px rgba(234,88,12,.55)}
+.fx-ring3{perspective:700px}
+.fx-ring3>i{transform-style:preserve-3d;perspective:700px}
+.fx-ring3>i>b{border-radius:50%;border:calc(var(--s) * .07) solid rgba(251,146,60,.2);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.95),0 0 0 1px rgba(234,88,12,.3),0 14px 30px -12px rgba(234,88,12,.35),inset 0 6px 14px rgba(255,255,255,.7);
+  animation:fx-ring var(--t2,18s) linear infinite}
+.fx-cube{perspective:600px}
+.fx-cube>i{transform-style:preserve-3d;animation:fx-cube 22s linear infinite}
+.fx-cube b{border:1px solid rgba(249,115,22,.45);border-radius:18%;background:linear-gradient(135deg,rgba(255,255,255,.7),rgba(253,186,116,.2))}
+.fx-cube b:nth-child(1){transform:translateZ(calc(var(--s)/2))}
+.fx-cube b:nth-child(2){transform:rotateY(180deg) translateZ(calc(var(--s)/2))}
+.fx-cube b:nth-child(3){transform:rotateY(90deg) translateZ(calc(var(--s)/2))}
+.fx-cube b:nth-child(4){transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}
+.fx-cube b:nth-child(5){transform:rotateX(90deg) translateZ(calc(var(--s)/2))}
+.fx-cube b:nth-child(6){transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}
+.fx-blob>i{border-radius:42% 58% 63% 37%/45% 38% 62% 55%;animation:fx-blob 14s ease-in-out var(--dl,0s) infinite;
+  background:linear-gradient(140deg,rgba(255,255,255,.85),rgba(254,215,170,.38) 45%,rgba(251,146,60,.3));
+  box-shadow:inset 6px 8px 18px #fff,inset -10px -14px 24px rgba(249,115,22,.22),0 30px 46px -24px rgba(234,88,12,.45)}
+.fx-mesh>i{border-radius:50%;background:radial-gradient(closest-side,rgba(251,146,60,.2),transparent);animation:fx-drift 16s ease-in-out infinite}
+@keyframes fx-bob{50%{transform:translateY(-18px)}}
+@keyframes fx-ring{from{transform:rotateX(62deg) rotateY(-18deg) rotateZ(0)}to{transform:rotateX(62deg) rotateY(342deg) rotateZ(360deg)}}
+@keyframes fx-cube{from{transform:rotateX(-24deg) rotateY(0)}to{transform:rotateX(336deg) rotateY(360deg)}}
+@keyframes fx-blob{50%{border-radius:60% 40% 35% 65%/56% 62% 38% 44%;transform:rotate(24deg) translateY(-14px)}}
+@keyframes fx-drift{50%{transform:translate(8%,-10%) scale(1.15)}}
+
+#fx-particles{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#fx-light{position:fixed;left:0;top:0;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;pointer-events:none;z-index:-1;
+  background:radial-gradient(closest-side,rgba(251,146,60,.16),transparent);opacity:0;transition:opacity .5s}
+
+/* ---------- 3D hero ---------- */
+html.fx3 #hero .device-wrap{perspective:1300px}
+html.fx3 #hero .dev-s{transform:rotateX(var(--hx,3deg)) rotateY(var(--hy,-7deg));transition:transform .5s cubic-bezier(.22,.8,.24,1);animation:fx-hover 7s ease-in-out infinite;position:relative;z-index:1}
+@keyframes fx-hover{50%{translate:0 -10px}}
+@media(min-width:1024px){html.fx3 #hero .float-chip[style*="right"]{right:-.4rem!important}}
+.fx-three{position:absolute;left:-16%;top:-22%;width:119%;height:144%;pointer-events:none;z-index:0;opacity:0;transition:opacity 1.2s}
+.fx-three.on{opacity:1}
+.fx-widget{position:absolute;z-index:4;display:flex;align-items:center;gap:.6rem;padding:.55rem .8rem;border-radius:1rem;background:linear-gradient(160deg,#fff,#fff5ec);border:1px solid #fff;
+  box-shadow:0 0 0 1px rgba(249,115,22,.14),0 22px 34px -18px rgba(194,65,12,.55);font-size:.72rem;line-height:1.25;white-space:nowrap;animation:fx-hover 6s ease-in-out infinite}
+.fx-widget b{display:block;font-size:.82rem;color:#1f2430}.fx-widget small{color:#6b7280}
+.fx-growth{right:-.6rem;bottom:-2.2rem;animation-delay:-2s}
+.fx-growth svg{width:34px;height:34px;transform:rotate(-90deg)}
+.fx-growth circle{fill:none;stroke-width:4;stroke:#ffedd5}
+.fx-growth circle+circle{stroke:#f97316;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.8s cubic-bezier(.22,.8,.24,1) 1.6s}
+.fx-growth.on circle+circle{stroke-dashoffset:80}
+.fx-toast{right:6%;top:-2rem;min-width:11.5rem;animation-delay:-4s}
+.fx-toast .fx-dot{width:.6rem;height:.6rem;border-radius:50%;background:#10b981;box-shadow:0 0 0 0 rgba(16,185,129,.5);animation:fx-ping 1.8s infinite}
+.fx-toast>span:last-child{transition:opacity .35s,transform .35s}
+.fx-toast.swap>span:last-child{opacity:0;transform:translateY(8px)}
+@keyframes fx-ping{to{box-shadow:0 0 0 9px rgba(16,185,129,0)}}
+
+/* ---------- Product tour notifications ---------- */
+.fx-note{left:2%;top:8%;z-index:20}.fx-note.r{left:auto;right:2%;top:64%;animation-delay:-3s}
+
+/* ---------- Workflow: glowing nodes + paths ---------- */
+.fx-flow{position:relative;height:96px;margin:1.6rem 0 -.4rem}
+.fx-flow svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fx-flow path{fill:none;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.fx-flow .base{stroke:#fed7aa;stroke-dasharray:2 9}
+.fx-flow .lit{stroke:#f97316;filter:drop-shadow(0 0 6px rgba(249,115,22,.75))}
+.fx-node{position:absolute;top:var(--y);left:var(--x);width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;display:grid;place-items:center;font-size:1.15rem;color:#ea580c;
+  background:radial-gradient(circle at 32% 26%,#fff,#ffedd5 60%,#fdba74);box-shadow:inset -4px -6px 12px rgba(234,88,12,.25),0 14px 22px -12px rgba(234,88,12,.6);transition:transform .5s cubic-bezier(.2,.9,.3,1.5),box-shadow .5s,color .3s,background .3s}
+.fx-node.on{color:#fff;transform:scale(1.14);background:radial-gradient(circle at 32% 26%,#fed7aa,#f97316 55%,#c2410c);box-shadow:inset -4px -6px 12px rgba(124,45,18,.4),0 0 0 8px rgba(249,115,22,.14),0 0 34px 6px rgba(249,115,22,.45)}
+.fx-node.on i{animation:fx-flip 1s ease}
+.fx-arrow{position:absolute;top:50%;left:var(--x);margin:-7px 0 0 -7px;font-size:14px;color:#fdba74;transition:color .4s}
+.fx-arrow.on{color:#ea580c;animation:fx-nudge 1.2s ease-in-out infinite}
+@keyframes fx-flip{from{transform:rotateY(-180deg)}}
+@keyframes fx-nudge{50%{translate:5px 0}}
+@media(max-width:1023px){.fx-flow{display:none}}
+.note.fx-lit{box-shadow:0 0 0 2px rgba(249,115,22,.45),0 26px 40px -18px rgba(234,88,12,.55)}
+
+/* ---------- Timeline fill (What makes it different) ---------- */
+html.fx3 .zz::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;border-radius:3px;background:linear-gradient(#fb923c,#ea580c);box-shadow:0 0 14px rgba(249,115,22,.8);transform-origin:top;transform:scaleY(var(--zz,0))}
+.zz-ico{z-index:1}
+html.fx3 .zz-i.fx-lit .zz-ico{box-shadow:0 0 0 6px #fff4ea,0 0 26px 8px rgba(249,115,22,.45)}
+@media(max-width:760px){html.fx3 .zz::after{left:1.65rem}}
+
+/* ---------- Tilt cards ---------- */
+.fx-card{position:relative}
+html.fx3 .fx-card{transition:transform .5s cubic-bezier(.22,.8,.24,1),box-shadow .45s,translate .35s}
+html.fx3 .fx-card.fx-hot{transition:transform .12s linear,box-shadow .45s;translate:none!important;z-index:3}
+html.fx3 .fx-card.fx-hot:not(.note){box-shadow:0 0 0 1px rgba(249,115,22,.38),0 8px 14px -8px rgba(120,53,15,.2),0 30px 46px -22px rgba(234,88,12,.55),0 0 46px -8px rgba(249,115,22,.35)!important}
+.fx-glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;z-index:4;margin:0!important;
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.55),rgba(251,146,60,.1) 40%,transparent 65%);mix-blend-mode:soft-light}
+.fx-hot>.fx-glare{opacity:1}
+.fx-hot :is(.icon-soft,.icon-grad,.ab-ico){rotate:y 360deg;transition:rotate .8s cubic-bezier(.22,.8,.24,1),scale .35s}
+.fx-hot>i:first-of-type{animation:fx-flip .8s ease}
+
+/* 3D feature icons */
+html.fx3 :is(.mi-i>span,.wc-i>span,.lad-ico,.zig .icon-soft){box-shadow:inset 2px 3px 5px rgba(255,255,255,.7),inset -3px -5px 8px rgba(194,65,12,.3),0 14px 18px -10px rgba(234,88,12,.65)}
+html.fx3 :is(.mi-i,.wc-i,.lad-i):hover>:is(span,.lad-ico){animation:fx-flip .9s ease}
+
+/* ---------- Animated gradient borders & highlights ---------- */
+html.fx3 :is(.panel-warm,#book-demo)::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
+  background:conic-gradient(from var(--ang),transparent 0 60%,#fdba74 75%,#ea580c 85%,transparent 95%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:angspin 8s linear infinite}
+#book-demo{position:relative}
+html.fx3 #plan-cards .plan-featured::before{animation:angspin 5s linear infinite!important}
+html.fx3 #plan-cards .plan-featured{animation:fx-glow 3.4s ease-in-out infinite}
+@keyframes fx-glow{50%{box-shadow:0 50px 80px -30px rgba(234,88,12,.7),0 0 0 2px rgba(249,115,22,.8),0 0 90px -4px rgba(249,115,22,.65)}}
+html.fx3 #plan-cards .plan-featured.fx-hot{animation:none}
+html.fx3 #plan-cards .plan .display.h-grad{display:inline-block;filter:drop-shadow(0 6px 8px rgba(234,88,12,.18))}
+html.fx3 #plan-cards .plan li i{animation:fx-tick .6s cubic-bezier(.2,.9,.3,1.6) both;animation-play-state:paused}
+html.fx3 #plan-cards .plan.fx-in li i{animation-play-state:running}
+html.fx3 #plan-cards .plan li:nth-child(2) i{animation-delay:.08s}html.fx3 #plan-cards .plan li:nth-child(3) i{animation-delay:.16s}
+html.fx3 #plan-cards .plan li:nth-child(4) i{animation-delay:.24s}html.fx3 #plan-cards .plan li:nth-child(5) i{animation-delay:.32s}
+html.fx3 #plan-cards .plan li:nth-child(6) i{animation-delay:.4s}
+@keyframes fx-tick{from{transform:scale(0) rotate(-90deg)}}
+
+/* ---------- Typography ---------- */
+html.fx3 :is(h1,.sec-title) .h-grad,html.fx3 :is(h1,.sec-title) .wi.h-grad .fx-ch{background-image:linear-gradient(95deg,#fb923c,#ea580c 30%,#c2410c 45%,#fb923c 60%,#ea580c);background-size:250% 100%;animation:fx-grad 7s linear infinite}
+@keyframes fx-grad{to{background-position:-250% 0}}
+.fx-ch{display:inline-block;-webkit-background-clip:text;background-clip:text;color:transparent}
+.wi.fx-split{background:none!important;animation:none!important}
+
+/* ---------- Buttons ---------- */
+.btn>i.fa-arrow-right,.btn>i.fa-arrow-down,.btn>i.fa-paper-plane{transition:transform .3s cubic-bezier(.2,.9,.3,1.6)}
+.btn:hover>i.fa-arrow-right{transform:translateX(5px)}
+.btn:hover>i.fa-arrow-down{transform:translateY(4px)}
+.btn:hover>i.fa-paper-plane{transform:translate(4px,-3px) rotate(8deg)}
+.btn:is(:hover,:focus-visible){box-shadow:0 0 0 4px rgba(249,115,22,.16),0 16px 30px -10px rgba(234,88,12,.65)!important}
+:is(a,button,summary,.btn):focus-visible{outline:3px solid #ea580c;outline-offset:3px}
+
+/* ---------- Navbar ---------- */
+html.fx3 .nav-shell{animation:fx-navin .8s cubic-bezier(.22,.8,.24,1) backwards}
+@keyframes fx-navin{from{opacity:0;transform:translateY(-22px)}}
+.nav-links .nav-link::after{content:"";position:absolute;left:1rem;right:1rem;bottom:.22rem;height:2px;border-radius:2px;background:#ea580c;transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.22,.8,.24,1)}
+.nav-links:not(.hov) .nav-link:not(.active):is(:hover,:focus-visible)::after{transform:scaleX(1)}
+.site-header a[aria-label$="home"] img{transition:transform .5s cubic-bezier(.2,.9,.3,1.6)}
+.site-header a[aria-label$="home"]:hover img{transform:perspective(300px) rotateY(-16deg) scale(1.07)}
+@media(prefers-reduced-motion:no-preference){
+  .mobile-menu{opacity:0;transform:translateY(-10px) scale(.98);transition:opacity .28s,transform .28s,display .28s allow-discrete}
+  .mobile-menu.open{opacity:1;transform:none;animation:none}
+  @starting-style{.mobile-menu.open{opacity:0;transform:translateY(-10px) scale(.98)}}
+  .mobile-menu.open .nav-link{animation:fx-item .35s both}
+}
+@keyframes fx-item{from{opacity:0;translate:-12px 0}}
+
+/* ---------- Contact ---------- */
+#demo-form>div{position:relative}
+#demo-form .field{transition:translate .25s,box-shadow .25s,border-color .25s}
+#demo-form .field:focus{translate:0 -2px;box-shadow:0 0 0 4px rgba(249,115,22,.16),0 10px 20px -12px rgba(234,88,12,.6)!important}
+#demo-form .lbl{transition:color .2s,translate .2s}
+#demo-form>div:focus-within .lbl{color:#c2410c;translate:3px 0}
+html.fx3 #contact-list .icon-grad{animation:fx-hover 3.6s ease-in-out infinite}
+html.fx3 #contact-list li:nth-child(2) .icon-grad{animation-delay:-1.2s}html.fx3 #contact-list li:nth-child(3) .icon-grad{animation-delay:-2.4s}
+#contact-list li:hover .icon-grad{rotate:-10deg;scale:1.14}
+a[id^="qc-"]:hover i{animation:wiggle .7s}
+
+/* ---------- Image zoom & reveal ---------- */
+.zig-row .frame{overflow:hidden}
+.zig-row .frame img,.hub-shot img{transition:transform .9s cubic-bezier(.22,.8,.24,1)}
+.zig-row .frame:hover img,.hub-shot:hover img{transform:scale(1.05)}
+
+/* ---------- Solutions: connected objects ---------- */
+.fx-net{position:absolute;top:0;width:min(22vw,250px);height:100%;pointer-events:none}
+.fx-net.l{left:0}.fx-net.r{right:0;transform:scaleX(-1)}
+.fx-net svg{position:absolute;inset:0;width:100%;height:100%}
+.fx-net path{fill:none;stroke:#fdba74;stroke-width:1.5;stroke-dasharray:4 8;vector-effect:non-scaling-stroke;animation:flow 14s linear infinite}
+.fx-net span{position:absolute;width:44px;height:44px;margin:-22px;border-radius:14px;display:grid;place-items:center;color:#ea580c;background:linear-gradient(150deg,#fff,#ffedd5);box-shadow:inset -2px -4px 8px rgba(234,88,12,.18),0 16px 24px -14px rgba(234,88,12,.7);animation:fx-hover 6s ease-in-out infinite}
+.fx-net.r span i{transform:scaleX(-1)}
+@media(max-width:1199px){.fx-net{display:none}}
+
+/* ---------- About: globe ---------- */
+.fx-globe{position:absolute;left:50%;top:50%;width:128%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;opacity:.8}
+.ab-art{isolation:isolate}
+@media(max-width:1299px){.fx-globe{width:100%}}
+
+/* ---------- Small screens ---------- */
+@media(max-width:1023px){
+  .fx-widget,.fx-three{display:none}
+  .fx-o{scale:.6}
+  .fx-o:nth-child(n+3):not(.fx-mesh){display:none}
+  html.fx3 #hero .dev-s{transform:none}
+}
+@media(max-width:767px){.fx-o:not(.fx-mesh){opacity:.55}#fx-light{display:none}}
+@media(prefers-reduced-motion:reduce){.fx-layer,#fx-particles,#fx-light,.fx-three,.fx-widget{display:none!important}}
