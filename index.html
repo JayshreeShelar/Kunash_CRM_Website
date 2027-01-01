@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kunash CRM – Manage Leads, Track Deals, Grow Your Business</title>
+    <meta name="description"
+        content="Kunash CRM by Kunash Media: register leads, manage follow-ups, track deals, log activities and create invoices in one CRM. Book a demo.">
+    <meta name="theme-color" content="#fff7ed">
+    <meta property="og:title" content="Kunash CRM – Manage Leads, Track Deals, Grow Your Business">
+    <meta property="og:description"
+        content="Kunash CRM by Kunash Media: register leads, manage follow-ups, track deals, log activities and create invoices in one CRM. Book a demo.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="./assets/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="./assets/logo/kunash-mark.png">
+    <link rel="apple-touch-icon" href="./assets/logo/kunash-mark.png">
+    <script>(function (d) { var r = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; if (!r) d.classList.add('motion'); try { if (sessionStorage.getItem('kwipe')) { sessionStorage.removeItem('kwipe'); if (!r) d.classList.add('wipe-in') } } catch (e) { } setTimeout(function () { d.classList.add('fx-fail') }, 5000) })(document.documentElement)</script>
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+    
+    <link rel="stylesheet" href="./assets/css/tailwind.css">
+    <link rel="stylesheet" href="./assets/css/common.css">
+    
+    
+    
+    <script src="./assets/js/config.js"></script>
+    <script src="./assets/js/dashboard.js" defer></script>
+    <script src="./assets/js/animations.js" defer></script>
+    <script src="./assets/js/main.js?v=40" defer></script>
+    <script src="./assets/js/modals.js" defer></script>
+    <script src="home.js" defer></script>
+    <link rel="stylesheet" href="./assets/css/glass.css">
+    <link rel="stylesheet" href="./assets/css/fx3d.css">
+    <style>
+/* home */
+/* Home page: workflow, team benefits, before/after */
+/* Built for teams that sell: coloured tab + white card */
+.tm-sec{padding-block:2rem!important}
+.tm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;max-width:1180px;margin:1.6rem auto 0;list-style:none}
+.tm-grid li{--c:#c2410c;--g:linear-gradient(135deg,#c2410c,#f4731f);display:flex;flex-direction:column;transition:transform .35s}
+.tm-grid li:nth-child(even){--c:#2f4a9e;--g:linear-gradient(135deg,#17204a,#3f63c0)}
+.tm-grid li:hover{transform:translateY(-6px)}
+.tm-grid h3{margin:0 1.3rem;min-height:4.4rem;padding:.7rem .5rem 1.4rem;display:grid;place-items:center;text-align:center;border-radius:1.2rem 1.2rem 0 0;background:var(--g);color:#fff;font-weight:700;font-size:.9rem;letter-spacing:.04em;text-transform:uppercase;line-height:1.25}
+.tm-card{position:relative;z-index:1;flex:1;display:flex;align-items:center;margin-top:-1rem;padding:1.5rem .9rem 1.3rem;border-radius:1.6rem;background:#fff;box-shadow:0 18px 30px -20px rgba(31,36,48,.45),0 0 0 1px rgba(31,36,48,.04)}
+.tm-card::before{content:"";position:absolute;left:50%;top:-1px;width:2rem;height:1rem;margin-left:-1rem;background:var(--c);clip-path:polygon(0 0,100% 0,50% 100%)}
+.tm-ic{flex:none;display:grid;place-items:center;align-self:stretch;padding-right:.8rem;margin-right:.8rem;border-right:1px solid #e3ded9;color:var(--c)}
+.tm-ic svg{width:2.5rem;height:2.5rem;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.tm-card p{font-size:.82rem;line-height:1.55;color:#4b5563}
+
+@media(max-width:1023px){
+  .tm-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:639px){
+  .tm-grid{grid-template-columns:1fr;gap:1.1rem}
+}
+
+/* no circle decorations behind the Home page */
+.bg-stage .bgart,#fx-particles,#fx-light,.fx-layer,.fx-three,.hero-ring,.hero-arc,main .orb{display:none!important}
+
+/* Before vs after */
+.vs{--navy:#2b3150;--or:#ea580c;display:grid;grid-template-columns:1fr 3rem 1fr;max-width:980px;margin:2rem auto 0}
+.vs-col{--c:var(--navy)}.vs-yes{--c:#f4731f}
+.vs-flag{position:relative;display:flex;align-items:center;justify-content:center;height:4rem;color:#fff;background:var(--c);clip-path:polygon(1.6rem 0,calc(100% - 1.6rem) 0,100% 50%,calc(100% - 1.6rem) 100%,1.6rem 100%,0 50%)}
+.vs-flag h3{font-weight:700;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;padding:0 4.5rem;text-align:center;line-height:1.25}
+.vs-col{position:relative}
+.vs-ic{position:absolute;top:50%;left:2.6rem;transform:translateY(-50%);display:grid;place-items:center;width:3.4rem;height:3.4rem;border-radius:50%;background:#fff;color:#1f2430;box-shadow:inset 0 0 0 .3rem var(--c)}
+.vs-yes .vs-ic{left:auto;right:2.6rem}
+.vs-ic svg{width:1.6rem;height:1.6rem;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.vs ol{position:relative;list-style:none;margin-top:1.6rem;padding-left:3.2rem}
+.vs li{position:relative;display:flex;align-items:center;gap:.9rem;min-height:4.2rem;font-weight:600;font-size:.98rem;color:#1f2430}
+.vs-n{position:relative;flex:none;display:grid;place-items:center;width:2.9rem;height:2.9rem;border-radius:50%;background:var(--c);color:#fff;font-size:.8rem;font-weight:700}
+/* dashed bracket joining the numbers */
+.vs li::before{content:"";position:absolute;left:-2.4rem;width:2.4rem;top:50%;border-top:2px dashed #b8b5b2}
+.vs li::after{content:"";position:absolute;left:-2.4rem;top:0;bottom:0;border-left:2px dashed #b8b5b2}
+.vs li:first-child::after{top:50%;width:1rem;border-top:2px dashed #b8b5b2;border-radius:1rem 0 0 0}
+.vs li:first-child::before,.vs li:last-child::before{display:none}
+.vs li:last-child::after{bottom:50%;width:1rem;border-bottom:2px dashed #b8b5b2;border-radius:0 0 0 1rem}
+.vs li:first-child::after,.vs li:last-child::after{width:2.4rem}
+.vs-yes ol{padding-left:0;padding-right:3.2rem}
+.vs-yes li{flex-direction:row-reverse;text-align:right}
+.vs-yes li::before,.vs-yes li::after{left:auto;right:-2.4rem}
+.vs-yes li::after{border-left:0;border-right:2px dashed #b8b5b2}
+.vs-yes li:first-child::after{border-radius:0 1rem 0 0}
+.vs-yes li:last-child::after{border-radius:0 0 1rem 0}
+.vs-mid{position:relative;display:flex;justify-content:center}
+.vs-mid::before{content:"";position:absolute;top:2rem;bottom:.6rem;border-left:2px dashed #b8b5b2}
+.vs-mid::after{content:"";position:absolute;bottom:0;width:.65rem;height:.65rem;border-radius:50%;background:#a8a29e}
+.vs-mid span{position:relative;align-self:center;display:grid;place-items:center;width:3rem;height:3rem;border-radius:.4rem;background:#f1ece8;font-weight:800;font-size:.95rem;color:#1f2430}
+
+/* FAQ: help card + accordion */
+.fqx{display:grid;grid-template-columns:270px 1fr;gap:1.4rem;max-width:980px;margin:2rem auto 0;align-items:stretch}
+.fqx-side{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1.3rem;border-radius:1rem;color:#fff;background:linear-gradient(160deg,#2b3150 0%,#9a3f1c 55%,#f4731f 100%)}
+.fqx-side svg{width:4.6rem;height:4rem}
+.fqx-side .b,.fqx-side .c{fill:#fff}.fqx-side text{font-size:27px;font-weight:800;fill:#7c3418}
+.fqx-side h3{font-weight:700;font-size:1.35rem;line-height:1.3;margin-top:1.3rem}
+.fqx-side p{font-size:.85rem;line-height:1.55;margin-top:.6rem}
+.fqx-side a{align-self:stretch;margin-top:1.5rem;padding:.7rem 1rem;border-radius:999px;background:#fff;color:#1f2430;font-weight:700;font-size:.85rem;transition:transform .25s,box-shadow .25s}
+.fqx-side a:hover{transform:translateY(-2px);box-shadow:0 12px 20px -10px rgba(0,0,0,.45)}
+.fqx-list{display:flex;flex-direction:column;gap:.6rem}
+.fqx details{border-radius:.7rem;background:#f6f3f1;transition:background .3s}
+.fqx details[open]{background:#fff0e2}
+.fqx summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.05rem 1.1rem;font-weight:600;font-size:.98rem;color:#1f2430;cursor:pointer;list-style:none}
+.fqx summary::-webkit-details-marker{display:none}
+.fqx-pm{position:relative;flex:none;width:.95rem;height:.95rem}
+.fqx-pm::before,.fqx-pm::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:#1f2430;transition:transform .3s}
+.fqx-pm::after{transform:rotate(90deg)}
+.fqx details[open] .fqx-pm::after{transform:rotate(0)}
+.fqx details p{padding:0 1.1rem 1.1rem;font-size:.86rem;line-height:1.6;color:#4b5563}
+
+@media(max-width:767px){
+  .fqx{grid-template-columns:1fr}
+  .vs{grid-template-columns:1fr}
+  .vs-mid{height:4rem}.vs-mid::before,.vs-mid::after{display:none}
+  .vs-yes li{flex-direction:row;text-align:left}
+  .vs-yes ol{padding-right:0;padding-left:3.2rem}
+  .vs-yes li::before,.vs-yes li::after{right:auto;left:-2.4rem}
+  .vs-yes li::after{border-right:0;border-left:2px dashed #b8b5b2}
+  .vs-yes li:first-child::after{border-radius:1rem 0 0 0}
+  .vs-yes li:last-child::after{border-radius:0 0 0 1rem}
+  .vs-yes .vs-ic{right:auto;left:2.6rem}
+  .vs ol{padding-left:2.8rem}
+}
+@media(max-width:767px){.vs-flag h3{padding:0 1.6rem 0 5.6rem;font-size:.95rem}.vs-ic{left:2rem}.vs-yes .vs-ic{left:2rem}}
+
+/* Before vs after: gradient shades */
+.vs-col{--g:linear-gradient(135deg,#17204a 0%,#2f4a9e 55%,#5b86e5 100%);--glow:rgba(47,74,158,.45)}
+.vs-col.vs-yes{--g:linear-gradient(135deg,#c2410c 0%,#f4731f 50%,#ffb25c 100%);--glow:rgba(234,88,12,.45)}
+.vs-flag{background:var(--g);overflow:hidden}
+.vs-ic{z-index:1;box-shadow:inset 0 0 0 .3rem rgba(255,255,255,.55),0 8px 16px -8px rgba(0,0,0,.45)}
+.vs-n{background:var(--g);box-shadow:0 10px 18px -8px var(--glow),inset 0 1px 0 rgba(255,255,255,.4)}
+.vs li>span:last-child{padding:.55rem .9rem;border-radius:.7rem;transition:background .3s,transform .3s}
+.vs-no li>span:last-child{background:linear-gradient(90deg,#eaf0ff,rgba(234,240,255,0))}
+.vs-yes li>span:last-child{background:linear-gradient(270deg,#ffead6,rgba(255,234,214,0))}
+.vs li:hover .vs-n{scale:1.18}
+.vs-n{transition:scale .3s cubic-bezier(.2,.9,.3,1.8)}
+.vs-no li:hover>span:last-child{transform:translateX(4px)}
+.vs-yes li:hover>span:last-child{transform:translateX(-4px)}
+.vs-mid span{background:linear-gradient(135deg,#2f4a9e,#f4731f);color:#fff}
+
+/* Before vs after: animation (only when motion is allowed) */
+.vs.armed .vs-flag,.vs.armed .vs-n,.vs.armed li>span:last-child,.vs.armed .vs-mid span{opacity:0}
+.vs.in .vs-no .vs-flag{animation:vs-left .7s cubic-bezier(.22,.8,.24,1) both}
+.vs.in .vs-yes .vs-flag{animation:vs-right .7s cubic-bezier(.22,.8,.24,1) .15s both}
+.vs.in .vs-n{animation:vs-pop .6s cubic-bezier(.2,.9,.3,1.7) both;animation-delay:calc(.45s + var(--i) * .18s)}
+.vs.in li>span:last-child{animation:vs-fade .5s ease both;animation-delay:calc(.6s + var(--i) * .18s)}
+.vs.in .vs-yes .vs-n{animation-delay:calc(.55s + var(--i) * .18s)}
+.vs.in .vs-yes li>span:last-child{animation-delay:calc(.7s + var(--i) * .18s)}
+.vs.in .vs-mid span{animation:vs-pop .6s cubic-bezier(.2,.9,.3,1.7) .35s both,vs-ring 2.4s ease-out 1.2s infinite}
+.motion .vs-flag::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:30%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);animation:vs-shine 4.5s ease-in-out 1.5s infinite}
+@keyframes vs-left{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
+@keyframes vs-right{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@keyframes vs-pop{0%{opacity:0;transform:scale(0)}100%{opacity:1;transform:scale(1)}}
+@keyframes vs-fade{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
+@keyframes vs-ring{0%{box-shadow:0 0 0 0 rgba(244,115,31,.45)}70%,100%{box-shadow:0 0 0 14px rgba(244,115,31,0)}}
+@keyframes vs-shine{0%{left:-40%}45%,100%{left:130%}}
+
+/* 4-step workflow: hexagon numbers, rounded cards, curved arrows */
+#workflow-section{overflow-x:clip}
+.hx{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;max-width:1140px;margin:2rem auto 0;list-style:none}
+.hx li{--a:#c2410c;--z:#fb923c;position:relative;display:flex;width:100%;max-width:290px;justify-self:center;padding:28px 30px}
+.hx li:nth-child(even){--a:#1f2c6b;--z:#5b86e5}
+.hx-card{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:1rem .9rem 1.5rem;background:#fff;border-radius:1rem 3.4rem 1rem 3.4rem;box-shadow:-8px 16px 30px -16px rgba(31,36,48,.32),0 0 0 1px rgba(31,36,48,.04);transition:transform .35s,box-shadow .35s}
+.hx li:hover .hx-card{transform:translateY(-6px);box-shadow:-10px 24px 36px -18px rgba(31,36,48,.4)}
+.hx-num{position:absolute;z-index:2;left:6px;top:40px;width:78px;height:86px;display:grid;place-items:center;filter:drop-shadow(0 10px 10px rgba(31,36,48,.22));transition:transform .4s cubic-bezier(.2,.9,.3,1.8)}
+.hx-num::before,.hx-num b{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.hx-num::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,var(--z),var(--a));opacity:.45}
+.hx-num b{position:relative;display:grid;place-items:center;width:62px;height:70px;background:linear-gradient(135deg,var(--z),var(--a));color:#fff;font-size:1.6rem;font-weight:500}
+.hx li:hover .hx-num{transform:scale(1.1) rotate(-6deg)}
+.hx-ic{align-self:flex-end;display:grid;place-items:center;width:4.2rem;height:4.2rem;margin-right:.6rem;color:var(--a)}
+.hx-ic svg{width:2.4rem;height:2.4rem;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.hx h3{font-weight:700;font-size:.98rem;text-transform:uppercase;letter-spacing:.03em;margin-top:1.3rem;color:#2b3150}
+.hx p{flex:1;font-size:.8rem;line-height:1.55;color:#4b5563;margin-top:.5rem}
+.hx a{margin-top:.8rem;font-size:.74rem;font-weight:700;color:var(--a)}
+.hx a i{font-size:.6rem;margin-left:.2rem}
+.hx-arc{position:absolute;width:120px;height:160px;fill:none;pointer-events:none}
+.hx-arc path.ln,.hx-arc path.dot{fill:none;stroke-width:2.5;stroke-linecap:round}
+.hx-arc path.dot{stroke-width:4;stroke-dasharray:0 9}
+.hx-t{top:0;right:0}.hx-b{bottom:0;left:0}
+@media(max-width:1099px){.hx{grid-template-columns:repeat(2,1fr);max-width:640px}}
+@media(max-width:599px){.hx{grid-template-columns:1fr}}
+
+/* workflow animation (only when motion is allowed) */
+.hx.armed .hx-card,.hx.armed .hx-num,.hx.armed .hd,.hx.armed .dot{opacity:0}
+.hx.armed .ln{stroke-dasharray:1 2;stroke-dashoffset:1.01}
+.hx.armed .in{--d:calc(var(--i) * .3s)}
+.hx.armed .in .hx-card{animation:hx-rise .7s cubic-bezier(.22,.8,.24,1) var(--d) backwards;opacity:1}
+.hx.armed .in .hx-num{animation:hx-spin .8s cubic-bezier(.2,.9,.3,1.5) calc(var(--d) + .25s) backwards,hx-float 3.2s ease-in-out calc(var(--d) + 1.4s) infinite;opacity:1}
+.hx.armed .in .ln{animation:hx-draw .9s ease-in-out calc(var(--d) + .4s) forwards}
+.hx.armed .in .hd,.hx.armed .in .dot{animation:hx-fade .4s ease calc(var(--d) + 1.25s) forwards}
+.hx-card{transition:transform .35s,box-shadow .35s}
+@keyframes hx-rise{from{opacity:0;transform:translateY(40px)}}
+@keyframes hx-spin{from{opacity:0;transform:scale(0) rotate(-180deg)}}
+@keyframes hx-float{50%{translate:0 -6px}}
+@keyframes hx-draw{to{stroke-dashoffset:0}}
+@keyframes hx-fade{to{opacity:1}}
+
+/* Key benefits module list: gradient colours only (layout unchanged). Left = blue, right = orange. */
+.hub-wrap .hub-it{--g:linear-gradient(135deg,#17204a 0%,#2f4a9e 55%,#5b86e5 100%);--c:#2f4a9e;--glow:rgba(47,74,158,.4);background:var(--g)!important;box-shadow:0 14px 24px -14px var(--glow),inset 0 1px 0 rgba(255,255,255,.3)!important}
+.hub-wrap .hub-it.hub-r{--g:linear-gradient(135deg,#c2410c 0%,#e9640f 50%,#f98a2e 100%);--c:#d9550d;--glow:rgba(234,88,12,.45)}
+.hub-wrap .hub-it b,.hub-wrap .hub-it small{color:#fff}
+.hub-wrap .hub-it .icon-soft{background:#fff!important;color:var(--c)!important}
+.hub-wrap .hub-it .icon-soft i{color:var(--c)!important;-webkit-text-fill-color:var(--c)}
+.hub-wrap .hub-l::after{background:linear-gradient(90deg,rgba(47,74,158,.15),#2f4a9e)}
+.hub-wrap .hub-r::after{background:linear-gradient(270deg,rgba(249,115,22,.15),#f97316)}
+.hub-wrap .hub-it{border-radius:.9rem;padding:.4rem .5rem}.hub-wrap .hub-l{padding-left:.8rem}.hub-wrap .hub-r{padding-right:.8rem}
+/* module list: same blue and orange family as the Before/After and workflow sections */
+.hub-wrap .hub-it{--g:linear-gradient(135deg,#2a3f8f 0%,#3557b4 50%,#5b86e5 100%);--c:#2f4a9e;--glow:rgba(47,74,158,.4)}
+.hub-wrap .hub-it.hub-r{--g:linear-gradient(135deg,#c94b0c 0%,#e8660f 50%,#ff9436 100%);--c:#c2410c;--glow:rgba(234,88,12,.42)}
+.hub-wrap .hub-it b,.hub-wrap .hub-it small{color:#fff}
+.hub-wrap .hub-l::after{background:linear-gradient(90deg,rgba(47,74,158,.15),#3557b4)}
+
+/* Key benefits: dashboard is the focus, side points stay quiet */
+.hub-wrap .hub-shot{border:4px solid #f97316!important;box-shadow:0 0 0 8px rgba(249,115,22,.14),0 40px 70px -24px rgba(154,52,18,.55)!important;scale:1.06;z-index:2;transition:scale .35s,translate .35s}
+.hub-wrap .hub-shot:hover{scale:1.1;translate:0 -6px}
+.hub-wrap .hub-shot.hub-pop{animation:hub-pop .8s cubic-bezier(.2,.9,.3,1.4) both}
+@keyframes hub-pop{from{scale:.86}to{scale:1.06}}
+.hub-wrap .hub-mid{z-index:2}
+@media(max-width:1023px){.hub-wrap .hub-shot{scale:1}.hub-wrap .hub-shot.hub-pop{animation:none}}
+
+/* Soft 3D (clay) look: side points keep blue and orange */
+.hub-wrap .hub-it{border-radius:1.4rem!important;padding:.75rem .7rem!important;background:linear-gradient(160deg,#6f93ea,#3557b4 55%,#2a3f8f)!important;box-shadow:inset 0 4px 6px rgba(255,255,255,.4),inset 0 -7px 10px rgba(10,20,70,.35),0 16px 20px -10px rgba(42,63,143,.55)!important}
+.hub-wrap .hub-it.hub-r{background:linear-gradient(160deg,#ffa558,#ec6a12 55%,#c94b0c)!important;box-shadow:inset 0 4px 6px rgba(255,255,255,.45),inset 0 -7px 10px rgba(130,40,0,.35),0 16px 20px -10px rgba(201,75,12,.55)!important}
+.hub-wrap .hub-it .icon-soft{width:3rem;height:3rem;border-radius:1rem!important;box-shadow:inset 0 3px 4px #fff,inset 0 -5px 7px rgba(120,80,60,.18),0 8px 10px -5px rgba(0,0,0,.35)!important}
+
+/* Lighter side points: softer colour, shadow and title weight; sizes unchanged */
+.hub-wrap .hub-it{background:linear-gradient(160deg,#8ba7ee,#5c7ccd 55%,#4c69b8)!important;box-shadow:inset 0 3px 5px rgba(255,255,255,.35),inset 0 -4px 7px rgba(10,20,70,.16),0 10px 16px -11px rgba(42,63,143,.38)!important}
+.hub-wrap .hub-it.hub-r{background:linear-gradient(160deg,#ffb375,#f5853a 55%,#e56f24)!important;box-shadow:inset 0 3px 5px rgba(255,255,255,.4),inset 0 -4px 7px rgba(130,40,0,.16),0 10px 16px -11px rgba(201,75,12,.38)!important}
+.hub-wrap .hub-it b{font-weight:500}
+
+/* Side points: smaller, flat (not raised), not bold */
+.hub-wrap .hub-col{gap:.8rem}
+.hub-wrap .hub-it{padding:.45rem .6rem!important;gap:.6rem;border-radius:1rem!important;box-shadow:none!important;filter:none!important;width:100%;max-width:15.5rem;justify-self:center}
+.hub-wrap .hub-it:hover{translate:0 0;filter:none!important}
+.hub-wrap .hub-it .icon-soft{width:2.2rem;height:2.2rem;font-size:.85rem;border-radius:.7rem!important;box-shadow:none!important}
+.hub-wrap .hub-it b{font-weight:400;font-size:.88rem;line-height:1.3}
+.hub-wrap .hub-it small{font-weight:400;font-size:.7rem}
+.hub-wrap .hub-it i{font-size:inherit}
+
+/* Connect section: channel list */
+.reach-list{list-style:none;margin:1.2rem 0 0;padding:0;max-width:32rem}
+.reach-list li{display:flex;gap:.8rem;align-items:center;padding:.65rem 0;border-top:1px solid rgba(234,88,12,.18)}
+.reach-list span{flex:none;width:2rem;height:2rem;border-radius:.6rem;display:grid;place-items:center;background:#fff1e6;color:#ea580c;font-size:.8rem}
+.reach-list b{display:block;font-weight:500;font-size:.9rem;color:#2b2f3a}
+.reach-list small{display:block;font-size:.8rem;color:#6b7280}
+
+/* Connect section: channels as three tiles */
+.reach-list{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+.reach-list li{flex-direction:column;align-items:flex-start;gap:.6rem;padding:.9rem .8rem;background:rgba(255,255,255,.75);border:0;border-top:3px solid #f97316;border-radius:.3rem .3rem .9rem .9rem}
+.reach-list small{margin-top:.25rem;font-size:.75rem;line-height:1.5}
+.reach-list b{font-size:.84rem}
+@media(max-width:560px){.reach-list{grid-template-columns:1fr}}
+
+/* Project cards */
+.pj-grid{list-style:none;margin:0;padding:14px 0 0;display:grid;gap:1.1rem;grid-template-columns:repeat(4,minmax(0,1fr));text-align:left}
+.pj-grid li{display:grid}
+.pj-card{position:relative;display:grid;grid-template-columns:3.2rem 1fr;grid-template-rows:4rem 1fr;column-gap:.7rem;padding:0 .9rem 1rem;background:#fff;border-radius:1.1rem;box-shadow:0 14px 26px -16px rgba(154,52,18,.45);transition:translate .3s,box-shadow .3s}
+.pj-tab{grid-area:1/1;margin-top:-14px;height:4rem;display:grid;place-items:center;color:#fff;font-weight:700;font-size:1.25rem;background:linear-gradient(160deg,var(--a),var(--b));border-radius:.9rem 0 .9rem .9rem;position:relative}
+.pj-tab::after{content:"";position:absolute;left:100%;top:0;border-bottom:14px solid var(--b);border-right:10px solid transparent}
+.pj-ic{grid-area:2/1;justify-self:center;margin-top:.9rem;font-size:1.3rem;color:var(--b);animation:pj-float 3s ease-in-out infinite;animation-delay:calc(var(--i)*.35s)}
+.pj-text{grid-area:1/2/3/3;padding-top:1rem}
+.pj-text b{display:block;font-weight:600;font-size:.9rem;line-height:1.3;color:var(--b)}
+.pj-text small{display:block;margin-top:.4rem;font-size:.75rem;line-height:1.55;color:#6b7280}
+.pj-card:hover,.pj-card:focus-visible{translate:0 -6px;box-shadow:0 22px 30px -16px rgba(154,52,18,.55)}
+.pj-card:focus-visible{outline:2px solid #c2410c;outline-offset:3px}
+.pj-tab{transition:rotate .3s}.pj-card:hover .pj-tab{rotate:-4deg}
+@keyframes pj-float{50%{transform:translateY(-5px)}}
+@media(max-width:1023px){.pj-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:1.8rem}}
+@media(max-width:560px){.pj-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.pj-ic{animation:none}.pj-card,.pj-tab{transition:none}}
+
+/* CTA buttons: one straight row, equal height, no lift or drift */
+.cta-btns{align-items:stretch;gap:1.25rem!important}
+.cta-btns .btn{margin:0!important;min-height:3.2rem;align-items:center;justify-content:center;transform:none!important;translate:0 0!important;rotate:none!important;scale:1!important;animation:none!important}
+.cta-btns .btn:hover{filter:brightness(1.04)}
+@media(max-width:560px){.cta-btns{flex-direction:column}}
+
+/* Hero module carousel */
+#hero{overflow-x:clip}
+.hc{position:relative;min-width:0}
+.hc-stage{display:grid;perspective:1200px;padding:1rem 0}
+.hc-card{grid-area:1/1;justify-self:center;width:78%;margin:0;padding:.55rem;border-radius:1.4rem;background:linear-gradient(160deg,#fff,#fff5ea);border:1px solid #fff;box-shadow:0 28px 44px -24px rgba(42,63,143,.55);transition:transform .8s cubic-bezier(.22,.8,.24,1),opacity .8s}
+.hc-card img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:1rem}
+.hc-card figcaption{display:grid;grid-template-columns:1fr auto;padding:.7rem .5rem .3rem}
+.hc-card b{font-weight:600;font-size:1rem;color:#2b2f3a}
+.hc-card small{grid-column:1;font-size:.76rem;color:#6b7280}
+.hc-card em{grid-column:2;grid-row:1;font-style:normal;font-size:.72rem;color:#c2410c}
+.hc-nav{display:flex;justify-content:center;align-items:center;gap:1rem}
+.hc-nav button{width:2.3rem;height:2.3rem;border-radius:50%;background:#fff;color:#c2410c;box-shadow:0 8px 16px -8px rgba(154,52,18,.6)}
+.hc-dots{display:flex;gap:.35rem}
+.hc-dots i{width:.4rem;height:.4rem;border-radius:1rem;background:#fdba74;transition:width .3s}
+.hc-dots i.on{width:1.3rem;background:#ea580c}
+.hc-bg{position:absolute;inset:-6% 0;pointer-events:none}
+.hc-bg i{position:absolute;width:55%;aspect-ratio:1;border-radius:50%;filter:blur(42px);opacity:.5;animation:hc-drift 9s ease-in-out infinite alternate}
+.hc-bg i:nth-child(1){left:0;top:0;background:#ffa552}
+.hc-bg i:nth-child(2){right:0;top:18%;background:#7d9cf0;animation-delay:-3s}
+.hc-bg i:nth-child(3){left:22%;bottom:0;background:#ff7a1a;animation-delay:-6s}
+.hc-stage,.hc-nav{position:relative}
+@keyframes hc-drift{to{transform:translate(14%,10%) scale(1.2)}}
+@media(prefers-reduced-motion:reduce){.hc-bg i{animation:none}.hc-card{transition:none}}
+
+/* Hero carousel: deep-blue glass stage */
+.hc{padding:1.2rem .8rem 1.1rem;border-radius:2rem;overflow:hidden;background:linear-gradient(150deg,#111a42,#24367e 55%,#3557b4);box-shadow:0 40px 60px -30px rgba(23,32,74,.75),inset 0 1px 0 rgba(255,255,255,.25)}
+.hc-bg{inset:0}
+.hc-bg i{opacity:.55}
+.hc-bg i:nth-child(2){background:#5b86e5}
+.hc-bg::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.22) 1px,transparent 1.5px);background-size:22px 22px}
+.hc-card{width:76%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(10px);box-shadow:0 30px 40px -20px rgba(0,0,0,.6)}
+.hc-card[aria-hidden="false"]{box-shadow:0 0 0 2px #ff9a3d,0 0 38px rgba(255,138,44,.55),0 30px 40px -20px rgba(0,0,0,.6);animation:hc-bob 4s ease-in-out infinite}
+.hc-card figcaption{grid-template-columns:auto 1fr auto;column-gap:.7rem;align-items:center}
+.hc-card figcaption i{grid-row:1/3;width:2.3rem;height:2.3rem;display:grid;place-items:center;border-radius:.8rem;color:#fff;background:linear-gradient(140deg,#ffa552,#ea580c)}
+.hc-card b{color:#fff}
+.hc-card small{grid-column:2;color:#dbe4ff}
+.hc-card em{grid-column:3;color:#ffd0a8}
+.hc-dots i{background:rgba(255,255,255,.4)}
+.hc-dots i.on{background:#ff9a3d}
+.hc-nav button{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4);box-shadow:none}
+.hc-nav button:hover{background:#ea580c}
+@keyframes hc-bob{50%{translate:0 -7px}}
+@media(prefers-reduced-motion:reduce){.hc-card[aria-hidden="false"]{animation:none}}
+.hc-card{background:linear-gradient(160deg,#33478f,#1b2860);backdrop-filter:none}
+.hc-card:not([aria-hidden="false"]) figcaption{visibility:hidden}
+
+
+</style>
+    <script src="./assets/js/glass.js?v=31" defer></script>
+    <script src="./assets/js/fx3d.js" defer></script>
+<style>
+/* page-bg */
+/* Same page background as Home on every page */
+body,body.page-features{background:#fffaf3!important}
+.bg-stage .bgart,#fx-particles,#fx-light,.fx-layer,.fx-three,.fx-globe,.hero-ring,.hero-arc,main .orb{display:none!important}
+
+</style>
+<style>
+/* hero-banner */
+/* ---------- Home hero banner: CRM circuit artwork + left aligned copy ---------- */
+main>#hero.hero{position:relative;z-index:1;display:flex;align-items:center;max-width:none;margin:-5.1rem 0 0;padding:5.1rem 0 1.5rem!important;min-height:max(100vh,40rem);overflow:hidden;background:#fdf4ea}
+.hb-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;container-type:size}
+/* the art keeps its 1672x837 ratio and always covers the banner, pinned to the right */
+.hb-art{position:absolute;right:0;top:50%;width:max(100cqw,199.76cqh);aspect-ratio:1672/837;transform:translateY(-50%);animation:hb-in 1.4s ease both}
+/* glass.js frames every image as a card; the banner art must stay bare */
+.hb-art img.g-img{padding:0;border-radius:0;background:none!important;box-shadow:none!important;transition:none}
+.hb-art img.g-img:hover{transform:none;translate:none}
+.hb-plate,.hb-fx{position:absolute;inset:0;width:100%;height:100%}
+.hb-f{position:absolute;height:auto;max-width:none;animation:hb-float 6s ease-in-out infinite,hb-pop .9s cubic-bezier(.2,.9,.3,1.4) backwards}
+.hb-crm{animation-delay:0s,.35s;filter:drop-shadow(0 14px 16px rgba(30,55,90,.22))}
+.hb-user{animation-delay:-2s,.55s;filter:drop-shadow(0 12px 14px rgba(30,55,90,.2))}
+.hb-cube1{animation-delay:-3.5s,.75s;animation-duration:5s,.9s}
+.hb-cube2{animation-delay:-1s,.9s;animation-duration:4.4s,.9s}
+.hb-cube3{animation-delay:-4s,1.05s;animation-duration:5.4s,.9s}
+.hb-run{fill:none;stroke:#ff8a1f;stroke-width:5;stroke-linecap:round;stroke-dasharray:7 100;stroke-dashoffset:7;filter:drop-shadow(0 0 7px #ffb45e);animation:hb-run var(--t) linear var(--d) infinite}
+.hb-run[data-b]{stroke:#fff;filter:drop-shadow(0 0 7px #6fa8e0)}
+.hb-node{fill:#ffd9a0;opacity:0;transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 10px #ff9a2e);animation:hb-node 3.6s ease-in-out var(--d) infinite}
+@keyframes hb-run{to{stroke-dashoffset:-100}}
+@keyframes hb-node{0%,100%{opacity:0;transform:scale(.8)}50%{opacity:.9;transform:scale(1.25)}}
+@keyframes hb-float{50%{translate:0 -9px}}
+@keyframes hb-pop{from{opacity:0;scale:.6}}
+@keyframes hb-in{from{opacity:0}}
+
+#hero .hero-center{width:100%;text-align:left;padding:0 clamp(1.25rem,5.6vw,6rem)}
+#hero .hero-copy{max-width:54rem;margin:0}
+@media(min-width:1024px){#hero h1{white-space:nowrap}}
+#hero .kicker{display:inline-flex;align-items:center;gap:.6rem;padding:.7rem 1.1rem;border:1px solid #fed7aa!important;background:#fff7ed!important;color:#0f3d8a!important;font-size:.82rem!important;letter-spacing:.01em}
+#hero .kicker i{background:none!important;color:#0f3d8a!important;font-size:.95rem}
+#hero h1{margin-top:1.4rem;font-size:clamp(2.1rem,min(4.75vw,9.6vh),5.4rem)!important;font-weight:700;line-height:1.0;letter-spacing:-.012em;color:#111a33!important}
+#hero h1 .dot{color:inherit!important}
+#hero h1 .h-grad,#hero h1 .h-grad *{background:none!important;color:#fd6a0a!important;-webkit-text-fill-color:#fd6a0a!important}
+#hero .hero-copy p.hfx{max-width:none;margin:1.5rem 0 0;font-size:1.18rem!important;line-height:1.42!important;color:#38425c!important}
+#hero .hero-copy .flex{justify-content:flex-start;margin-top:1.6rem}
+#hero .hero-copy .btn{min-height:3.25rem;padding-inline:1.55rem;font-size:1rem;animation:none}
+#hero .btn-primary{background:linear-gradient(135deg,#ff7a12,#fb5d05)!important;color:#fff!important}
+#hero .btn-ghost,#hero .btn-outline{background:#fff!important;color:#111a33!important;border:1px solid #fde3c8!important}
+#hero .hero-copy .grid.max-w-lg{justify-content:flex-start;margin-top:1.4rem}
+#hero .hero-stat{min-width:10.9rem;margin:0;padding:0;text-align:center;border-right:1px solid #f08a3c}
+#hero .hero-stat:first-child{min-width:12.25rem}
+#hero .hero-stat:last-child{min-width:10rem;border:0}
+#hero .hero-stat p{color:#111a33!important;font-size:1rem;font-weight:600}
+#hero .hero-stat p:first-child{font-size:1.25rem}
+#hero .hero-stat p:first-child,#hero .hero-stat .h-grad *{color:#0b47a8!important;-webkit-text-fill-color:#0b47a8!important;background:none!important}
+
+/* phones and tablets: copy first, artwork underneath */
+@media(max-width:1023px){
+  main>#hero.hero{flex-direction:column;min-height:0;padding-bottom:0!important}
+  #hero .hero-center{order:-1;padding-top:1rem}
+  .hb-bg{position:relative;inset:auto;z-index:0;width:100%;height:min(80vw,30rem);margin-top:1.5rem;container-type:normal;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 18%);mask-image:linear-gradient(transparent,#000 18%)}
+  .hb-art{width:auto;height:118%;right:-2%}
+  #hero .hero-copy p.hfx{font-size:1.02rem!important}
+  .hb-br{display:none}
+}
+@media(max-width:560px){
+  #hero .hero-stat,#hero .hero-stat:first-child,#hero .hero-stat:last-child{min-width:0;flex:1}
+  #hero .hero-stat p{font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){.hb-art,.hb-f,.hb-run,.hb-node{animation:none}.hb-run{display:none}}
+
+/* 3D: the whole artwork turns with the pointer, the shapes sit in front at different depths */
+.hb-bg{perspective:1400px}
+.hb-art{transform-style:preserve-3d;transform:translateY(-50%) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(1.04);transform-origin:72% 50%}
+.hb-plate{filter:brightness(.9) contrast(1.2) saturate(1.4)}
+.hb-fx{transform:translateZ(1px)}
+.hb-f{transform:translateZ(calc(var(--z,40) * 1px)) scale(calc(1 - var(--z,40) / 1400))}
+.hb-crm{--z:70;filter:brightness(.9) contrast(1.2) saturate(1.4) drop-shadow(0 14px 16px rgba(30,55,90,.28))}
+.hb-user{--z:55;filter:brightness(.9) contrast(1.2) saturate(1.4) drop-shadow(0 12px 14px rgba(30,55,90,.25))}
+.hb-cube1{--z:90}.hb-cube2{--z:110}.hb-cube3{--z:35}
+.hb-cube1,.hb-cube2,.hb-cube3{filter:brightness(.9) contrast(1.2) saturate(1.4)}
+@media(max-width:1023px){.hb-art{transform:translateY(-50%) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}}
+
+/* Phones and tablets only: two demo buttons side by side, artwork as a soft blurred background */
+@media(max-width:1023px){
+  #hero .hero-copy .btn-primary{display:none}
+  #hero .hero-copy .flex{flex-wrap:nowrap;gap:.6rem;max-width:26rem}
+  #hero .hero-copy .flex .btn{flex:1 1 0;min-width:0;justify-content:center;padding-inline:.6rem;white-space:nowrap;font-size:.92rem}
+  main>#hero.hero{padding-bottom:1.5rem!important}
+  .hb-bg{position:absolute;inset:0;width:auto;height:auto;margin:0;z-index:-1;opacity:.42;filter:blur(2.5px);-webkit-mask-image:none;mask-image:none}
+  .hb-art{height:72%;top:56%;right:auto;left:calc(62vw - 1.52 * var(--hb-h));--hb-h:min(34rem,72vh)}
+  .hb-art{height:var(--hb-h)}
+}
+
+</style>
+<style>
+/* home-why */
+/* Home: Why choose Kunash CRM, zigzag steps */
+.hw-h{text-align:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(1.7rem,3.4vw,2.5rem);color:#1f2430}
+.hw-h span{color:#ea580c}
+.hw{max-width:75rem;margin:2rem auto 0}
+.hw>svg{display:none}
+.hw ol{list-style:none;margin:0;padding:0;display:grid;justify-items:center;gap:2rem}
+@media(min-width:640px){.hw ol{grid-template-columns:1fr 1fr}.hw-item:last-child{grid-column:1/-1}}
+.hw-item{--c:#f4731f;--t:#c2410c;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.hw-item:nth-child(even){--c:#3557b4;--t:#2f4a9c}
+.hw-badge{display:flex;flex-direction:column;align-items:center;justify-content:center;width:4.4rem;height:4.4rem;border-radius:50%;background:var(--c);color:#fff;font-size:1.5rem;font-weight:700;line-height:1}
+.hw-badge small{font-size:.6rem;font-weight:600;text-transform:uppercase;margin-bottom:.15rem}
+.hw-disc{display:flex;flex-direction:column;align-items:center;justify-content:center;width:13.5rem;aspect-ratio:1;padding:1rem;border-radius:50%;text-align:center;background:#fff;box-shadow:14px 16px 30px -8px rgba(60,40,30,.24),inset 0 0 0 7px #faf7f5;transition:translate .3s}
+.hw-disc:hover{translate:0 -8px}
+.hw-disc i{font-size:1.7rem;color:var(--c)}
+.hw-disc h3{margin-top:.6rem;font-size:.82rem;font-weight:800;line-height:1.25;text-transform:uppercase;color:var(--t)}
+.hw-disc p{margin-top:.4rem;max-width:10rem;font-size:.75rem;line-height:1.45;color:#4b5563}
+@media(min-width:1024px){
+  .hw{position:relative;aspect-ratio:1200/420;container-type:inline-size}
+  .hw>svg{display:block;position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#4b5563;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .hw-dash{stroke-dasharray:5 7;animation:hw-flow 1s linear infinite}
+  .hw ol{display:contents}
+  .hw-item,.hw-item:last-child{position:absolute;left:var(--x);top:0;height:100%;width:0;display:block}
+  .hw-badge,.hw-disc{position:absolute;translate:-50% -50%}
+  .hw-badge{top:11.9%;width:5.9cqw;height:5.9cqw;font-size:2.1cqw}
+  .hw-badge small{font-size:.8cqw}
+  .hw-item:nth-child(even) .hw-badge{top:88.1%}
+  .hw-disc{top:50%;width:16cqw;height:16cqw;padding:1cqw}
+  .hw-disc:hover{translate:-50% -54%}
+  .hw-disc i{font-size:2cqw}
+  .hw-disc h3{margin-top:.6cqw;font-size:1.05cqw}
+  .hw-disc p{margin-top:.4cqw;max-width:12cqw;font-size:.95cqw}
+}
+/* entrance: each step pops in, then its connector */
+.hw.anim :is(.hw-badge,.hw-disc,g){opacity:0}
+.hw.anim.go .hw-disc{animation:hw-pop .6s calc(var(--i)*.35s) cubic-bezier(.34,1.45,.6,1) forwards}
+.hw.anim.go .hw-badge{animation:hw-pop .5s calc(var(--i)*.35s + .15s) cubic-bezier(.34,1.6,.6,1) forwards,hw-ring 2.4s calc(var(--i)*.35s + 1s) ease-out infinite}
+.hw.anim.go g{animation:hw-fade .5s calc(var(--i)*.35s + .35s) forwards}
+@keyframes hw-pop{from{opacity:0;scale:.4}to{opacity:1;scale:1}}
+@keyframes hw-ring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 45%,transparent)}70%,100%{box-shadow:0 0 0 14px transparent}}
+@keyframes hw-fade{to{opacity:1}}
+@keyframes hw-flow{to{stroke-dashoffset:-12}}
+@media(prefers-reduced-motion:reduce){.hw-dash{animation:none}}
+
+/* smaller size */
+.hw{max-width:60rem;margin-top:1.25rem}
+.hw-h{font-size:clamp(1.5rem,2.6vw,2rem)}
+.hw-disc{position:relative;width:12rem}
+@media(min-width:1024px){
+  .hw-disc{position:absolute;width:17cqw;height:17cqw}
+  .hw-disc i{font-size:2.1cqw}
+  .hw-disc h3{font-size:1.18cqw}
+  .hw-disc p{max-width:13cqw;font-size:1.1cqw;line-height:1.4}
+}
+
+/* Simple thin border on the content circles, in each step's colour */
+.hw-disc{border:1.5px solid var(--c)}
+
+</style>
+<script src="./assets/js/banner3d.js" defer></script>
+<style>.fqx-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.8rem}.fqx-tabs button{padding:.35rem .95rem;border-radius:99px;border:1px solid #fed7aa;background:#fff;color:#9a3412;font-size:.82rem;font-weight:600}.fqx-tabs button[aria-pressed="true"]{background:linear-gradient(120deg,#f97316,#3b5bdb);border-color:transparent;color:#fff}.fqx-list details[hidden]{display:none}.fqx-mod{display:block;font-size:.66rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#ea580c}</style>
+</head>
+
+<body>
+    <div class="bg-stage" aria-hidden="true">
+        <svg class="bgart" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+            <defs>
+                <linearGradient id="gl" x1="0" x2="1">
+                    <stop offset="0" stop-color="#fdba74" stop-opacity="0" />
+                    <stop offset=".5" stop-color="#f97316" stop-opacity=".55" />
+                    <stop offset="1" stop-color="#ea580c" stop-opacity=".15" />
+                </linearGradient>
+                <linearGradient id="gb" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0" stop-color="#fdba74" stop-opacity=".05" />
+                    <stop offset="1" stop-color="#f97316" stop-opacity=".22" />
+                </linearGradient>
+            </defs>
+            <g class="b-rings" stroke="#f97316" stroke-opacity=".16">
+                <circle cx="1240" cy="170" r="60" />
+                <circle cx="1240" cy="170" r="110" stroke-dasharray="3 7" />
+                <circle cx="1240" cy="170" r="165" />
+                <circle cx="1240" cy="170" r="6" fill="#f97316" fill-opacity=".35" stroke="none" />
+            </g>
+            <g class="b-net" stroke="#f97316" stroke-opacity=".2">
+                <path d="M90 150L210 90L330 170L260 290L120 260Z" />
+                <path d="M210 90L260 290M330 170L120 260" />
+                <g fill="#fff" stroke-opacity=".4">
+                    <circle cx="90" cy="150" r="7" />
+                    <circle cx="210" cy="90" r="9" />
+                    <circle cx="330" cy="170" r="7" />
+                    <circle cx="260" cy="290" r="8" />
+                    <circle cx="120" cy="260" r="6" />
+                </g>
+            </g>
+            <g class="b-bars" fill="url(#gb)">
+                <rect x="1050" y="740" width="34" height="90" rx="6" />
+                <rect x="1100" y="700" width="34" height="130" rx="6" />
+                <rect x="1150" y="650" width="34" height="180" rx="6" />
+                <rect x="1200" y="600" width="34" height="230" rx="6" />
+                <rect x="1250" y="540" width="34" height="290" rx="6" />
+                <rect x="1300" y="470" width="34" height="360" rx="6" />
+            </g>
+            <path class="b-line l1"
+                d="M-20 820C180 800 260 700 420 720S640 640 780 560 1040 470 1220 330 1380 200 1470 150"
+                stroke="url(#gl)" stroke-width="2.5" />
+            <path class="b-line l2"
+                d="M-20 880C200 860 320 790 480 800S720 740 860 660 1100 590 1280 470 1400 380 1470 330"
+                stroke="url(#gl)" stroke-width="1.5" stroke-opacity=".6" />
+            <circle class="b-dot" cx="1220" cy="330" r="7" fill="#f97316" fill-opacity=".5" />
+        </svg>
+    </div>
+    <div class="wipe" aria-hidden="true"></div>
+    <div id="site-header"></div>
+    <main class="pt-28">
+
+        <section class="section hero" id="hero">
+            <div class="hb-bg" aria-hidden="true">
+                <div class="hb-art">
+                    <img class="hb-plate" src="./assets/images/hb-plate.webp" alt="" width="1672" height="837">
+                    <svg class="hb-fx" viewBox="0 0 1672 837" preserveAspectRatio="none"><g transform="translate(740 96) scale(.5)"><path class="hb-run" pathLength="100" d="M52 495H350Q398 500 398 545V990Q400 1018 430 1021H812" style="--d:0.0s;--t:4.5s"/><path class="hb-run" pathLength="100" d="M75 589H655L715 652H840Q868 660 868 685V930Q875 955 900 955H1270L1330 898V815L1345 803H1738" style="--d:-1.3s;--t:5.5s"/><path class="hb-run" pathLength="100" d="M203 259H283L345 318H470L495 352H750" style="--d:-2.6s;--t:6.5s" data-b/><path class="hb-run" pathLength="100" d="M232 394H425L470 440H650" style="--d:-3.9s;--t:7.5s"/><path class="hb-run" pathLength="100" d="M620 705L712 778H915Q950 785 950 815V1010L920 1038H840Q812 1030 812 1000V630" style="--d:-5.2s;--t:4.5s"/><path class="hb-run" pathLength="100" d="M938 1345H1100Q1138 1335 1138 1300V785" style="--d:-6.5s;--t:5.5s" data-b/><path class="hb-run" pathLength="100" d="M688 1103H1055Q1073 1108 1073 1125V1262L1055 1278H840L828 1260" style="--d:-7.8s;--t:6.5s"/><path class="hb-run" pathLength="100" d="M1139 112H1235Q1258 120 1258 145V515" style="--d:-9.1s;--t:7.5s"/><path class="hb-run" pathLength="100" d="M1734 293L1615 415L1560 437" style="--d:-10.4s;--t:4.5s" data-b/><path class="hb-run" pathLength="100" d="M1442 488V40" style="--d:-11.7s;--t:5.5s"/><circle class="hb-node" cx="306" cy="153" r="15" style="--d:0.0s"/><circle class="hb-node" cx="203" cy="259" r="13" style="--d:-2.1s"/><circle class="hb-node" cx="232" cy="394" r="15" style="--d:-0.3s"/><circle class="hb-node" cx="1138" cy="112" r="13" style="--d:-2.4s"/><circle class="hb-node" cx="619" cy="705" r="17" style="--d:-0.6s"/><circle class="hb-node" cx="947" cy="835" r="14" style="--d:-2.7s"/><circle class="hb-node" cx="1139" cy="1003" r="20" style="--d:-0.9s"/><circle class="hb-node" cx="699" cy="508" r="20" style="--d:-3.0s"/><circle class="hb-node" cx="815" cy="521" r="16" style="--d:-1.2s"/><circle class="hb-node" cx="807" cy="329" r="17" style="--d:-3.3s"/><circle class="hb-node" cx="596" cy="264" r="13" style="--d:-1.5s"/><circle class="hb-node" cx="1734" cy="293" r="13" style="--d:-3.6s"/><circle class="hb-node" cx="938" cy="1345" r="14" style="--d:-1.8s"/><circle class="hb-node" cx="395" cy="900" r="13" style="--d:0.0s"/><circle class="hb-node" cx="1739" cy="800" r="15" style="--d:-2.1s"/></g></svg>
+                    <img class="hb-f hb-crm" src="./assets/images/hb-crm.webp?v=2" alt="" style="left:73.146%;top:36.918%;width:10.227%">
+                    <img class="hb-f hb-user" src="./assets/images/hb-user.webp" alt="" style="left:84.450%;top:40.382%;width:5.861%">
+                    <img class="hb-f hb-cube1" src="./assets/images/hb-cube1.webp" alt="" style="left:86.304%;top:62.366%;width:3.529%">
+                    <img class="hb-f hb-cube2" src="./assets/images/hb-cube2.webp" alt="" style="left:93.301%;top:66.428%;width:2.273%">
+                    <img class="hb-f hb-cube3" src="./assets/images/hb-cube3.webp" alt="" style="left:86.124%;top:27.240%;width:2.213%">
+                </div>
+            </div>
+            <div class="hero-center">
+                <div class="hero-copy relative z-10">
+                    <span class="kicker hfx"><i class="fa-solid fa-rocket"></i>Your sales command centre</span>
+                    <h1 class="display font-semibold text-[2.5rem] sm:text-[2.9rem] xl:text-[3.3rem] leading-[1.05] mt-6"
+                        data-split data-hero>Manage Leads<span class="dot">.</span><br><span class="h-grad">Track Deals.</span><br>Grow Your Business<span class="dot">.</span></h1>
+                    <p class="text-lg md:text-xl text-gray-600 mt-6 max-w-xl leading-relaxed hfx">A powerful and
+                        easy-to-use CRM to streamline your sales process <br class="hb-br">and build lasting customer relationships.</p>
+                    <div class="flex flex-wrap gap-3 mt-8 hfx">
+                        <a class="btn btn-primary" href="./pages/contact/contact.html#book-demo">Get Started <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                        <button type="button" class="btn btn-ghost" data-open-demo><i
+                                class="fa-solid fa-circle-play text-orange-500 text-lg"></i>View Demo</button>
+                        <a class="btn btn-outline" href="./pages/contact/contact.html#book-demo"><i
+                                class="fa-solid fa-calendar-check"></i>Book a Demo</a>
+                    </div>
+                    <div class="grid grid-cols-3 gap-3 mt-10 max-w-lg hfx">
+                        <div class="hero-stat">
+                            <p class="display font-semibold text-3xl h-grad"><span data-count="12">12</span></p>
+                            <p class="text-xs text-gray-600 font-semibold mt-1">CRM modules</p>
+                        </div>
+                        <div class="hero-stat">
+                            <p class="display font-semibold text-3xl h-grad"><span data-count="4">4</span></p>
+                            <p class="text-xs text-gray-600 font-semibold mt-1">step workflow</p>
+                        </div>
+                        <div class="hero-stat">
+                            <p class="display font-semibold text-3xl h-grad"><span data-count="3">3</span></p>
+                            <p class="text-xs text-gray-600 font-semibold mt-1">plans to choose</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4" aria-label="CRM modules">
+            <div class="marquee">
+                <div class="marquee-track">
+                    <span class="pill glass"><i class="fa-solid fa-user-plus"></i>All Leads</span><span
+                        class="pill glass"><i class="fa-solid fa-phone-volume"></i>Lead Follow-ups</span><span
+                        class="pill glass"><i class="fa-solid fa-handshake"></i>Sales Pipeline</span><span class="pill glass"><i
+                            class="fa-solid fa-trophy"></i>Won Deals</span><span class="pill glass"><i
+                            class="fa-solid fa-clock-rotate-left"></i>Activity History</span><span class="pill glass"><i
+                            class="fa-solid fa-gear"></i>Settings</span><span class="pill glass"><i
+                            class="fa-solid fa-file-invoice"></i>Invoices</span><span class="pill glass"><i
+                            class="fa-solid fa-users-gear"></i>Users &amp; Roles</span><span class="pill glass"><i
+                            class="fa-solid fa-user-plus"></i>All Leads</span><span class="pill glass"><i
+                            class="fa-solid fa-phone-volume"></i>Lead Follow-ups</span><span class="pill glass"><i
+                            class="fa-solid fa-handshake"></i>Sales Pipeline</span><span class="pill glass"><i
+                            class="fa-solid fa-trophy"></i>Won Deals</span><span class="pill glass"><i
+                            class="fa-solid fa-clock-rotate-left"></i>Activity History</span><span class="pill glass"><i
+                            class="fa-solid fa-gear"></i>Settings</span><span class="pill glass"><i
+                            class="fa-solid fa-file-invoice"></i>Invoices</span><span class="pill glass"><i
+                            class="fa-solid fa-users-gear"></i>Users &amp; Roles</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="workflow-section">
+            <div class="max-w-3xl mx-auto text-center"><span class="kicker"><i
+                        class="fa-solid fa-wand-magic-sparkles"></i>Simple 4-step process</span>
+                <h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Your complete <span class="h-grad">CRM
+                        workflow</span></h2>
+                <p class="text-gray-600 mt-4 text-lg" data-rise data-self>Four simple steps that take every opportunity
+                    from the first enquiry to a closed deal.</p>
+            </div>
+            <ol class="hx">
+                <li style="--i:0">
+                    <svg class="hx-arc hx-t" viewBox="0 0 120 160" aria-hidden="true"><defs><linearGradient id="hxt0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="160"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs><path class="ln" pathLength="1" d="M4 10H62C95 10 110 30 110 66V146" stroke="url(#hxt0)"/><path class="hd" d="M103 144h14l-7 13z" fill="url(#hxt0)"/></svg>
+                    <svg class="hx-arc hx-b" viewBox="0 0 120 160" aria-hidden="true"><defs><linearGradient id="hxb0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="160"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs><path class="dot" d="M10 8V92C10 128 28 150 64 150H104" stroke="url(#hxb0)"/></svg>
+                    <span class="hx-num" aria-hidden="true"><b>01</b></span>
+                    <div class="hx-card">
+                        <span class="hx-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20a6.5 6.5 0 0 1 13 0M18.5 8v6M15.5 11h6"/></svg></span>
+                        <h3>Capture Leads</h3>
+                        <p>Register new leads in All Leads so every opportunity starts with a clear, organised record.</p>
+                        <a href="./pages/features/features.html#lead-registration">Explore All Leads <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <li style="--i:1">
+                    <svg class="hx-arc hx-t" viewBox="0 0 120 160" aria-hidden="true"><defs><linearGradient id="hxt1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="160"><stop offset="0" stop-color="#5b86e5"/><stop offset="1" stop-color="#1f2c6b"/></linearGradient></defs><path class="ln" pathLength="1" d="M4 10H62C95 10 110 30 110 66V146" stroke="url(#hxt1)"/><path class="hd" d="M103 144h14l-7 13z" fill="url(#hxt1)"/></svg>
+                    <svg class="hx-arc hx-b" viewBox="0 0 120 160" aria-hidden="true"><defs><linearGradient id="hxb1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="160"><stop offset="0" stop-color="#5b86e5"/><stop offset="1" stop-color="#1f2c6b"/></linearGradient></defs><path class="ln" pathLength="1" d="M10 8V92C10 128 28 150 64 150H104" stroke="url(#hxb1)"/><path class="hd" d="M102 143l13 7-13 7z" fill="url(#hxb1)"/></svg>
+                    <span class="hx-num" aria-hidden="true"><b>02</b></span>
+                    <div class="hx-card">
+                        <span class="hx-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span>
+                        <h3>Track & Engage</h3>
+                        <p>Follow the leads you have reached out to in Lead Follow-ups and keep every conversation moving.</p>
+                        <a href="./pages/features/features.html#contacted-leads">Explore Lead Follow-ups <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <li style="--i:2">
+                    <svg class="hx-arc hx-t" viewBox="0 0 120 160" aria-hidden="true"><defs><linearGradient id="hxt2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="160"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs><path class="ln" pathLength="1" d="M4 10H62C95 10 110 30 110 66V146" stroke="url(#hxt2)"/><path class="hd" d="M103 144h14l-7 13z" fill="url(#hxt2)"/></svg>
+                    <svg class="hx-arc hx-b" viewBox="0 0 120 160" aria-hidden="true"><defs><linearGradient id="hxb2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="160"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs><path class="ln" pathLength="1" d="M10 8V92C10 128 28 150 64 150H104" stroke="url(#hxb2)"/><path class="hd" d="M102 143l13 7-13 7z" fill="url(#hxb2)"/></svg>
+                    <span class="hx-num" aria-hidden="true"><b>03</b></span>
+                    <div class="hx-card">
+                        <span class="hx-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></svg></span>
+                        <h3>Sales Pipeline</h3>
+                        <p>Manage promising opportunities in Sales Pipeline and record your successes in Won Deals.</p>
+                        <a href="./pages/features/features.html#deals">Explore Sales Pipeline <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </li>
+                <li style="--i:3">
+                    <svg class="hx-arc hx-t" viewBox="0 0 120 160" aria-hidden="true"><defs><linearGradient id="hxt3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="160"><stop offset="0" stop-color="#5b86e5"/><stop offset="1" stop-color="#1f2c6b"/></linearGradient></defs><path class="dot" d="M4 10H62C95 10 110 30 110 66V146" stroke="url(#hxt3)"/></svg>
+                    <svg class="hx-arc hx-b" viewBox="0 0 120 160" aria-hidden="true"><defs><linearGradient id="hxb3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="160"><stop offset="0" stop-color="#5b86e5"/><stop offset="1" stop-color="#1f2c6b"/></linearGradient></defs><path class="ln" pathLength="1" d="M10 8V92C10 128 28 150 64 150H104" stroke="url(#hxb3)"/><path class="hd" d="M102 143l13 7-13 7z" fill="url(#hxb3)"/></svg>
+                    <span class="hx-num" aria-hidden="true"><b>04</b></span>
+                    <div class="hx-card">
+                        <span class="hx-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M7 15l4-4 3 3 5-6M15 8h4v4"/></svg></span>
+                        <h3>Grow Business</h3>
+                        <p>Use the Activity History, invoicing and staff tools to keep your whole team working together.</p>
+                        <a href="./pages/features/features.html#activities-log">Explore Activity History <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="section band">
+            <div class="max-w-3xl mx-auto text-center"><span class="kicker"><i
+                        class="fa-solid fa-wand-magic-sparkles"></i>Key benefits</span>
+                <h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Everything your sales team needs, <span
+                        class="h-grad">in one place</span></h2>
+                <p class="text-gray-600 mt-4 text-lg" data-rise data-self>Modules working together, from capturing
+                    a lead to creating the invoice.</p>
+            </div>
+            <div class="hub-wrap mt-10">
+                <ul class="hub-col" data-rise="left" data-stagger=".14">
+                    <li class="hub-it hub-l"><span class="icon-soft"><i class="fa-solid fa-user-plus"></i></span>
+                        <div><b>All Leads</b><small>Capture every enquiry as a lead</small></div>
+                    </li>
+                    <li class="hub-it hub-l"><span class="icon-soft"><i class="fa-solid fa-phone-volume"></i></span>
+                        <div><b>Lead Follow-ups</b><small>Keep follow-ups moving</small></div>
+                    </li>
+                    <li class="hub-it hub-l"><span class="icon-soft"><i class="fa-solid fa-handshake"></i></span>
+                        <div><b>Sales Pipeline</b><small>See where each deal stands</small></div>
+                    </li>
+                    <li class="hub-it hub-l"><span class="icon-soft"><i class="fa-solid fa-trophy"></i></span>
+                        <div><b>Won Deals</b><small>Record the deals you win</small></div>
+                    </li>
+                </ul>
+                <div class="hub-mid" data-rise="zoom" data-self>
+                    <div class="hub-glow" aria-hidden="true"></div>
+                    <div class="hub-shot">
+                        <div class="frame">
+                            <div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Dashboard</span></div>
+                            <img data-shot="dashboard" src="./assets/screenshots/dashboard.svg"
+                                alt="Kunash CRM dashboard preview" width="1280" height="800" loading="lazy"
+                                decoding="async">
+                        </div>
+                    </div>
+                </div>
+                <ul class="hub-col" data-rise="right" data-stagger=".14">
+                    <li class="hub-it hub-r"><span class="icon-soft"><i
+                                class="fa-solid fa-clock-rotate-left"></i></span>
+                        <div><b>Activity History</b><small>A record of every activity</small></div>
+                    </li>
+                    <li class="hub-it hub-r"><span class="icon-soft"><i class="fa-solid fa-file-invoice"></i></span>
+                        <div><b>Invoices</b><small>Invoice from inside the CRM</small></div>
+                    </li>
+                    <li class="hub-it hub-r"><span class="icon-soft"><i class="fa-solid fa-users-gear"></i></span>
+                        <div><b>Users &amp; Roles</b><small>Manage your team</small></div>
+                    </li>
+                    <li class="hub-it hub-r"><span class="icon-soft"><i class="fa-solid fa-gear"></i></span>
+                        <div><b>Settings</b><small>Configure it your way</small></div>
+                    </li>
+                </ul>
+            </div>
+            <p class="text-center mt-8" data-rise data-self><a class="btn btn-ghost" href="./pages/features/features.html">Explore
+                    all modules <i class="fa-solid fa-arrow-right"></i></a></p>
+        </section>
+
+        <section class="section tm-sec" id="teams">
+            <div class="text-center"><span class="kicker"><i class="fa-solid fa-briefcase"></i>Business benefits</span>
+                <h2 class="sec-title text-3xl md:text-4xl mt-4" data-split>Built for teams that <span class="h-grad">sell</span></h2>
+            </div>
+            <ul class="tm-grid" data-rise data-stagger=".12">
+                <li>
+                    <h3>See the pipeline</h3>
+                    <div class="tm-card"><span class="tm-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></svg></span><p>From new leads to Won Deals, know where each opportunity stands.</p></div>
+                </li>
+                <li>
+                    <h3>Follow up with focus</h3>
+                    <div class="tm-card"><span class="tm-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10M3.500 6l1.500 1.500L7.500 5M3.500 12l1.500 1.500L7.500 11M3.500 18l1.500 1.500L7.500 17"/></svg></span><p>See which leads your team has already contacted.</p></div>
+                </li>
+                <li>
+                    <h3>Work together</h3>
+                    <div class="tm-card"><span class="tm-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.500" r="3.200"/><path d="M3 19.500a6 6 0 0 1 12 0M16 5.800a3 3 0 0 1 0 5.600M17.500 14.200a5.500 5.500 0 0 1 3.500 5.300"/></svg></span><p>Share one record of customer activity across the team.</p></div>
+                </li>
+                <li>
+                    <h3>Fit your process</h3>
+                    <div class="tm-card"><span class="tm-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></span><p>Use Settings to configure the CRM for your business.</p></div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section" id="why-gain">
+            <div class="text-center"><span class="kicker"><i class="fa-solid fa-bullseye"></i>What you gain</span>
+                <h2 class="sec-title mt-4">Before and after <span class="h-grad">Kunash CRM</span></h2>
+            </div>
+            <div class="vs">
+                <div class="vs-col vs-no">
+                    <div class="vs-flag"><span class="vs-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5"/><path d="M9.500 12l5 5M14.500 12l-5 5"/></svg></span><h3>Without a CRM</h3></div>
+                    <ol>
+                        <li style="--i:0"><span class="vs-n" aria-hidden="true">01</span><span>Leads sit in diaries and Excel sheets</span></li>
+                        <li style="--i:1"><span class="vs-n" aria-hidden="true">02</span><span>Follow-ups are remembered, or forgotten</span></li>
+                        <li style="--i:2"><span class="vs-n" aria-hidden="true">03</span><span>Nobody knows why a deal was lost</span></li>
+                        <li style="--i:3"><span class="vs-n" aria-hidden="true">04</span><span>Customer history stays with one person</span></li>
+                        <li style="--i:4"><span class="vs-n" aria-hidden="true">05</span><span>Reports take hours to prepare</span></li>
+                    </ol>
+                </div>
+                <div class="vs-mid" aria-hidden="true"><span>VS</span></div>
+                <div class="vs-col vs-yes">
+                    <div class="vs-flag"><span class="vs-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8.500 14.500A6 6 0 1 1 15.500 14.500C14.500 15.300 14.500 16 14.500 16h-5s0-.7-1-1.500z"/><path d="M10 10l1.500 1.500L14.500 8.500"/></svg></span><h3>With Kunash CRM</h3></div>
+                    <ol>
+                        <li style="--i:0"><span class="vs-n" aria-hidden="true">01</span><span>Every lead is in one place</span></li>
+                        <li style="--i:1"><span class="vs-n" aria-hidden="true">02</span><span>A reminder arrives every morning</span></li>
+                        <li style="--i:2"><span class="vs-n" aria-hidden="true">03</span><span>Each deal shows its stage and win chance</span></li>
+                        <li style="--i:3"><span class="vs-n" aria-hidden="true">04</span><span>Every activity is recorded on the lead</span></li>
+                        <li style="--i:4"><span class="vs-n" aria-hidden="true">05</span><span>Detailed Reports shows the full picture</span></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="connect">
+            <div class="grid lg:grid-cols-[1fr_1.1fr] gap-10 items-center">
+                <div><span class="kicker"><i class="fa-solid fa-comments"></i>Direct lines to Kunash</span>
+                    <h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>Every conversation, <span class="h-grad">one
+                            destination</span></h2>
+                    <p class="text-gray-600 mt-4 max-w-lg" data-rise data-self>Select the channel that suits you best. Each
+                        enquiry is directed to the Kunash team in one consolidated place.</p>
+                    <ul class="reach-list" data-rise data-self>
+                        <li><span><i class="fa-solid fa-bolt" aria-hidden="true"></i></span>
+                            <div><b>Instant messaging</b><small>Resolve concise queries promptly over WhatsApp.</small></div>
+                        </li>
+                        <li><span><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+                            <div><b>Voice and email</b><small>Discuss requirements by phone, or share a detailed brief by email.</small></div>
+                        </li>
+                        <li><span><i class="fa-solid fa-share-nodes" aria-hidden="true"></i></span>
+                            <div><b>Social platforms</b><small>Engage with us on Instagram, Facebook and LinkedIn.</small></div>
+                        </li>
+                    </ul>
+                    <a class="btn btn-primary mt-7" href="./pages/contact/contact.html#contact" data-rise data-self>Initiate a conversation <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div id="connect-map" class="cmap" data-rise="zoom" data-self></div>
+            </div>
+        </section>
+<section class="section hw-sec" id="why-choose">
+<h2 class="hw-h">Why choose <span>Kunash CRM</span>?</h2>
+<div class="hw"><svg viewBox="0 0 1200 420" aria-hidden="true"><g style="--i:0"><circle cx="168" cy="50" r="5"/><path class="hw-dash" d="M174 50H220Q240 50 240 70V350Q240 370 260 370H314"/><path d="M306 363L316 370L306 377"/></g><g style="--i:1"><circle cx="408" cy="370" r="5"/><path class="hw-dash" d="M414 370H460Q480 370 480 350V70Q480 50 500 50H554"/><path d="M546 43L556 50L546 57"/></g><g style="--i:2"><circle cx="648" cy="50" r="5"/><path class="hw-dash" d="M654 50H700Q720 50 720 70V350Q720 370 740 370H794"/><path d="M786 363L796 370L786 377"/></g><g style="--i:3"><circle cx="888" cy="370" r="5"/><path class="hw-dash" d="M894 370H940Q960 370 960 350V70Q960 50 980 50H1034"/><path d="M1026 43L1036 50L1026 57"/></g></svg>
+<ol>
+<li class="hw-item" style="--i:0;--x:10%"><span class="hw-badge"><small>Step</small>01</span><div class="hw-disc"><i class="fa-solid fa-bolt" aria-hidden="true"></i><h3>Boost Productivity</h3><p>Follow-up dates and a daily list keep your team moving.</p></div></li>
+<li class="hw-item" style="--i:1;--x:30%"><span class="hw-badge"><small>Step</small>02</span><div class="hw-disc"><i class="fa-solid fa-handshake" aria-hidden="true"></i><h3>Stronger Relationships</h3><p>Every call and note is saved against the customer.</p></div></li>
+<li class="hw-item" style="--i:2;--x:50%"><span class="hw-badge"><small>Step</small>03</span><div class="hw-disc"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><h3>Business Growth</h3><p>See leads, deals and results in one place.</p></div></li>
+<li class="hw-item" style="--i:3;--x:70%"><span class="hw-badge"><small>Step</small>04</span><div class="hw-disc"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><h3>Data Security</h3><p>Role-based access keeps each person to their own leads.</p></div></li>
+<li class="hw-item" style="--i:4;--x:90%"><span class="hw-badge"><small>Step</small>05</span><div class="hw-disc"><i class="fa-solid fa-thumbs-up" aria-hidden="true"></i><h3>Easy to Use</h3><p>A simple, clear screen your team can learn quickly.</p></div></li>
+</ol></div>
+<script>(function(){var e=document.querySelector('.hw');if(!e||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion: reduce)').matches)return;e.classList.add('anim');new IntersectionObserver(function(a,o){if(a[0].isIntersecting){e.classList.add('go');o.disconnect()}},{threshold:.3}).observe(e)})();</script>
+</section>
+
+        <section class="section" id="faq">
+            <div class="text-center">
+                <h2 class="sec-title text-3xl md:text-4xl" data-split>Frequently Asked <span class="h-grad">Questions</span></h2>
+                <p class="text-gray-600 mt-3">Quick answers before you book a demo.</p>
+            </div>
+            <div class="fqx">
+                <aside class="fqx-side">
+                    <svg viewBox="0 0 64 56" aria-hidden="true"><path class="b" d="M26 2C12.700 2 2 11.200 2 22.500c0 4.600 1.800 8.800 4.800 12.200L4 45l11.500-4.300c3.200 1.500 6.700 2.300 10.500 2.300 13.300 0 24-9.200 24-20.500S39.300 2 26 2z"/><path class="c" d="M52.500 22.500c6 3 9.500 8 9.500 13.500 0 3.200-1.200 6.200-3.200 8.600L61 53l-9.500-3.600c-2.400 1-5 1.600-7.800 1.600-6 0-11.300-2.400-14.700-6.200 13.500-1.300 23.500-10.700 23.500-22.300z"/><text x="26" y="33" text-anchor="middle">?</text></svg>
+                    <h3>Do you have more questions?</h3>
+                    <p>Ask Kunash in the chat, or talk to our team.</p>
+                    <a href="./pages/contact/contact.html#book-demo">Book a demo</a>
+                </aside>
+                <div class="fqx-list">
+                    <div class="fqx-tabs" role="group" aria-label="FAQ topics"><button type="button" data-f="Dashboard" aria-pressed="true">Dashboard</button><button type="button" data-f="Leads" aria-pressed="false">Leads</button><button type="button" data-f="Sales" aria-pressed="false">Sales</button><button type="button" data-f="Team" aria-pressed="false">Team</button><button type="button" data-f="Reports" aria-pressed="false">Reports</button><button type="button" data-f="General" aria-pressed="false">General</button></div>
+                    <details name="home-faq" data-cat="Dashboard" open>
+                        <summary><span><small class="fqx-mod">Dashboard</small>What is the Dashboard used for?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>The Dashboard shows lead counts, follow-ups, a follow-up calendar and lead charts for quick monitoring.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Dashboard" hidden>
+                        <summary><span><small class="fqx-mod">Business Summary</small>What does Business Summary show?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>It shows key sales figures such as new leads, deals created, won value and lost leads for a selected period.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Leads" hidden>
+                        <summary><span><small class="fqx-mod">All Leads</small>What can I do in the All Leads module?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>You can add, view, edit and delete leads, and record details such as source, status and priority.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Leads" hidden>
+                        <summary><span><small class="fqx-mod">All Leads</small>Can I add many leads at once?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>Yes. A bulk upload option is available.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Leads" hidden>
+                        <summary><span><small class="fqx-mod">Lead Follow-ups</small>What is the Lead Follow-ups module used for?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>It is used to manage contacted leads, set follow-up dates and mark follow-ups as done.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Leads" hidden>
+                        <summary><span><small class="fqx-mod">Lead Follow-ups</small>How will I know about pending follow-ups?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>The notification bell and the Dashboard show the pending follow-ups.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Leads" hidden>
+                        <summary><span><small class="fqx-mod">Lead Follow-ups</small>Can I contact leads from the CRM?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>Yes. You can send bulk emails and open WhatsApp messages for leads.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Sales" hidden>
+                        <summary><span><small class="fqx-mod">Sales Pipeline</small>What is the Sales Pipeline used for?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>It is used to convert leads into deals, update deal stages and mark deals as won or lost.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Sales" hidden>
+                        <summary><span><small class="fqx-mod">Won Deals</small>What can I see in Won Deals?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>You can review the deals that have been closed as won and start an invoice from them.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Sales" hidden>
+                        <summary><span><small class="fqx-mod">Invoices</small>What invoice options are available?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>You can choose from five templates, add GST and payment details, and print the invoice or save it as a PDF.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Team" hidden>
+                        <summary><span><small class="fqx-mod">Team Workload</small>What can I manage in Team Workload?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>You can see the workload of each staff member, assign several leads at once and transfer open leads from one person to another.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Team" hidden>
+                        <summary><span><small class="fqx-mod">Users &amp; Roles</small>What can I manage in Users &amp; Roles?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>You can create users and roles and control their access.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Team" hidden>
+                        <summary><span><small class="fqx-mod">Users &amp; Roles</small>Which permissions can be given to a role?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>View, Create, Edit, Delete and Approve permissions can be set for each module.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Reports" hidden>
+                        <summary><span><small class="fqx-mod">Detailed Reports</small>What is available in the Detailed Reports module?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>You can view lead and sales statistics and download reports.</p>
+                    </details>
+                    <details name="home-faq" data-cat="Reports" hidden>
+                        <summary><span><small class="fqx-mod">Activity History</small>What is Activity History used for?</span><span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>It keeps a record of actions taken on leads and deals.</p>
+                    </details>
+                    <details name="home-faq" data-cat="General" hidden>
+                        <summary>What is Kunash CRM?<span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>A CRM from Kunash Media to manage All Leads, Lead Follow-ups, the Sales Pipeline, Invoices, Users &amp; Roles and more.</p>
+                    </details>
+                    <details name="home-faq" data-cat="General" hidden>
+                        <summary>Can I see it in action?<span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>Yes. <button type="button" class="underline text-orange-600 font-semibold" data-open-demo>Watch the demo video</button> or <a class="underline text-orange-600 font-semibold" href="./pages/contact/contact.html#book-demo">book a live demo</a>.</p>
+                    </details>
+                    <details name="home-faq" data-cat="General" hidden>
+                        <summary>How much does it cost?<span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>We offer Starter, Professional and Enterprise plans. See the <a class="underline text-orange-600 font-semibold" href="./pages/pricing/pricing.html">Pricing page</a> or send an enquiry.</p>
+                    </details>
+                    <details name="home-faq" data-cat="General" hidden>
+                        <summary>Which businesses can use it?<span class="fqx-pm" aria-hidden="true"></span></summary>
+                        <p>Sales teams, agencies, consultancy firms and growing companies. <a class="underline text-orange-600 font-semibold" href="./pages/solutions/solutions.html">See solutions</a>.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <section class="section !pt-6">
+            <div class="panel-warm p-7 md:p-10 text-center">
+                <div class="orb w-44 h-44 -right-12 -top-14 opacity-80 float-2" aria-hidden="true"></div>
+                <div class="orb white w-14 h-14 left-10 bottom-10 float-3" aria-hidden="true"></div>
+                <div class="hero-ring" style="inset:-45% 12% -80% 12%;opacity:.55" aria-hidden="true"></div>
+                <h2 class="sec-title text-3xl md:text-4xl mb-8 relative">Integrated solutions for <span class="h-grad">business growth</span></h2>
+                <ul class="pj-grid relative" data-rise data-stagger=".15">
+                    <li>
+                        <!-- TODO: replace href with the live CRM Accounting URL -->
+                        <a class="pj-card" href="#crm-accounting" style="--a:#5b86e5;--b:#2a3f8f;--i:0">
+                            <span class="pj-tab">01</span>
+                            <i class="fa-solid fa-calculator pj-ic" aria-hidden="true"></i>
+                            <span class="pj-text"><b>CRM Accounting</b><small>Align customer records with invoicing and financial oversight.</small></span>
+                        </a>
+                    </li>
+                    <li>
+                        <!-- TODO: replace href with the live Lead Scraper URL -->
+                        <a class="pj-card" href="#lead-scraper" style="--a:#fb8c34;--b:#e35d0d;--i:1">
+                            <span class="pj-tab">02</span>
+                            <i class="fa-solid fa-magnet pj-ic" aria-hidden="true"></i>
+                            <span class="pj-text"><b>Lead Scraper</b><small>Source prospective leads and build a focused sales pipeline.</small></span>
+                        </a>
+                    </li>
+                    <li>
+                        <!-- TODO: replace href with the live Digital Marketing CRM URL -->
+                        <a class="pj-card" href="#digital-marketing-crm" style="--a:#5b86e5;--b:#2a3f8f;--i:2">
+                            <span class="pj-tab">03</span>
+                            <i class="fa-solid fa-bullhorn pj-ic" aria-hidden="true"></i>
+                            <span class="pj-text"><b>Digital Marketing CRM</b><small>Coordinate campaigns and convert engagement into opportunities.</small></span>
+                        </a>
+                    </li>
+                    <li>
+                        <!-- TODO: replace href with the live HRMS URL -->
+                        <a class="pj-card" href="#hrms" style="--a:#ffa445;--b:#ee7012;--i:3">
+                            <span class="pj-tab">04</span>
+                            <i class="fa-solid fa-user-tie pj-ic" aria-hidden="true"></i>
+                            <span class="pj-text"><b>HRMS</b><small>Administer your workforce through one structured platform.</small></span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="cta-btns mt-8 flex flex-wrap justify-center gap-3 relative">
+                    <a class="btn btn-primary" href="./pages/contact/contact.html#book-demo"><i
+                            class="fa-solid fa-calendar-check"></i>Book a Demo</a>
+                    <button type="button" class="btn btn-ghost" data-open-demo><i
+                            class="fa-solid fa-circle-play text-orange-500 text-lg"></i>View Demo</button>
+                    <a class="btn btn-ghost" href="./pages/contact/contact.html#contact"><i class="fa-solid fa-paper-plane"></i>Send
+                        an Enquiry</a>
+                </div><i class="glow-base" data-glow aria-hidden="true"></i>
+            </div>
+        </section>
+
+    </main>
+    <div id="site-footer"></div>
+    <div id="site-social"></div>
+    <div id="site-chatbot"></div>
+<script>(function(){var e=document.querySelector(".hub-shot");if(!e||!window.IntersectionObserver)return;new IntersectionObserver(function(a,o){if(a[0].isIntersecting){e.classList.add("hub-pop");o.disconnect()}},{threshold:.4}).observe(e)})();</script>
+<script>/* FAQ topic tabs */
+(function(){var l=document.querySelector(".fqx-list");if(!l)return;l.querySelector(".fqx-tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;l.querySelectorAll(".fqx-tabs button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});var first=true;l.querySelectorAll("details").forEach(function(d){var on=d.dataset.cat===b.dataset.f;d.hidden=!on;d.open=on&&first;if(on)first=false})})})();</script>
+</body>
+
+</html>

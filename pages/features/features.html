@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features – Kunash CRM Modules</title>
+<meta name="description" content="Explore Kunash CRM modules: All Leads, Lead Follow-ups, Sales Pipeline, Won Deals, Activity History, Settings, Invoices and Users &amp; Roles.">
+<meta name="theme-color" content="#fff7ed">
+<meta property="og:title" content="Features – Kunash CRM Modules"><meta property="og:description" content="Explore Kunash CRM modules: All Leads, Lead Follow-ups, Sales Pipeline, Won Deals, Activity History, Settings, Invoices and Users &amp; Roles."><meta property="og:type" content="website">
+<link rel="icon" href="../../assets/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="../../assets/logo/kunash-mark.png">
+    <link rel="apple-touch-icon" href="../../assets/logo/kunash-mark.png">
+<script>(function(d){var r=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(!r)d.classList.add('motion');try{if(sessionStorage.getItem('kwipe')){sessionStorage.removeItem('kwipe');if(!r)d.classList.add('wipe-in')}}catch(e){}setTimeout(function(){d.classList.add('fx-fail')},5000)})(document.documentElement)</script>
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+
+<link rel="stylesheet" href="../../assets/css/tailwind.css">
+<link rel="stylesheet" href="../../assets/css/common.css">
+
+
+
+<script src="../../assets/js/config.js"></script>
+<script src="../../assets/js/dashboard.js" defer></script>
+<script src="../../assets/js/animations.js" defer></script>
+<script src="../../assets/js/main.js?v=40" defer></script>
+<script src="../../assets/js/modals.js" defer></script>
+<script src="features.js?v=4" defer></script>
+<link rel="stylesheet" href="../../assets/css/glass.css">
+<link rel="stylesheet" href="../../assets/css/fx3d.css">
+<style>
+/* features-cta */
+/* Features page only: plain background + newsletter-style CTA banner. */
+
+
+/* ---------- No page background ---------- */
+body.page-features{background:#fff!important}
+body.page-features :is(#fx-particles,#fx-light,.fx-layer,.fx-three,.fx-globe){display:none!important}
+
+/* ---------- CTA banner ---------- */
+.nl-cta{position:relative;overflow:hidden;isolation:isolate;border-radius:1.5rem;min-height:19rem;
+  padding:2.75rem 1.5rem;text-align:center;color:#fff;border:2px solid #fff;
+  background:radial-gradient(60% 75% at 50% 62%,#fb923c 0%,rgba(251,146,60,0) 70%),linear-gradient(180deg,#ffc08a 0%,#f97316 30%,#e8560c 100%);
+  box-shadow:0 40px 70px -30px rgba(234,88,12,.55),0 0 0 1px rgba(249,115,22,.14)}
+.nl-cta::before{content:"";position:absolute;inset:-30%;z-index:-1;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(255,237,213,.55),transparent) 20% 30%/45% 55% no-repeat;
+  animation:nl-glow 9s ease-in-out infinite alternate}
+.nl-copy{position:relative;z-index:2;max-width:40rem;margin:0 auto}
+.nl-title{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:500;letter-spacing:-.025em;line-height:1.12;
+  font-size:clamp(1.5rem,3.2vw,2.4rem);color:#fff;text-shadow:0 4px 24px rgba(154,52,18,.25)}
+.nl-title em{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:1.14em;letter-spacing:-.01em}
+.nl-line{display:block;overflow:hidden;padding:0 .12em .08em}
+.nl-line>span{display:block}
+.nl-sub{max-width:21rem;margin:.75rem auto 0;font-size:.88rem;font-weight:400;line-height:1.45;color:#fff}
+.nl-kicker{display:inline-flex;align-items:center;gap:.45rem;margin-bottom:.9rem;padding:.35rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.55);font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.nl-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-top:1.15rem}
+.nl-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.65rem 1.1rem;border-radius:.65rem;font-size:.85rem;font-weight:500;cursor:pointer;
+  background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.75);color:#fff;
+  transition:transform .3s cubic-bezier(.22,.8,.24,1),box-shadow .3s,background .3s,color .3s}
+.nl-btn:hover{transform:translateY(-3px);background:#fff;color:#c2410c;box-shadow:0 18px 28px -12px rgba(124,45,18,.55)}
+.nl-btn-main{background:#fff;border-color:#fff;color:#c2410c;box-shadow:0 14px 26px -10px rgba(124,45,18,.55)}
+.nl-btn-main:hover{background:#fff7ed}
+.nl-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* ---------- Envelopes ---------- */
+.nl-env{position:absolute;z-index:1;bottom:-3rem;width:27%;max-width:16rem;pointer-events:none}
+.nl-env-l{left:-1.25rem;transform:rotate(11deg)}
+.nl-env-r{right:-1.25rem;transform:rotate(-11deg)}
+.nl-env svg{display:block;width:100%;height:auto;filter:drop-shadow(0 -6px 22px rgba(124,45,18,.28))}
+.nl-flap{filter:drop-shadow(0 5px 8px rgba(194,65,12,.22))}
+.nl-env-in{animation:nl-float 5s ease-in-out infinite}
+.nl-env-r .nl-env-in{animation-delay:-2.5s}
+
+/* ---------- Entrance ---------- */
+.nl-anim{opacity:0;transform:translateY(40px) scale(.96);transition:opacity .8s,transform .9s cubic-bezier(.22,.8,.24,1)}
+.nl-anim.go{opacity:1;transform:none}
+.nl-anim .nl-line>span{transform:translateY(115%);transition:transform .9s cubic-bezier(.22,.8,.24,1) .25s}
+.nl-anim .nl-line+.nl-line>span{transition-delay:.38s}
+.nl-anim :is(.nl-kicker,.nl-sub,.nl-actions){opacity:0;translate:0 18px;transition:opacity .6s .6s,translate .6s .6s}
+.nl-anim .nl-actions{transition-delay:.75s}
+.nl-anim .nl-kicker{transition-delay:.15s}
+.nl-anim .nl-env{opacity:0;transition:opacity .6s .35s,translate 1.1s cubic-bezier(.34,1.4,.5,1) .35s}
+.nl-anim .nl-env-l{translate:-70% 45%}
+.nl-anim .nl-env-r{translate:70% 45%}
+.nl-anim.go .nl-line>span{transform:none}
+.nl-anim.go :is(.nl-kicker,.nl-sub,.nl-actions,.nl-env){opacity:1;translate:0 0}
+
+@keyframes nl-float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(1.5deg)}}
+@keyframes nl-glow{to{transform:translate(28%,12%)}}
+
+@media(max-width:767px){
+  .nl-cta{padding:2.25rem 1rem 8rem;min-height:0}
+  .nl-env{width:44%;bottom:-1.75rem}
+}
+@media(prefers-reduced-motion:reduce){.nl-cta::before,.nl-env-in{animation:none}}
+
+/* ---------- Wider, compact layout for the last two sections ---------- */
+body.page-features :is(.spm-sec,.nl-sec){max-width:82rem;padding-inline:1.25rem!important}
+body.page-features .nl-sec{padding-top:.5rem!important;padding-bottom:2.5rem!important}
+body.page-features .spm-grid{max-width:none;gap:1.6rem;padding-inline:.55rem}
+body.page-features .spm{max-width:none}
+body.page-features .spm-shot{height:auto;aspect-ratio:2/1}
+@media(max-width:799px){body.page-features .spm{max-width:24rem}}
+
+/* ---------- Core modules: orange only, no blue ---------- */
+body.page-features #core .zig-num{background:linear-gradient(135deg,#fb923c 20%,#c2410c)!important;-webkit-background-clip:text!important;background-clip:text!important}
+body.page-features #core .zig-row :is(.chip,.btn){background:linear-gradient(90deg,#f97316,#ea580c)!important}
+body.page-features #core .zig-row :is(h3,.frame-bar span){color:#2b303b}
+body.page-features #core .zig-row h3::after{background:linear-gradient(90deg,#fb923c,#ea580c)}
+body.page-features #core .zig-row li i{color:#ea580c!important}
+body.page-features #core .zig-row .frame{background:linear-gradient(135deg,#fdba74 0%,#f97316 45%,#c2410c 100%)!important;box-shadow:0 26px 44px -24px rgba(194,65,12,.55)!important}
+
+</style>
+<script src="../../assets/js/glass.js?v=31" defer></script>
+<script src="../../assets/js/fx3d.js" defer></script>
+<style>
+/* page-bg */
+/* Same page background as Home on every page */
+body,body.page-features{background:#fffaf3!important}
+.bg-stage .bgart,#fx-particles,#fx-light,.fx-layer,.fx-three,.fx-globe,.hero-ring,.hero-arc,main .orb{display:none!important}
+
+</style>
+<link rel="stylesheet" href="../../assets/css/features-banner.css">
+<style>
+/* features-diagram */
+/* Features hero: 4-step module diagram + copy on the right */
+main>section.ft-banner.dg-banner{background:radial-gradient(60% 70% at 25% 55%,#fff 0,transparent 70%),linear-gradient(115deg,#fffaf3 40%,#fdeee0);padding:5.6rem 0 1.5rem!important;min-height:max(100vh,40rem)}
+.dg-in{width:100%;max-width:84rem;margin:0 auto;padding:0 clamp(1.25rem,3vw,3rem);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1.5rem,3.5vw,4rem);align-items:center}
+.dg-wrap{width:min(52vw,45rem,calc((100vh - 6.6rem) * 1.085));min-width:32rem;perspective:1400px}
+.dg-tilt{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.dg{display:block;width:100%;height:auto;overflow:visible;font-family:inherit}
+.dg text{text-anchor:middle}
+.dg .dg-hub text{text-anchor:start}
+.dg-brand{font:800 23px 'Bricolage Grotesque',sans-serif;fill:#111a33}
+.dg-sub{font-size:12.5px;font-weight:700;fill:#111a33;letter-spacing:.02em}
+.dg-p{font-size:11.5px;fill:#5b6275}
+.dg-step{font-size:13px;font-weight:600;fill:#fff;letter-spacing:.08em}
+.dg-num{font:700 27px 'Bricolage Grotesque',sans-serif;fill:#fff}
+.dg-title{font-size:13.5px;font-weight:800}.dg-title.o{fill:#c2410c}.dg-title.n{fill:#1d3a66}
+.dg-t{font-size:11px;fill:#4b5563}
+.dg-wire{fill:none;stroke:#a7a29d;stroke-width:2.2;stroke-dasharray:1;animation:dg-draw 1s ease calc(.4s + var(--i) * .25s) both}
+.dg-run{fill:none;stroke:#f97316;stroke-width:4;stroke-linecap:round;stroke-dasharray:10 100;stroke-dashoffset:10;animation:dg-run 3s linear calc(1.8s + var(--i) * .5s) infinite}
+.dg-dot{fill:#9a948f;stroke:#fff;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:dg-blip 3s ease-in-out calc(var(--i) * .5s) infinite}
+.dg-hub{animation:dg-left .9s cubic-bezier(.2,.8,.2,1) both}
+.dg-card{cursor:pointer}
+.dg-card,.dg-next{transform-box:fill-box;transform-origin:center;animation:dg-flip 1s cubic-bezier(.2,.9,.3,1.25) calc(.6s + var(--i,4) * .28s) both}
+.dg-float{animation:dg-float 5s ease-in-out calc(var(--i) * -1.2s) infinite;transition:scale .3s;transform-box:fill-box;transform-origin:center}
+.dg-card:hover .dg-float,.dg-card:focus-visible .dg-float{scale:1.07}
+.dg-chev{fill:none;stroke:#1d2b4f;stroke-width:6}
+.dg-nt{font-size:13px;font-weight:800;fill:#c2410c;letter-spacing:.08em}.dg .dg-next text{text-anchor:end}
+.dg-nl{font-size:11.5px;font-weight:600;fill:#111a33}.dg-next a:hover text{fill:#ea580c}
+.dg-banner .ft-copy{max-width:34rem}
+.dg-points{list-style:none;margin:1.4rem 0 0;display:grid;gap:.65rem}
+.dg-points li{display:flex;align-items:center;gap:.75rem;font-weight:600;font-size:.95rem;color:#111a33}
+.dg-points i{flex:none;display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:.7rem;background:#fff;color:#ea580c;box-shadow:0 8px 16px -8px rgba(120,60,20,.4)}
+.dg-list{display:none}
+@keyframes dg-draw{from{stroke-dashoffset:1}}
+@keyframes dg-run{to{stroke-dashoffset:-100}}
+@keyframes dg-blip{50%{transform:scale(1.4);fill:#f97316}}
+@keyframes dg-left{from{opacity:0;transform:translateX(-60px)}}
+@keyframes dg-flip{from{opacity:0;transform:perspective(700px) rotateY(75deg) translateX(40px)}}
+@keyframes dg-float{50%{translate:0 -7px}}
+@media(max-width:1023px){
+  .dg-in{grid-template-columns:1fr}
+  .dg-in .ft-copy{order:-1;max-width:none}
+  .dg-wrap{width:100%;min-width:0;margin-top:1.5rem}
+}
+/* phones: the diagram text gets too small, so show the steps as a list */
+@media(max-width:639px){
+  .dg-tilt{display:none}
+  .dg-list{display:grid;gap:.8rem;list-style:none}
+  .dg-list li{display:flex;gap:.9rem;align-items:center;padding:.9rem;border-radius:1.2rem;background:#fff;box-shadow:0 14px 24px -16px rgba(120,60,20,.5);animation:dg-left .7s ease calc(var(--i) * .15s) both}
+  .dg-list b{flex:none;display:grid;place-items:center;width:2.8rem;height:2.8rem;border-radius:.9rem;background:linear-gradient(135deg,#ff9a3c,#ea580c);color:#fff}
+  .dg-list li.n b{background:linear-gradient(135deg,#3f6c96,#16244a)}
+  .dg-list a{font-weight:800;color:#111a33}.dg-list p{font-size:.82rem;color:#4b5563}
+}
+@media(prefers-reduced-motion:reduce){.dg *,.dg-list li{animation:none!important}.dg-run{display:none}}
+
+</style>
+<script src="../../assets/js/banner3d.js" defer></script>
+<style>.mm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;margin-top:1.5rem}.mm-card{background:#fff;border:1px solid #fed7aa;border-top:3px solid #ea580c;border-radius:1rem;padding:1.1rem;scroll-margin-top:7rem}.mm-card:nth-child(even){border-color:#ccd7f8;border-top-color:#3b5bdb}.mm-card i{font-size:1.4rem;color:#ea580c}.mm-card:nth-child(even) i{color:#3b5bdb}.mm-card h3{margin-top:.6rem;font-weight:600}.mm-card p{margin-top:.3rem;font-size:.85rem;color:#4b5563}</style>
+</head>
+<body class="page-features">
+<div class="bg-stage" aria-hidden="true"></div>
+<div class="wipe" aria-hidden="true"></div>
+<div id="site-header"></div>
+<main class="pt-28">
+
+<section class="ft-banner dg-banner">
+ <div class="dg-in">
+ <div class="dg-wrap"><div class="dg-tilt">
+<svg class="dg" viewBox="0 0 712 656" role="img" aria-label="Kunash CRM flow: All Leads, Lead Follow-ups, Sales Pipeline, Won Deals, then Activity History, Invoices, Users &amp; Roles and Settings">
+<defs>
+<linearGradient id="dgo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a3c"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
+<linearGradient id="dgn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f6c96"/><stop offset="1" stop-color="#16244a"/></linearGradient>
+<linearGradient id="dgw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f4efea"/></linearGradient>
+<filter id="dgs" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="-4" dy="12" stdDeviation="11" flood-color="#5a3010" flood-opacity=".22"/></filter>
+<clipPath id="dgc0"><path d="M271.6154,29.3846Q290,11 308.3846,29.3846L364.6154,85.6154Q383,104 364.6154,122.3846L308.3846,178.6154Q290,197 271.6154,178.6154L215.3846,122.3846Q197,104 215.3846,85.6154Z"/></clipPath>
+<clipPath id="dgc1"><path d="M375.6154,155.3846Q394,137 412.3846,155.3846L468.6154,211.6154Q487,230 468.6154,248.3846L412.3846,304.6154Q394,323 375.6154,304.6154L319.3846,248.3846Q301,230 319.3846,211.6154Z"/></clipPath>
+<clipPath id="dgc2"><path d="M375.6154,349.3846Q394,331 412.3846,349.3846L468.6154,405.6154Q487,424 468.6154,442.3846L412.3846,498.6154Q394,517 375.6154,498.6154L319.3846,442.3846Q301,424 319.3846,405.6154Z"/></clipPath>
+<clipPath id="dgc3"><path d="M271.6154,475.3846Q290,457 308.3846,475.3846L364.6154,531.6154Q383,550 364.6154,568.3846L308.3846,624.6154Q290,643 271.6154,624.6154L215.3846,568.3846Q197,550 215.3846,531.6154Z"/></clipPath>
+</defs>
+<g style="--i:0"><path class="dg-wire" pathLength="1" d="M84 214V126Q84 104 106 104H176"/><path class="dg-run" pathLength="100" d="M84 214V126Q84 104 106 104H176"/><circle class="dg-dot" cx="84" cy="214" r="6"/><circle class="dg-dot" cx="176" cy="104" r="6"/></g>
+<g style="--i:1"><path class="dg-wire" pathLength="1" d="M150 262V252Q150 230 172 230H280"/><path class="dg-run" pathLength="100" d="M150 262V252Q150 230 172 230H280"/><circle class="dg-dot" cx="150" cy="262" r="6"/><circle class="dg-dot" cx="280" cy="230" r="6"/></g>
+<g style="--i:2"><path class="dg-wire" pathLength="1" d="M150 392V402Q150 424 172 424H280"/><path class="dg-run" pathLength="100" d="M150 392V402Q150 424 172 424H280"/><circle class="dg-dot" cx="150" cy="392" r="6"/><circle class="dg-dot" cx="280" cy="424" r="6"/></g>
+<g style="--i:3"><path class="dg-wire" pathLength="1" d="M84 440V528Q84 550 106 550H176"/><path class="dg-run" pathLength="100" d="M84 440V528Q84 550 106 550H176"/><circle class="dg-dot" cx="84" cy="440" r="6"/><circle class="dg-dot" cx="176" cy="550" r="6"/></g>
+<g class="dg-hub">
+<path fill="url(#dgn)" d="M8 150L232 318Q244 327 232 336L8 504Z"/>
+<path fill="url(#dgw)" filter="url(#dgs)" d="M0 132Q0 112 16 124L214 310Q232 327 214 344L16 530Q0 542 0 522Z"/>
+<text class="dg-brand" x="14" y="300">KUNASH CRM</text>
+<text class="dg-sub" x="15" y="322">FEATURE MODULES</text>
+<path stroke="#f97316" stroke-width="3" d="M16 334H61"/><path stroke="#3f6c96" stroke-width="3" d="M61 334H106"/><path stroke="#16244a" stroke-width="3" d="M106 334H151"/>
+<text class="dg-p" x="15" y="354">From the first lead</text><text class="dg-p" x="15" y="369">to a closed deal</text><text class="dg-p" x="15" y="384">and its invoice.</text>
+</g>
+<a href="#lead-registration" class="dg-card" style="--i:0" aria-label="All Leads"><g class="dg-float"><path fill="url(#dgo)" d="M297.1006,18.8994Q307,9 316.8994,18.8994L392.1006,94.1006Q402,104 392.1006,113.8994L316.8994,189.1006Q307,199 297.1006,189.1006L221.8994,113.8994Q212,104 221.8994,94.1006Z"/><path fill="url(#dgw)" filter="url(#dgs)" d="M271.6154,22.3846Q290,4 308.3846,22.3846L371.6154,85.6154Q390,104 371.6154,122.3846L308.3846,185.6154Q290,204 271.6154,185.6154L208.3846,122.3846Q190,104 208.3846,85.6154Z"/><g clip-path="url(#dgc0)"><rect fill="url(#dgo)" x="190" y="4" width="200" height="70"/></g><text class="dg-step" x="290" y="44">STEP</text><text class="dg-num" x="290" y="67">01</text><text class="dg-title o" x="290" y="98">All Leads</text><text class="dg-t" x="290" y="119">Register new leads so</text><text class="dg-t" x="290" y="134">every opportunity has</text><text class="dg-t" x="290" y="149">a clear record.</text></g></a>
+<a href="#contacted-leads" class="dg-card" style="--i:1" aria-label="Lead Follow-ups"><g class="dg-float"><path fill="url(#dgn)" d="M401.1006,144.8994Q411,135 420.8994,144.8994L496.1006,220.1006Q506,230 496.1006,239.8994L420.8994,315.1006Q411,325 401.1006,315.1006L325.8994,239.8994Q316,230 325.8994,220.1006Z"/><path fill="url(#dgw)" filter="url(#dgs)" d="M375.6154,148.3846Q394,130 412.3846,148.3846L475.6154,211.6154Q494,230 475.6154,248.3846L412.3846,311.6154Q394,330 375.6154,311.6154L312.3846,248.3846Q294,230 312.3846,211.6154Z"/><g clip-path="url(#dgc1)"><rect fill="url(#dgn)" x="294" y="130" width="200" height="70"/></g><text class="dg-step" x="394" y="170">STEP</text><text class="dg-num" x="394" y="193">02</text><text class="dg-title n" x="394" y="224">Lead Follow-ups</text><text class="dg-t" x="394" y="245">Track the leads your</text><text class="dg-t" x="394" y="260">team has contacted</text><text class="dg-t" x="394" y="275">and keep talking.</text></g></a>
+<a href="#deals" class="dg-card" style="--i:2" aria-label="Sales Pipeline"><g class="dg-float"><path fill="url(#dgo)" d="M401.1006,338.8994Q411,329 420.8994,338.8994L496.1006,414.1006Q506,424 496.1006,433.8994L420.8994,509.1006Q411,519 401.1006,509.1006L325.8994,433.8994Q316,424 325.8994,414.1006Z"/><path fill="url(#dgw)" filter="url(#dgs)" d="M375.6154,342.3846Q394,324 412.3846,342.3846L475.6154,405.6154Q494,424 475.6154,442.3846L412.3846,505.6154Q394,524 375.6154,505.6154L312.3846,442.3846Q294,424 312.3846,405.6154Z"/><g clip-path="url(#dgc2)"><rect fill="url(#dgo)" x="294" y="324" width="200" height="70"/></g><text class="dg-step" x="394" y="364">STEP</text><text class="dg-num" x="394" y="387">03</text><text class="dg-title o" x="394" y="418">Sales Pipeline</text><text class="dg-t" x="394" y="439">Manage promising</text><text class="dg-t" x="394" y="454">opportunities and see</text><text class="dg-t" x="394" y="469">where each stands.</text></g></a>
+<a href="#closed-won" class="dg-card" style="--i:3" aria-label="Won Deals"><g class="dg-float"><path fill="url(#dgn)" d="M297.1006,464.8994Q307,455 316.8994,464.8994L392.1006,540.1006Q402,550 392.1006,559.8994L316.8994,635.1006Q307,645 297.1006,635.1006L221.8994,559.8994Q212,550 221.8994,540.1006Z"/><path fill="url(#dgw)" filter="url(#dgs)" d="M271.6154,468.3846Q290,450 308.3846,468.3846L371.6154,531.6154Q390,550 371.6154,568.3846L308.3846,631.6154Q290,650 271.6154,631.6154L208.3846,568.3846Q190,550 208.3846,531.6154Z"/><g clip-path="url(#dgc3)"><rect fill="url(#dgn)" x="190" y="450" width="200" height="70"/></g><text class="dg-step" x="290" y="490">STEP</text><text class="dg-num" x="290" y="513">04</text><text class="dg-title n" x="290" y="544">Won Deals</text><text class="dg-t" x="290" y="565">Record the deals you</text><text class="dg-t" x="290" y="580">have successfully</text><text class="dg-t" x="290" y="595">won in one place.</text></g></a>
+<g class="dg-next">
+<path class="dg-chev" d="M634 258L703 327L634 396"/>
+<text class="dg-nt" x="644" y="299">THEN</text>
+<a href="#activities-log"><text class="dg-nl" x="644" y="319">Activity History</text></a>
+<a href="#create-invoice"><text class="dg-nl" x="644" y="335">Invoices</text></a>
+<a href="#staff-management"><text class="dg-nl" x="644" y="351">Users &amp; Roles</text></a>
+<a href="#settings"><text class="dg-nl" x="644" y="367">Settings</text></a>
+</g>
+</svg>
+ </div><ol class="dg-list"><li class="o" style="--i:0"><b>01</b><div><a href="#lead-registration">All Leads</a><p>Register new leads so every opportunity has a clear record.</p></div></li><li class="n" style="--i:1"><b>02</b><div><a href="#contacted-leads">Lead Follow-ups</a><p>Track the leads your team has contacted and keep talking.</p></div></li><li class="o" style="--i:2"><b>03</b><div><a href="#deals">Sales Pipeline</a><p>Manage promising opportunities and see where each stands.</p></div></li><li class="n" style="--i:3"><b>04</b><div><a href="#closed-won">Won Deals</a><p>Record the deals you have successfully won in one place.</p></div></li></ol></div>
+ <div class="ft-copy"><span class="kicker"><i class="fa-solid fa-table-cells-large"></i>Features</span>
+  <h1 class="display font-semibold text-3xl md:text-5xl mt-6 leading-[1.05]" data-split>Every module you need, <span class="h-grad">one CRM</span></h1>
+  <p class="text-lg text-gray-600 mt-5 max-w-xl" data-rise data-self>From the first lead to a closed deal and its invoice — explore the modules inside Kunash CRM.</p>
+  <ul class="dg-points"><li><i class="fa-solid fa-user-plus"></i>Capture every enquiry as a lead</li><li><i class="fa-solid fa-handshake"></i>See where each deal stands</li><li><i class="fa-solid fa-file-invoice"></i>Create invoices inside the CRM</li><li><i class="fa-solid fa-users-gear"></i>Manage your team members</li></ul>
+  <div class="flex flex-wrap gap-3 mt-8" data-rise><a class="btn btn-primary" href="../../pages/contact/contact.html#book-demo"><i class="fa-solid fa-calendar-check"></i>Book a Demo</a><a class="btn btn-ghost" href="#core">Browse modules <i class="fa-solid fa-arrow-down"></i></a></div></div>
+ </div>
+</section>
+<section class="section !pt-0"><div><h2 class="sec-title text-2xl md:text-3xl text-center">How the modules <span class="h-grad">connect</span></h2>
+<div class="mff"><div class="mff-box"><svg class="mff-line" viewBox="0 0 1100 540" aria-hidden="true"><defs><linearGradient id="mfg" gradientUnits="userSpaceOnUse" x1="35" y1="0" x2="1065" y2="0"><stop offset="0" stop-color="#fb923c"/><stop offset="0.17" stop-color="#ea580c"/><stop offset="0.26" stop-color="#5b86e5"/><stop offset="0.36" stop-color="#3557b4"/><stop offset="0.45" stop-color="#fb923c"/><stop offset="0.55" stop-color="#ea580c"/><stop offset="0.64" stop-color="#5b86e5"/><stop offset="0.74" stop-color="#3557b4"/><stop offset="0.83" stop-color="#fb923c"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs><path class="mfl" pathLength="100" d="M35 230L98 330L222 330L285 230L293 230L417 230L425 230L488 330L612 330L675 230L683 230L807 230L815 230L878 330L1002 330L1065 230"/><path class="mfp" pathLength="100" d="M35 230L98 330L222 330L285 230L293 230L417 230L425 230L488 330L612 330L675 230L683 230L807 230L815 230L878 330L1002 330L1065 230"/></svg><ol><li class="mf mf-up" style="--x:3.182%;--c:#ea580c;--c2:#fb923c;--i:0"><a href="#lead-registration"><span class="mf-cell"><svg viewBox="0 0 250 200" aria-hidden="true"><path d="M70 4H180Q188 4 192 11L243 93Q247 100 243 107L192 189Q188 196 180 196H70Q62 196 58 189L7 107Q3 100 7 93L58 11Q62 4 70 4Z"/></svg><span class="mf-num">Step 01</span><i class="fa-solid fa-user-plus" aria-hidden="true"></i><b>All Leads</b></span><span class="mf-dots" aria-hidden="true"></span><span class="mf-ring" aria-hidden="true"></span><span class="mf-text">Every new lead starts with a clear, organised record.</span></a></li><li class="mf mf-low" style="--x:20.909%;--c:#3557b4;--c2:#5b86e5;--i:1"><a href="#contacted-leads"><span class="mf-cell"><svg viewBox="0 0 250 200" aria-hidden="true"><path d="M70 4H180Q188 4 192 11L243 93Q247 100 243 107L192 189Q188 196 180 196H70Q62 196 58 189L7 107Q3 100 7 93L58 11Q62 4 70 4Z"/></svg><span class="mf-num">Step 02</span><i class="fa-solid fa-phone-volume" aria-hidden="true"></i><b>Lead Follow-ups</b></span><span class="mf-dots" aria-hidden="true"></span><span class="mf-ring" aria-hidden="true"></span><span class="mf-text">Follow up and continue the conversation with each lead.</span></a></li><li class="mf mf-up" style="--x:38.636%;--c:#ea580c;--c2:#fb923c;--i:2"><a href="#deals"><span class="mf-cell"><svg viewBox="0 0 250 200" aria-hidden="true"><path d="M70 4H180Q188 4 192 11L243 93Q247 100 243 107L192 189Q188 196 180 196H70Q62 196 58 189L7 107Q3 100 7 93L58 11Q62 4 70 4Z"/></svg><span class="mf-num">Step 03</span><i class="fa-solid fa-handshake" aria-hidden="true"></i><b>Sales Pipeline</b></span><span class="mf-dots" aria-hidden="true"></span><span class="mf-ring" aria-hidden="true"></span><span class="mf-text">Manage promising leads as deals and see where each stands.</span></a></li><li class="mf mf-low" style="--x:56.364%;--c:#3557b4;--c2:#5b86e5;--i:3"><a href="#closed-won"><span class="mf-cell"><svg viewBox="0 0 250 200" aria-hidden="true"><path d="M70 4H180Q188 4 192 11L243 93Q247 100 243 107L192 189Q188 196 180 196H70Q62 196 58 189L7 107Q3 100 7 93L58 11Q62 4 70 4Z"/></svg><span class="mf-num">Step 04</span><i class="fa-solid fa-trophy" aria-hidden="true"></i><b>Won Deals</b></span><span class="mf-dots" aria-hidden="true"></span><span class="mf-ring" aria-hidden="true"></span><span class="mf-text">Keep every deal you have won in one dedicated place.</span></a></li><li class="mf mf-up" style="--x:74.091%;--c:#ea580c;--c2:#fb923c;--i:4"><a href="#create-invoice"><span class="mf-cell"><svg viewBox="0 0 250 200" aria-hidden="true"><path d="M70 4H180Q188 4 192 11L243 93Q247 100 243 107L192 189Q188 196 180 196H70Q62 196 58 189L7 107Q3 100 7 93L58 11Q62 4 70 4Z"/></svg><span class="mf-num">Step 05</span><i class="fa-solid fa-file-invoice" aria-hidden="true"></i><b>Invoices</b></span><span class="mf-dots" aria-hidden="true"></span><span class="mf-ring" aria-hidden="true"></span><span class="mf-text">Raise the invoice from the same CRM, next to the deal.</span></a></li></ol></div></div></div></section>
+<section id="core" class="section !pt-6">
+ <div class="max-w-3xl mx-auto text-center"><span class="kicker"><i class="fa-solid fa-wand-magic-sparkles"></i>Core modules</span>
+<h2 class="sec-title text-3xl md:text-4xl mt-5" data-split>The path from lead to <span class="h-grad">closed deal</span></h2><p class="text-gray-600 mt-4 text-lg" data-rise data-self>Five modules that carry every opportunity forward — scroll to see each one.</p></div>
+ <div class="zig"><article id="lead-registration" class="zig-row" style="scroll-margin-top:7rem"><div data-rise="right" data-self>
+<div class="flex items-center gap-3"><span class="zig-num">01</span><span class="chip"><i class="fa-solid fa-user-plus"></i>Core module</span></div>
+<h3 class="sec-title text-2xl mt-3">All Leads</h3><p class="text-gray-600 mt-2 leading-relaxed">Register new leads in the CRM so every opportunity starts with a clear, organised record.</p><ul class="mt-3 space-y-1.5 text-gray-700 text-sm"><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Add new leads in one place</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Keep lead details together</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Hand leads over for follow-up</span></li></ul>
+<a class="btn btn-ghost btn-sm mt-4" href="../../pages/contact/contact.html#book-demo">See it in a demo <i class="fa-solid fa-arrow-right"></i></a></div>
+<div class="zig-img" data-clip data-pxy="0.02"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · All Leads</span></div>
+<img data-shot="lead-registration" src="../../assets/screenshots/lead-registration.svg" alt="All Leads screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div></article><article id="contacted-leads" class="zig-row md:[&>*:first-child]:order-2" style="scroll-margin-top:7rem"><div data-rise="left" data-self>
+<div class="flex items-center gap-3"><span class="zig-num">02</span><span class="chip"><i class="fa-solid fa-phone-volume"></i>Core module</span></div>
+<h3 class="sec-title text-2xl mt-3">Lead Follow-ups</h3><p class="text-gray-600 mt-2 leading-relaxed">Keep track of the leads your team has reached out to and continue the conversation.</p><ul class="mt-3 space-y-1.5 text-gray-700 text-sm"><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>See which leads have been contacted</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Continue follow-ups with clarity</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Keep engagement organised</span></li></ul>
+<a class="btn btn-ghost btn-sm mt-4" href="../../pages/contact/contact.html#book-demo">See it in a demo <i class="fa-solid fa-arrow-right"></i></a></div>
+<div class="zig-img" data-clip data-pxy="0.02"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Lead Follow-ups</span></div>
+<img data-shot="contacted-leads" src="../../assets/screenshots/contacted-leads.svg" alt="Lead Follow-ups screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div></article><article id="deals" class="zig-row" style="scroll-margin-top:7rem"><div data-rise="right" data-self>
+<div class="flex items-center gap-3"><span class="zig-num">03</span><span class="chip"><i class="fa-solid fa-handshake"></i>Core module</span></div>
+<h3 class="sec-title text-2xl mt-3">Sales Pipeline</h3><p class="text-gray-600 mt-2 leading-relaxed">Manage promising opportunities as deals and see where each one stands.</p><ul class="mt-3 space-y-1.5 text-gray-700 text-sm"><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Manage opportunities as deals</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>See each deal's progress</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Move promising leads forward</span></li></ul>
+<a class="btn btn-ghost btn-sm mt-4" href="../../pages/contact/contact.html#book-demo">See it in a demo <i class="fa-solid fa-arrow-right"></i></a></div>
+<div class="zig-img" data-clip data-pxy="0.02"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Sales Pipeline</span></div>
+<img data-shot="deals" src="../../assets/screenshots/deals.svg" alt="Sales Pipeline screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div></article><article id="closed-won" class="zig-row md:[&>*:first-child]:order-2" style="scroll-margin-top:7rem"><div data-rise="left" data-self>
+<div class="flex items-center gap-3"><span class="zig-num">04</span><span class="chip"><i class="fa-solid fa-trophy"></i>Core module</span></div>
+<h3 class="sec-title text-2xl mt-3">Won Deals</h3><p class="text-gray-600 mt-2 leading-relaxed">Record the deals you have successfully won in one dedicated place.</p><ul class="mt-3 space-y-1.5 text-gray-700 text-sm"><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Record successfully won deals</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Review your wins in one place</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Carry on to invoicing</span></li></ul>
+<a class="btn btn-ghost btn-sm mt-4" href="../../pages/contact/contact.html#book-demo">See it in a demo <i class="fa-solid fa-arrow-right"></i></a></div>
+<div class="zig-img" data-clip data-pxy="0.02"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Won Deals</span></div>
+<img data-shot="closed-won" src="../../assets/screenshots/closed-won.svg" alt="Won Deals screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div></article><article id="activities-log" class="zig-row" style="scroll-margin-top:7rem"><div data-rise="right" data-self>
+<div class="flex items-center gap-3"><span class="zig-num">05</span><span class="chip"><i class="fa-solid fa-clock-rotate-left"></i>Core module</span></div>
+<h3 class="sec-title text-2xl mt-3">Activity History</h3><p class="text-gray-600 mt-2 leading-relaxed">A running record of the activities carried out on your leads and deals.</p><ul class="mt-3 space-y-1.5 text-gray-700 text-sm"><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Record activities on leads and deals</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Review what happened and when</span></li><li class="flex gap-2.5 items-start"><i class="fa-solid fa-circle-check text-orange-500 mt-1 text-sm"></i><span>Keep the whole team aligned</span></li></ul>
+<a class="btn btn-ghost btn-sm mt-4" href="../../pages/contact/contact.html#book-demo">See it in a demo <i class="fa-solid fa-arrow-right"></i></a></div>
+<div class="zig-img" data-clip data-pxy="0.02"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Kunash CRM · Activity History</span></div>
+<img data-shot="activities-log" src="../../assets/screenshots/activities-log.svg" alt="Activity History screen preview" width="1280" height="800" loading="lazy" decoding="async"></div></div></article></div>
+</section>
+<section id="supporting" class="section spm-sec">
+ <div class="text-center"><h2 class="sec-title text-3xl" data-split>Everything that <span class="h-grad">backs your team</span></h2><p class="text-gray-600 mt-2">Settings, invoicing and staff tools sit right alongside your pipeline.</p></div>
+ <div class="spm-grid" data-rise><article id="settings" class="spm"><span class="spm-tab">Supporting module</span><div class="spm-card"><h3>Settings</h3><span class="spm-shot"><img data-shot="settings" src="../../assets/screenshots/settings.svg" alt="Settings screen preview" width="1280" height="800" loading="lazy" decoding="async"></span><p>Configure the CRM to suit the way your business works.</p><ul><li>Configure the CRM for your business</li><li>Keep preferences in one place</li><li>Adjust how your team works</li></ul></div></article><article id="create-invoice" class="spm"><span class="spm-tab">Supporting module</span><div class="spm-card"><h3>Invoices</h3><span class="spm-shot"><img data-shot="create-invoice" src="../../assets/screenshots/create-invoice.svg" alt="Invoices screen preview" width="1280" height="800" loading="lazy" decoding="async"></span><p>Create invoices from within the CRM, right next to your deals.</p><ul><li>Create invoices inside the CRM</li><li>Keep billing close to your deals</li><li>Work from one system</li></ul></div></article><article id="staff-management" class="spm"><span class="spm-tab">Supporting module</span><div class="spm-card"><h3>Users &amp; Roles</h3><span class="spm-shot"><img data-shot="staff-management" src="../../assets/screenshots/staff-management.svg" alt="Users &amp; Roles screen preview" width="1280" height="800" loading="lazy" decoding="async"></span><p>Manage the team members who use the CRM.</p><ul><li>Manage the people using the CRM</li><li>Keep your team's details organised</li><li>Support a growing team</li></ul></div></article></div>
+</section>
+<section class="section !pt-4" id="more-modules"><div class="text-center"><h2 class="sec-title text-3xl">More <span class="h-grad">modules</span></h2></div><div class="mm-grid"><article id="dashboard" class="mm-card"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i><h3>Dashboard</h3><p>The Dashboard shows lead counts, follow-ups, a follow-up calendar and lead charts for quick monitoring.</p></article><article id="business-summary" class="mm-card"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i><h3>Business Summary</h3><p>It shows key sales figures such as new leads, deals created, won value and lost leads for a selected period.</p></article><article id="team-workload" class="mm-card"><i class="fa-solid fa-people-arrows" aria-hidden="true"></i><h3>Team Workload</h3><p>You can see the workload of each staff member, assign several leads at once and transfer open leads from one person to another.</p></article><article id="detailed-reports" class="mm-card"><i class="fa-solid fa-chart-column" aria-hidden="true"></i><h3>Detailed Reports</h3><p>You can view lead and sales statistics and download reports.</p></article></div></section>
+<section class="section !pt-6 nl-sec">
+ <div class="nl-cta">
+  <div class="nl-copy">
+   <span class="nl-kicker"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>Ready when you are</span>
+   <h2 class="nl-title"><span class="nl-line"><span>Want a guided look</span></span><span class="nl-line"><span>at the <em>modules</em>?</span></span></h2>
+   <p class="nl-sub">Book a demo and we will show you how each module works in the real product.</p>
+   <div class="nl-actions">
+    <a class="nl-btn nl-btn-main" href="../../pages/contact/contact.html#book-demo"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Book a Demo</a>
+    <button type="button" class="nl-btn" data-open-demo><i class="fa-solid fa-circle-play" aria-hidden="true"></i>View Demo</button>
+    <a class="nl-btn" href="../../pages/contact/contact.html#contact"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Send an Enquiry</a>
+   </div>
+  </div>
+  <div class="nl-env nl-env-l" aria-hidden="true"><div class="nl-env-in"><svg viewBox="0 0 340 240">
+<defs><linearGradient id="nlp-l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff1e6"/></linearGradient></defs>
+<rect width="340" height="240" rx="22" fill="url(#nlp-l)"/>
+<path d="M6 232L138 112M334 232L202 112" fill="none" stroke="#fdba74" stroke-opacity=".55" stroke-width="2"/>
+<path class="nl-flap" d="M6 8Q14 0 28 0H312Q326 0 334 8L190 138Q170 154 150 138Z" fill="#fff"/>
+</svg></div></div>
+  <div class="nl-env nl-env-r" aria-hidden="true"><div class="nl-env-in"><svg viewBox="0 0 340 240">
+<defs><linearGradient id="nlp-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff1e6"/></linearGradient></defs>
+<rect width="340" height="240" rx="22" fill="url(#nlp-r)"/>
+<path d="M6 232L138 112M334 232L202 112" fill="none" stroke="#fdba74" stroke-opacity=".55" stroke-width="2"/>
+<path class="nl-flap" d="M6 8Q14 0 28 0H312Q326 0 334 8L190 138Q170 154 150 138Z" fill="#fff"/>
+</svg></div></div>
+ </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+<div id="site-social"></div>
+<div id="site-chatbot"></div>
+</body>
+</html>
