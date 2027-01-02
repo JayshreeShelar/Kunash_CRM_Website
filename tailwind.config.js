@@ -1,6 +1,6 @@
-/** Tailwind CSS config. Rebuild CSS with:  npm run build:css  (see README) */
+/** Rebuild: npx tailwindcss@3 -c tailwind.config.js -o assets/css/tailwind.css --minify */
 module.exports = {
-  content: ["./index.html", "./pages/**/*.{html,js}", "./components/**/*.html", "./js/**/*.js"],
+  content: ["./index.html", "./home.js", "./pages/** Rebuild: npx tailwindcss@3 -c tailwind.config.js -o assets/css/tailwind.css --minify */*.html", "./assets/js/**/*.js"],
   theme: {
     extend: {
       colors: {

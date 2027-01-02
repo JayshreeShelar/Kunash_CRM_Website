@@ -1,4 +1,20 @@
 /* Solutions page: tabbed business-type explorer. */
+/* The common thread: draw the steps when they scroll into view. */
+(() => {
+  const flow = document.querySelector(".ct-flow");
+  if (!flow || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  flow.classList.add("ct-anim");
+  const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { flow.classList.add("go"); io.disconnect(); } }, { threshold: .2 });
+  io.observe(flow);
+})();
+/* CTA banner entrance. */
+(() => {
+  const cta = document.querySelector(".sc-cta");
+  if (!cta || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  cta.classList.add("sc-anim");
+  const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { cta.classList.add("go"); io.disconnect(); } }, { threshold: .3 });
+  io.observe(cta);
+})();
 document.addEventListener("kunash:ready", () => {
   const wrap = document.getElementById("seg-wrap"); if (!wrap) return;
   wrap.classList.add("js-tabs");
